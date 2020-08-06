@@ -52,7 +52,23 @@ Some tips:
      * If your file is set up Right to Left, you can use the Links Panel to confirm the art is placed on the right page (e.g. 012.tif should show that it's placed on page 12 in the document)
 
 # Sizing the art
+This guide assumes you are not printing at the same dimensions as the original Japanese, and that you aren't working off of the original INDD files. This process is varies across publishers and even across editors, so take this section with a grain of salt.
+
+## Determine Art Scale 
+1. Use the Selection Tool (`V`) to select the art inside of the frame (either double-click, or single-click the concentric circle icon that appears as you hover over the frame).
+2. Scale the art using the Scale X Percentage tool at the top of the window. We will adjust the exact position later, so just focus on getting a good scale size. **While scaling, these dimensions should always be constrained proportionally, and therefore should always be the same percentage**
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-page-scaling.png" width=500>
+
+Use the Japanese version provided to you (either physical or PDF) as a reference on where the art should be placed relative to the **trim** line. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-tanko-reference.png" width=600>
+
 ## Sizing the art using a script
 1. After art files have been [placed](#Placing-the-art) correctly across the book, select a spread to use as your reference. Try to pick a spread that has a panel composition representative of most pages in the book. 
+2. [Determine a good scale](#determine-art-scale) to use across the whole book. You might need to test it out on a couple pages. 
+3. Run [Position.js](https://github.com/saraoswald/Manga-Scripts/blob/master/position.js). (See [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
+4. Enter the scale(s) you calculated before, check the `Scale` checkboxes, and hit `OK`.
+5. Use Position.js in combination with trial and error to adjust the position of the pages. For example, though the scaling was correct on this page, it needed to be shifted 5px down and 9px right to meet the guides.  
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-page-nudging.png" width=500>
 
 ## Sizing the art manually
