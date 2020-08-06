@@ -55,20 +55,39 @@ Some tips:
 This guide assumes you are not printing at the same dimensions as the original Japanese, and that you aren't working off of the original INDD files. This process is varies across publishers and even across editors, so take this section with a grain of salt.
 
 ## Determine Art Scale 
-1. Use the Selection Tool (`V`) to select the art inside of the frame (either double-click, or single-click the concentric circle icon that appears as you hover over the frame).
-2. Scale the art using the Scale X Percentage tool at the top of the window. We will adjust the exact position later, so just focus on getting a good scale size. **While scaling, these dimensions should always be constrained proportionally, and therefore should always be the same percentage**
+1. After art files have been [placed](#Placing-the-art) correctly across the book, select a spread to use as your reference. Try to pick a spread that has a panel composition representative of most pages in the book. 
+2. Use the Selection Tool (`V`) to select the art inside of the frame (either double-click, or single-click the concentric circle icon that appears as you hover over the frame).
+3. Scale the art using the Scale X Percentage tool at the top of the window. We will adjust the exact position later, so just focus on getting a good scale size. **While scaling, these dimensions should always be constrained proportionally, and therefore should always be the same percentage**
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-page-scaling.png" width=500>
 
-Use the Japanese version provided to you (either physical or PDF) as a reference on where the art should be placed relative to the **trim** line. 
+## Sizing the art using a script
+1. [Determine a good scale](#determine-art-scale) to use across the whole book. You might need to test it out on a couple pages. 
+2. Run [Position.js](https://github.com/saraoswald/Manga-Scripts/blob/master/position.js). (See [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
+3. Enter the scale(s) you calculated before, check the `Scale` checkboxes, and hit `OK`.
+4. Use Position.js in combination with trial and error to adjust the position of the pages. For example, though the scaling was correct on this page, it needed to be shifted 5px up and 9px right to meet the guides. Consistent placement makes page numbering easier.
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-page-nudging.png" width=500>
+
+5. Go through the book spread by spread, manually adjusting pages as needed.
+
+## Sizing the art manually
+The steps below are done so that all of the odd pages are sized, and **then** all of the even pages are sized. 
+1. [Determine a good scale](#determine-art-scale) to use across the whole book. You might need to test it out on a couple pages. 
+2. On the first odd-numbered page, use the Selection Tool (`V`) to select the art inside of the frame (either double-click, or single-click the concentric circle icon that appears as you hover over the frame).
+3. Go to `Object > Transform > Scale...`, and enter the scale percentage you calculated. Make sure the `Constrain proportions for scaling` is turned on.
+4. (optional) Go to `Object > Transform > Move`, and nudge the horizontal and vertical position so that the trim matches your reference book/PDF. 
+5. Go to the next page down (the next odd page), select the art frame as in Step 2, and go to `Object > Transform Again > Transform Sequence Again` (`alt + CMD + 4`). 
+6. Repeat Step 5 for all the remaining odd pages. 
+7. Repeat Steps 1-6, except for all the even pages now.
+8. Go through the book spread by spread, manually adjusting pages as needed.
+
+## General Placement Comments
+
+* Use the Japanese version provided to you (either physical or PDF) as a reference on where the art should be placed. You want the **trim** line in InDesign to match up with the edge of your reference.  
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-tanko-reference.png" width=600>
 
-## Sizing the art using a script
-1. After art files have been [placed](#Placing-the-art) correctly across the book, select a spread to use as your reference. Try to pick a spread that has a panel composition representative of most pages in the book. 
-2. [Determine a good scale](#determine-art-scale) to use across the whole book. You might need to test it out on a couple pages. 
-3. Run [Position.js](https://github.com/saraoswald/Manga-Scripts/blob/master/position.js). (See [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
-4. Enter the scale(s) you calculated before, check the `Scale` checkboxes, and hit `OK`.
-5. Use Position.js in combination with trial and error to adjust the position of the pages. For example, though the scaling was correct on this page, it needed to be shifted 5px up and 9px right to meet the guides.  
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-page-nudging.png" width=500>
+* Do not let unfinished art show up. This can be halftone, lineart, panel borders, etc. Everything showing inside of the bleed line should be finished art. 
 
-## Sizing the art manually
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-trim-lineart.png" width=500>
+
+* American book sizes generally have a skinnier dimension compared to a Japanese tankobon, and some art doesn't have much leeway in the bleed to allow you to move the page around. A perfect 1:1 with the Japanese edition isn't always going to happen, but try your best and ask your editor for guidance. 
