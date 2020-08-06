@@ -49,3 +49,6 @@ The easiest way to place art is to use a script. Sometimes it doesn't work, but 
 7. With your art loaded, you can click the frame we created on each page to place it. Some tips:
      * `Cmd+Z` works in this tool, so feel free to use it if you mess up. 
      * If your file is set up Right to Left, you can use the Links Panel to confirm the art is placed on the right page. 
+
+# Sizing the art
+tbd 😛 
