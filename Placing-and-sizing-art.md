@@ -68,7 +68,7 @@ Use the Japanese version provided to you (either physical or PDF) as a reference
 2. [Determine a good scale](#determine-art-scale) to use across the whole book. You might need to test it out on a couple pages. 
 3. Run [Position.js](https://github.com/saraoswald/Manga-Scripts/blob/master/position.js). (See [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
 4. Enter the scale(s) you calculated before, check the `Scale` checkboxes, and hit `OK`.
-5. Use Position.js in combination with trial and error to adjust the position of the pages. For example, though the scaling was correct on this page, it needed to be shifted 5px down and 9px right to meet the guides.  
+5. Use Position.js in combination with trial and error to adjust the position of the pages. For example, though the scaling was correct on this page, it needed to be shifted 5px up and 9px right to meet the guides.  
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-page-nudging.png" width=500>
 
 ## Sizing the art manually
