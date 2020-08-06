@@ -19,8 +19,7 @@ If your document is set up right to left, you can change the page number that th
 The easiest way to place art is to use a script. Sometimes it doesn't work, but you should always try this first. 
 1. Create a new document with the correct size specifications. (See [Making a preset](./Making-a-preset))
 2. Run the [Initialize Document](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Initialize%20Document.jsx) script. (See [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
-* Alternatively, if you don't want the extra setup actions that Initialize Document runs, you can use [Auto-Place Artwork from Folder](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Art%20Placement/Auto-Place%20Artwork%20From%20Folder.jsx), though this tutorial will assume you're using Initialize Document.
-* You will need to also run 
+     * Alternatively, if you don't want the extra setup actions that Initialize Document runs, you can use [Auto-Place Artwork from Folder](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Art%20Placement/Auto-Place%20Artwork%20From%20Folder.jsx), though this tutorial will assume you're using Initialize Document.
 3. Select your art folder from the selection menu. 
 4. Wait for the art to be placed. This can take a long time, but there should be a progress bar. If there's no progress bar, and you've been waiting a long time, you might need to Force Quit InDesign and [place the art manually](#placing-the-art-manually).
 
@@ -36,9 +35,9 @@ The easiest way to place art is to use a script. Sometimes it doesn't work, but 
 4. Use the Pages Panel again to return to Page 1. (Alternatively, `CMD+J` opens the Go to Page feature, where you can type in `1`)
 5. Make sure that your InDesign document has the correct number of pages. Use `Layout > Pages > Insert Pages...` to insert more pages, making sure to apply the A-Master master we just edited. 
 6. Use `File > Place...` (`CMD+D`), and select the folder containing the art you want to place. 
-* if the art is in multiple folders, you can either: 
-     * consolidate all the art into one folder
-     * repeat Steps 6 - 7 multiple times for each folder
+     * if the art is in multiple folders, you can either: 
+          * consolidate all the art into one folder
+          * repeat Steps 6 - 7 multiple times for each folder
 7. With your art loaded, you can click the frame we created on each page to place it. Some tips:
-* `Cmd+Z` works in this tool, so feel free to use it if you mess up. 
-* If your file is set up Right to Left, you can use the Links Panel to confirm the art is placed on the right page. 
+     * `Cmd+Z` works in this tool, so feel free to use it if you mess up. 
+     * If your file is set up Right to Left, you can use the Links Panel to confirm the art is placed on the right page. 
