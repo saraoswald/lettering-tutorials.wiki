@@ -1,7 +1,15 @@
 # What are all these lines? 
+## InDesign Bleed, Trim, and Margin
 When we set up our InDesign document, we set a bleed and margin value. Those are important in printing because pages shift as they're cut, and you can read more on bleed [here](https://en.wikipedia.org/wiki/Bleed_(printing)). 
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-trim-demo.png" width=450>
+
+## Additional Guides
+If you're provided a template from your publisher, or you use the Initialize Document script [below](#placing-the-art-using-a-script), you may see additional guides on the inside of each page. This is the **Text Safety**. Its purpose is to prevent text from being at the very very edge of a printed page. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-spread-with-guides.png" width=450>
+
+Try your best not to place text beyond the text safety, but it's not mandatory. Every page and every project is different, so ask your editor if you're ever unsure. 
 
 **Note:** PDF Exports may change the color of the bleed, trim, and margin lines compared to how they appear as in InDesign. Sometimes proofreaders will mark corrections in the PDF referring to the color of the line, and you should figure out which line in InDesign this corresponds to. 
 
