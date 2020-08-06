@@ -13,6 +13,6 @@
 ***
 ## Resources
 * [How to Install InDesign Scripts](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign)
-* [Paul Star's Scripts](https://github.com/papatangosierra/Manga-Scripts-for-Indesign)
+* [Paul Starr's Scripts](https://github.com/papatangosierra/Manga-Scripts-for-Indesign)
 * [Sara's Scripts](https://github.com/saraoswald/Manga-Scripts)
 * [Letterer Buddy](https://github.com/RisingFog/InDesign-Scripts)
