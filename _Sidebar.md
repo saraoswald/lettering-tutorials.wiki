@@ -1,0 +1,18 @@
+# Layout
+* [Making a preset](./Making-a-preset)
+* Placing and sizing art
+* Page Numbers
+* Table of Contents
+* Changing File Direction
+
+# Typesetting
+# Sound Effects
+# Retouch
+
+
+***
+## Resources
+* [How to Install InDesign Scripts](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign)
+* [Paul Star's Scripts](https://github.com/papatangosierra/Manga-Scripts-for-Indesign)
+* [Sara's Scripts](https://github.com/saraoswald/Manga-Scripts)
+* [Letterer Buddy](https://github.com/RisingFog/InDesign-Scripts)
