@@ -46,9 +46,13 @@ The easiest way to place art is to use a script. Sometimes it doesn't work, but 
      * if the art is in multiple folders, you can either: 
           * consolidate all the art into one folder
           * repeat Steps 6 - 7 multiple times for each folder
-7. With your art loaded, you can click the frame we created on each page to place it. Some tips:
+7. With your art loaded, you can click the frame we created on each page to place it. The art should be named to match the page number it corresponds to, though not always. Consult your reference book/PDF to make sure all your pages are placed as intended.
+Some tips:
      * `Cmd+Z` works in this tool, so feel free to use it if you mess up. 
-     * If your file is set up Right to Left, you can use the Links Panel to confirm the art is placed on the right page. 
+     * If your file is set up Right to Left, you can use the Links Panel to confirm the art is placed on the right page (e.g. 012.tif should show that it's placed on page 12 in the document)
 
 # Sizing the art
-tbd 😛 
+## Sizing the art using a script
+1. After art files have been [placed](#Placing-the-art) correctly across the book, select a spread to use as your reference. Try to pick a spread that has a panel composition representative of most pages in the book. 
+
+## Sizing the art manually
