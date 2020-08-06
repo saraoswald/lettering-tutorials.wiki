@@ -1,0 +1,1 @@
+Everything in this guide is provided as-is, and the reader accepts all liability for use of its contents. This is general reference material, not an explicit how-to guide. Always refer to your client and their guidelines as a source of definitive information. 
