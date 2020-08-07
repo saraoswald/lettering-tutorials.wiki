@@ -29,17 +29,25 @@ If you buy a font that your publisher doesn't have the license to, you will have
 # Choosing Fonts
 There are several categories of fonts you will need in manga, and it varies from series to series. Your publisher may have rules (i.e., only use Wild Words for dialogue), so refer to your editor or style guide first. 
 
+**I'm not listing any specific fonts because it's your responsibility as a designer to make these decisions.**
+
+A good place to look for inspiration is reading other comics, especially from the publisher you're working with. What fonts are similar series using? Do you like how it looks on the page? If not, why not? 
+
 ## Dialogue
-Choosing a dialogue font is the most important decision you can make. Manga often uses the same couple fonts because they're known to be easy to work with and look good. Here are a couple factors to consider: 
-* Am I going to be using macrons (&#333;, &#363;) in this series, and does this font have macrons? 
+
+Choosing a dialogue font is the most important font decision you can make. Manga often uses the same couple fonts because they're known to be easy to work with and look good. Here are a couple factors to consider: 
+* Does this font fit the stylistic tone of the art?
+* Am I going to be using macrons (&#333;, &#363;) in this series, and does this font have them? 
 * Does this font have crossbar-I glyphs? 
 * Do I need Italic, Bold, and Bold Italic styles, and does this font have them? 
      * It's not recommended to simulate italic and bold styles. Choose a font that has them already.
 * Does this art have mostly thin balloons, and am I going to have a hard time fitting this wide font in them?
      * It's not recommended to reduce the width of a font beyond 85%. Choose a narrower font if possible. 
-
+* Does this font have a lowercase set that I could potentially use elsewhere in the book? 
 
 ## Narration / Caption
+
+
 ## Asides
 ## Sound Effects
 ## Design Elements
