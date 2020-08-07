@@ -2,7 +2,6 @@
 * [What are all these lines?](#what-are-all-these-lines)
      * [InDesign Bleed, Trim, and Margin](#indesign-bleed-trim-and-margin)
      * [Additional Guides](#additional-guides)
-* [Select a starting page](#select-a-starting-page)
 * [Placing the art](#placing-the-art)
      * [Placing the art using a script](#placing-the-art-using-a-script)
      * [Placing the art manually](#placing-the-art-manually)
@@ -28,13 +27,6 @@ If you're provided a template from your publisher, or you use the Initialize Doc
 Try your best not to place text beyond the text safety, but it's not mandatory. Every page and every project is different, so ask your editor if you're ever unsure. 
 
 **Note:** PDF Exports may change the color of the bleed, trim, and margin lines compared to how they appear as in InDesign. Sometimes proofreaders will mark corrections in the PDF referring to the color of the line, and you should figure out which line in InDesign this corresponds to. 
-
-# Select a starting page
-If your document is set up right to left, you can change the page number that the document starts at. This is useful if you aren't going to be working on pages like the Table of Contents. 
-1. From the Pages Panel, select the options menu (little hamburger in the top right corner). Select `Numbering & Section Options...`
-2. Select `Start Page Numbering at:`, change the number value, and hit `OK`. In this example, I'm starting from Page 3, since the first two pages are not my responsibility:
-
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-change-first-page.png" width=400>
 
 ***
 
