@@ -24,9 +24,25 @@ Depending on the publisher and their license agreement, you may be able to ask y
 If you buy a font that your publisher doesn't have the license to, you will have to convert every use of that font to outlines before turning in final files. See [Exporting Fonts](#exporting-fonts) below.
 
 * [Comicraft](https://comicbookfonts.com/) is one of the most popular foundries, and most dialogue fonts you see these days are Comicraft. They often run sales that they advertise on their social media, and they run a sale every New Years Day where all their fonts are $20.
-* [Blambot](https://blambot.com/) is another popular foundry. Often runs sales advertised via social media. 
+* [Blambot](https://blambot.com/) is another popular foundry. The free "Non-profit/Indie Comics" license does not apply to manga, so do not choose it for manga projects. Often runs sales advertised via social media. 
 
 # Choosing Fonts
+There are several categories of fonts you will need in manga, and it varies from series to series. Your publisher may have rules (i.e., only use Wild Words for dialogue), so refer to your editor or style guide first. 
+
+## Dialogue
+Choosing a dialogue font is the most important decision you can make. Manga often uses the same couple fonts because they're known to be easy to work with and look good. Here are a couple factors to consider: 
+* Am I going to be using macrons (&#333;, &#363;) in this series, and does this font have macrons? 
+* Does this font have crossbar-I glyphs? 
+* Do I need Italic, Bold, and Bold Italic styles, and does this font have them? 
+     * It's not recommended to simulate italic and bold styles. Choose a font that has them already.
+* Does this art have mostly thin balloons, and am I going to have a hard time fitting this wide font in them?
+     * It's not recommended to reduce the width of a font beyond 85%. Choose a narrower font if possible. 
+
+
+## Narration / Caption
+## Asides
+## Sound Effects
+## Design Elements
 
 # Preparing Font Samples
 
