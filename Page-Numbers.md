@@ -2,8 +2,8 @@
 * Document Order (RtL or LtR)
 * Select a Starting Page
 * Right to Left Documents
-     * RtL With a Script
-     * RtL Without a Script
+     * Setup the Master With a Script
+     * Setup the Master Without a Script
 * Left to Right Documents
      * Reference page numbers
 
@@ -31,19 +31,13 @@ If your document is set up right to left, you can change the page number that th
 
 
 # Right to Left Documents
-## RtL With a Script
+## Setup the Master With a Script
 1. If you used [Initialize Document](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Initialize%20Document.jsx) as recommended [earlier in this guide](./Placing-and-sizing-art#placing-the-art-using-a-script), you should have a second Master that shows in the Pages Panel as `B-Master`. If not, then run [Add Guides and Page Numbers](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Add%20Guides%20and%20Page%20Numbers.jsx).
      * For help installing scripts, see [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign)
 2. Using the Pages Panel, double-click on the `B-Master` spread so that it can be edited. 
-3. The `B`s show you where and how page numbers will appear, so edit their style and position as needed. 
-4. To apply page numbers to a page, right-click on the page in the Pages Panel, select `Apply Master to Pages...`. In the popup, select `B-Master`, make sure the `To Pages:` field includes all the pages you want, and hit `OK`.
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-apply-master.png" width=400>
+3. The `B`s show you where and how page numbers will appear, so edit their style and position as needed.
 
-5. The placement might look weird, so move the text frame in the Master until it fits the art.
-     * If you can't get the page numbers to align correctly, you might need to edit your page placement. I recommend using guides for this reason, as mentioned in the article on [placing and sizing art](/Placing-and-sizing-art#sizing-the-art-using-a-script)
-
-
-## RtL Without a Script
+## Setup the Master Without a Script
 1. Create a new Master in the Pages Panel by selecting the options menu (hamburger icon in the top right of the panel), and clicking `New Master...`. Fill out the fields with the following settings, and then hit `OK`:
      * Prefix: **B**
      * Name: **Master**
@@ -51,3 +45,10 @@ If your document is set up right to left, you can change the page number that th
      * Number of Pages: **2**
 2. Confirm in the Pages Panel that you are viewing the `B-Master` Master. 
 3. 
+
+## Apply the Page Numbers Master
+1. To apply page numbers, right-click on a page in the Pages Panel, and then select `Apply Master to Pages...`. In the popup, select `B-Master`, make sure the `To Pages:` field includes all the pages you want, and hit `OK`.
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-apply-master.png" width=400>
+
+2. The placement might look weird, so move the text frame in the Master until it fits the art.
+     * If you can't get the page numbers to align correctly, you might need to edit your page placement. I recommend using guides for this reason, as mentioned in the article on [placing and sizing art](/Placing-and-sizing-art#sizing-the-art-using-a-script)
