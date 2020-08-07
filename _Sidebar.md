@@ -1,7 +1,7 @@
 # Layout
 * [Making a preset](./Making-a-preset)
 * [Placing and sizing art](./Placing-and-sizing-art)
-* Page Numbers
+* [Page Numbers](./Page-Numbers)
 * Table of Contents
 * Changing File Direction
 
