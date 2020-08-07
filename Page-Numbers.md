@@ -6,7 +6,8 @@
      * Setup the Master Without a Script
      * Apply the Page Numbers Master
 * Left to Right Documents
-     * Reference page numbers
+     * Reference Page Numbers
+     * Placing Page Numbers 
 
 ***
 # Document Order (RtL or LtR)
@@ -29,6 +30,8 @@ If your document is set up right to left, you can change the page number that th
 2. Select `Start Page Numbering at:`, change the number value, and hit `OK`. In this example, I'm starting from Page 3, since the first two pages are not my responsibility:
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-change-first-page.png" width=400>
+
+***
 
 
 # Right to Left Documents
@@ -57,3 +60,25 @@ If your document is set up right to left, you can change the page number that th
 
 2. The placement might look weird, so move the text frame in the Master until it fits the art.
      * If you can't get the page numbers to align correctly, you might need to edit your art placement. I recommend using guides for this reason, as mentioned in the article on [placing and sizing art](/Placing-and-sizing-art#sizing-the-art-using-a-script)
+
+***
+
+# Left to Right Documents
+## Reference Page Numbers
+(optional)
+
+If you're easily confused by page numbers, I recommend running [RtL Page Nums](https://github.com/saraoswald/Manga-Scripts/blob/master/RtL%20Page%20Nums.js). It creates non-printing numbers at the bottom of the screen that correspond to the actual book page for reference. 
+
+For example, in a 198-page document, the InDesign page numbers here are 58-59, but the actual book pages are 141-140. (198 - 58 = 140)
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-fake-page-nums.png" width=600>
+
+You can change the appearance by editing the `Hidden Page Numbers` Object Style that the script creates. 
+
+## Placing Page Numbers 
+1. In A-Master, place vertical and horizontal guides approximately where you'd like page numbers to be positioned.
+2. Create a new Paragraph Style with the name "Page Numbers", and set it to whatever style you'd like (you can change this later). 
+3. With the `Page Numbers` Paragraph Style selected and the Type Tool (T), draw a text box on a page where you'd like to add a page number. 
+4. Align the text box with the guides from the Master spread, and adjust those guides if needed. 
+5. Change the text box contents to the current page number. 
+6. Repeat Steps 3-6 for the remaining pages that need to be numbered.
