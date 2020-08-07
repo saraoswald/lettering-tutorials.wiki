@@ -28,6 +28,12 @@ If you buy a font that your publisher doesn't have the license to, you will have
 
 # Choosing Fonts
 There are several categories of fonts you will need in manga, and it varies from series to series. Your publisher may have rules (i.e., only use Wild Words for dialogue), so refer to your editor or style guide first. 
+* [Dialogue](#dialogue)
+* [Narration/Caption](#narration--caption)
+* [Flashback](#flashback)
+* [Asides](#asides)
+* [Sound Effects](#sound-effects)
+* [Design Elements](#design-elements)
 
 **I'm not listing any specific fonts because it's your responsibility as a designer to make these decisions.**
 
@@ -63,8 +69,23 @@ Asides are the handwritten text that often appear on the sides of speech balloon
 * Is it still legible when scaled down, or is it too messy?
 
 ## Sound Effects
+Unless you're specifically asked to draw sound effects by hand, using fonts can save a lot of time, maintain stylistic continuity across chapters, and make corrections a breeze.
+
+[The sources above](#font-licenses) have a lot of great paid and unpaid fonts for SFX. 
+
 ## Design Elements
+Other miscellaneous elements you might need to choose fonts for: 
+* Table of Contents
+* Chapter Numbers and Titles 
+* Author's notes and asides
+* Recap pages
 
 # Preparing Font Samples
+It's a good idea to prepare font samples for your editor to review even if you weren't asked for one. It's much easier to make changes **before** you've lettered 198 pages with a font that doesn't work. 
+1. Create a cover page listing the fonts (dialogue, caption, etc) you want to be reviewed
+2. Choose 1 or more pages that best illustrate how they'd all look together
+     * Use Paragraph Styles on your text frames to make it easy to swap out fonts
+3. Repeat Steps 1 - 2 if you want to show off alternates
 
 # Exporting Fonts
+> coming soon 2 a repo near u
