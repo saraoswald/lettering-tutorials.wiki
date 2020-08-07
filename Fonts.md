@@ -39,16 +39,29 @@ Choosing a dialogue font is the most important font decision you can make. Manga
 * Does this font fit the stylistic tone of the art?
 * Am I going to be using macrons (&#333;, &#363;) in this series, and does this font have them? 
 * Does this font have crossbar-I glyphs? 
+     * Sometimes this glyph is mapped to |, but many modern CC/BB fonts use contextual ligatures that change it for you
 * Do I need Italic, Bold, and Bold Italic styles, and does this font have them? 
      * It's not recommended to simulate italic and bold styles. Choose a font that has them already.
 * Does this art have mostly thin balloons, and am I going to have a hard time fitting this wide font in them?
      * It's not recommended to reduce the width of a font beyond 85%. Choose a narrower font if possible. 
 * Does this font have a lowercase set that I could potentially use elsewhere in the book? 
+* Does this font have glyphs specifically seen in manga, like hearts and music notes?
 
 ## Narration / Caption
+Caption fonts should have a similar feel to the dialogue font, and you should still be aware of the glyphs that a particular font has. Many comics actually use the same font for dialogue and caption, but with distinct styles:
+* All caps dialogue font / mixed case caption font
+* All caps dialog font / italic, all caps caption font
 
+## Flashback
+It's very useful to have a different style for flashbacks, so that the reader immediately knows that the dialogue is past tense. It's a good idea to pick one from the beginning, even if you only wind up using it once. Better safe than continuity error. 
 
 ## Asides
+Asides are the handwritten text that often appear on the sides of speech balloons. Handwritten-style fonts are popular, but they can be tricky to work with. Some things to consider:
+* Does this font compliment the dialogue font? 
+* Does this font look good stacked vertically? Or does even changing the leading leave too much whitespace? 
+* Does this font have all the glyphs that I need (macrons, crossbar-I's)?
+* Is it still legible when scaled down, or is it too messy?
+
 ## Sound Effects
 ## Design Elements
 
