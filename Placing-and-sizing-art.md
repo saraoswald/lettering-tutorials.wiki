@@ -1,3 +1,19 @@
+**Outline:**
+* [What are all these lines?](#what-are-all-these-lines)
+     * [InDesign Bleed, Trim, and Margin](#indesign-bleed-trim-and-margin)
+     * [Additional Guides](#additional-guides)
+* [Select a starting page](#select-a-starting-page)
+* [Placing the art](#placing-the-art)
+     * [Placing the art using a script](#placing-the-art-using-a-script)
+     * [Placing the art manually](#placing-the-art-manually)
+* [Sizing the art](#sizing-the-art)
+     * [Determine Art Scale](#determine-art-scale)
+     * [Sizing the art using a script](#sizing-the-art-using-a-script)
+     * [Sizing the art manually](#sizing-the-art-manually)
+* [General Placement Comments](#general-placement-comments)
+
+***
+
 # What are all these lines? 
 ## InDesign Bleed, Trim, and Margin
 When we set up our InDesign document, we set a bleed and margin value. Those are important in printing because pages shift as they're cut, and you can read more on bleed [here](https://en.wikipedia.org/wiki/Bleed_(printing)). 
