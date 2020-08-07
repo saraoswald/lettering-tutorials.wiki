@@ -25,7 +25,7 @@ You may not get to choose which page binding direction to use. **Check with your
 To change the binding direction on a **new** document, run [Set Binding Right to Left](https://github.com/saraoswald/Manga-Scripts/blob/master/Set%20Binding%20Right%20to%20Left.js). Initialize Document does step this automatically.
 
 # Select a starting page
-If your document is set up right to left, you can change the page number that the document starts at. This is useful if you aren't going to be working on pages like the Table of Contents. 
+If your document is set up right to left, you can change the page number that the document starts at. This is useful if you aren't going to be working on pages like the Table of Contents, or if you're working on a chapter that doesn't start at page 1. 
 1. From the Pages Panel, select the options menu (little hamburger in the top right corner). Select `Numbering & Section Options...`
 2. Select `Start Page Numbering at:`, change the number value, and hit `OK`. In this example, I'm starting from Page 3, since the first two pages are not my responsibility:
 
