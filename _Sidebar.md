@@ -4,7 +4,7 @@
 * [Page Numbers](./Page-Numbers)
 
 # Typesetting
-* Fonts
+* [Fonts](./Fonts)
 * Text Placement and Balancing
 
 # Sound Effects
