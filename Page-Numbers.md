@@ -75,6 +75,8 @@ For example, in a 198-page document, the InDesign page numbers here are 58-59, b
 
 You can change the appearance by editing the `Hidden Page Numbers` Object Style that the script creates. 
 
+Alternatively, you can reference the Links Panel to see the image file name that's linked to any given page. 
+
 ## Placing Page Numbers 
 1. In A-Master, place vertical and horizontal guides approximately where you'd like page numbers to be positioned.
 2. Create a new Paragraph Style with the name "Page Numbers", and set it to whatever style you'd like (you can change this later). 
