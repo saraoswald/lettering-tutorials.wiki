@@ -1,10 +1,10 @@
 **Outline:**
-* Font Licenses
-     * Free Fonts 
-     * Paid Fonts
-* Choosing Fonts
-* Preparing Font Samples
-* Exporting Fonts
+* [Font Licenses](#font-licenses)
+     * [Free Fonts](#free-fonts)
+     * [Paid Fonts](#paid-fonts)
+* [Choosing Fonts](#choosing-fonts)
+* [Preparing Font Samples](#preparing-font-samples)
+* [Exporting Fonts](#exporting-fonts)
 
 ***
 
