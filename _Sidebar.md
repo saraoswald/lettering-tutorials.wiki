@@ -3,7 +3,6 @@
 * [Placing and sizing art](./Placing-and-sizing-art)
 * [Page Numbers](./Page-Numbers)
 * Table of Contents
-* Changing File Direction
 
 # Typesetting
 # Sound Effects
