@@ -1,13 +1,13 @@
 **Outline:**
-* Document Order (RtL or LtR)
-* Select a Starting Page
-* Right to Left Documents
-     * Setup the Master With a Script
-     * Setup the Master Without a Script
-     * Apply the Page Numbers Master
-* Left to Right Documents
-     * Reference Page Numbers
-     * Placing Page Numbers 
+* [Document Order (RtL or LtR)](#document-order-rtl-or-ltr)
+* [Select a Starting Page](#select-a-starting-page)
+* [Right to Left Documents](#right-to-left-documents)
+     * [Setup the Master With a Script](#setup-the-master-with-a-script)
+     * [Setup the Master Without a Script](#setup-the-master-without-a-script)
+     * [Apply the Page Numbers Master](#apply-the-page-numbers-master)
+* [Left to Right Documents](#left-to-right-documents)
+     * [Reference Page Numbers](#reference-page-numbers)
+     * [Placing Page Numbers](#placing-page-numbers)
 
 ***
 # Document Order (RtL or LtR)
