@@ -4,6 +4,7 @@
 * Right to Left Documents
      * Setup the Master With a Script
      * Setup the Master Without a Script
+     * Apply the Page Numbers Master
 * Left to Right Documents
      * Reference page numbers
 
@@ -35,7 +36,8 @@ If your document is set up right to left, you can change the page number that th
 1. If you used [Initialize Document](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Initialize%20Document.jsx) as recommended [earlier in this guide](./Placing-and-sizing-art#placing-the-art-using-a-script), you should have a second Master that shows in the Pages Panel as `B-Master`. If not, then run [Add Guides and Page Numbers](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Add%20Guides%20and%20Page%20Numbers.jsx).
      * For help installing scripts, see [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign)
 2. Using the Pages Panel, double-click on the `B-Master` spread so that it can be edited. 
-3. The `B`s show you where and how page numbers will appear, so edit their style and position as needed.
+3. The `B`s show you where and how page numbers will appear, so edit their style and position as needed. 
+4. Continue to [Apply the Page Numbers Master](#apply-the-page-numbers-master).
 
 ## Setup the Master Without a Script
 1. Create a new Master in the Pages Panel by selecting the options menu (hamburger icon in the top right of the panel), and clicking `New Master...`. Fill out the fields with the following settings, and then hit `OK`:
@@ -44,11 +46,14 @@ If your document is set up right to left, you can change the page number that th
      * Based on Master: **A-Master**
      * Number of Pages: **2**
 2. Confirm in the Pages Panel that you are viewing the `B-Master` Master. 
-3. 
+3. Using the Type Tool (T), create a text frame at the bottom of the left-hand page of the spread. To insert the page number variable in the text frame, go to `Type > Insert Special Character > Markers > Current Page Number`. It should appear as a `B` in the text frame for now. 
+4. Repeat Step 3 for the right-hand page on the spread. 
+5. Style both page number text frames as needed.
+6. Continue to [Apply the Page Numbers Master](#apply-the-page-numbers-master).
 
 ## Apply the Page Numbers Master
-1. To apply page numbers, right-click on a page in the Pages Panel, and then select `Apply Master to Pages...`. In the popup, select `B-Master`, make sure the `To Pages:` field includes all the pages you want, and hit `OK`.
+1. To add page numbers, right-click on a page in the Pages Panel, and then select `Apply Master to Pages...`. In the popup, select `B-Master`, make sure the `To Pages:` field includes all the pages you want, and hit `OK`.
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-apply-master.png" width=400>
 
 2. The placement might look weird, so move the text frame in the Master until it fits the art.
-     * If you can't get the page numbers to align correctly, you might need to edit your page placement. I recommend using guides for this reason, as mentioned in the article on [placing and sizing art](/Placing-and-sizing-art#sizing-the-art-using-a-script)
+     * If you can't get the page numbers to align correctly, you might need to edit your art placement. I recommend using guides for this reason, as mentioned in the article on [placing and sizing art](/Placing-and-sizing-art#sizing-the-art-using-a-script)
