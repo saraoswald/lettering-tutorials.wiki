@@ -1,0 +1,48 @@
+**Outline:**
+* Document Order (RtL or LtR)
+* Select a Starting Page
+* Right to Left Documents
+     * RtL With a Script
+     * RtL Without a Script
+* Left to Right Documents
+     * Reference page numbers
+
+***
+# Document Order (RtL or LtR)
+Manga is primarily published right to left these days, which can be a hassle when (English) InDesign is set up to only ever work left to right. If you're given a template, you can determine if the page binding is RtL or LtR by checking out the Pages Panel. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-doc-order.png" width=500>
+
+RtL documents have some advantages: 
+- you work from the top of the document to the bottom like you'd expect
+- page numbers can be handled automatically
+- navigating between pages is more simple (you don't have to do math to find the page in ID)
+
+You may not get to choose which page binding direction to use. **Check with your client to confirm page binding direction before you start work.**
+
+To change the binding direction on a **new** document, run [Set Binding Right to Left](https://github.com/saraoswald/Manga-Scripts/blob/master/Set%20Binding%20Right%20to%20Left.js). Initialize Document does step this automatically.
+
+# Select a starting page
+If your document is set up right to left, you can change the page number that the document starts at. This is useful if you aren't going to be working on pages like the Table of Contents. 
+1. From the Pages Panel, select the options menu (little hamburger in the top right corner). Select `Numbering & Section Options...`
+2. Select `Start Page Numbering at:`, change the number value, and hit `OK`. In this example, I'm starting from Page 3, since the first two pages are not my responsibility:
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-change-first-page.png" width=400>
+
+
+# Right to Left Documents
+## RtL With a Script
+1. If you used [Initialize Document](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Initialize%20Document.jsx) as recommended [earlier in this guide](./Placing-and-sizing-art#placing-the-art-using-a-script), you should have a second Master that shows in the Pages Panel as `B-Master`. If not, then run [Add Guides and Page Numbers](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Add%20Guides%20and%20Page%20Numbers.jsx).
+     * For help installing scripts, see [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign)
+2. Using the Pages Panel, double-click on the `B-Master` spread so that it can be edited. 
+3. The `B`s show you where and how page numbers will appear. 
+
+
+## RtL Without a Script
+1. Create a new Master in the Pages Panel by selecting the options menu (hamburger icon in the top right of the panel), and clicking `New Master...`. Fill out the fields with the following settings, and then hit `OK`:
+     * Prefix: **B**
+     * Name: **Master**
+     * Based on Master: **A-Master**
+     * Number of Pages: **2**
+2. Confirm in the Pages Panel that you are viewing the `B-Master` Master. 
+3. 
