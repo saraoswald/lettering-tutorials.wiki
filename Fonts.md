@@ -5,6 +5,9 @@
 * [Choosing Fonts](#choosing-fonts)
 * [Preparing Font Samples](#preparing-font-samples)
 * [Exporting Fonts](#exporting-fonts)
+     * [Missing Fonts](#missing-fonts)
+     * [Protected Fonts](#protected-fonts)
+     * [Outlining Text](#outlining-text)
 
 ***
 
@@ -79,6 +82,7 @@ Other miscellaneous elements you might need to choose fonts for:
 * Chapter Numbers and Titles 
 * Author's notes and asides
 * Recap pages
+* Translation Notes
 
 # Preparing Font Samples
 It's a good idea to prepare font samples for your editor to review even if you weren't asked for one. It's much easier to make changes **before** you've lettered 198 pages with a font that doesn't work. 
@@ -91,7 +95,7 @@ It's a good idea to prepare font samples for your editor to review even if you w
 When you're preparing final files to send to prepress, your text frames are live text, so it's very important that any font files you've used are included.
 In the Package dialog (`File > Package`), you can review any protected or missing fonts. 
 
-(Mac-specific) If you're using a font manager like FontBase, open the system font manager Font Book to make sure that you only have **one** copy of the font file installed on your computer. InDesign unfortunately won't export the font at all if there are duplicates. 
+**(Mac-specific)** If you're using a font manager like FontBase, open the system font manager Font Book to make sure that you only have **one** copy of the font file installed on your computer. InDesign unfortunately won't export the font at all if there are duplicates. 
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/package-dialog-fonts.png" width=500>
 
@@ -106,7 +110,7 @@ Check if your publisher uses Adobe Fonts, and if not you'll have to use `Type > 
 ## Outlining Text 
 Outlining text converts the fonts to vectors, so that anyone can view them without the font file. You will no longer be able to edit the text normally after creating outlines, so it's a good idea to save an extra .indd before outlining as a backup. 
 
-This is not recommended for heavy use, and you should absolutely not be converting dialogue, captions, and asides to outlines. 
+This is not recommended for heavy use, and you should absolutely not be converting dialogue, captions, and asides to outlines across the book. 
 
 1. Select a text frame
 2. Select `Type > Create Outlines` (or `shift + cmd + O`)
