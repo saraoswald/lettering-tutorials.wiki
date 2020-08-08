@@ -13,6 +13,9 @@
 
 # Font Licenses
 **Always check with your editor if you have questions about using a particular font.** Fonts are intellectual property, and using them without the right license is a crime.
+
+Always check a font's license before using it.
+
 ## Free Fonts 
 [OFL (Open Font License)](https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL) is the golden standard for free fonts. As long as you're not selling the font itself, you can use it as you please.
 * [Google Fonts](https://fonts.google.com/) are a good source for OFL fonts. It's easy to filter and search for fonts, and it's easy to download them. 
