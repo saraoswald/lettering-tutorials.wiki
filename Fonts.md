@@ -64,7 +64,7 @@ Choosing a dialogue font is the most important font decision you can make. Manga
 ## Narration / Caption
 Caption fonts should have a similar feel to the dialogue font, and you should still be aware of the glyphs that a particular font has. Many comics actually use the same font for dialogue and caption, but with distinct styles:
 * All caps dialogue font / mixed case caption font
-* All caps dialog font / italic, all caps caption font
+* All caps dialogue font / italic, all caps caption font
 
 ## Flashback
 It's very useful to have a different style for flashbacks, so that the reader immediately knows that the dialogue is past tense. It's a good idea to pick one from the beginning, even if you only wind up using it once. Better safe than continuity error. 
