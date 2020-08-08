@@ -108,7 +108,7 @@ In the Package dialog (`File > Package`), you can review any protected or missin
 If a font is listed as missing, that means that InDesign can't find the font file. Use `Type > Find/Replace Font` to replace it with another font. 
 
 ## Protected Fonts
-If you're using Adobe Fonts (included in Creative Cloud), you may see some listed as "Protected". InDesign will not export these fonts, and whoever opens your .indd will have to also have access to Adobe Fonts to see them.  
+If you're using Adobe Fonts (included in Creative Cloud, previously named Typekit), you may see some listed as "Protected". InDesign will not export these fonts, and whoever opens your .indd will have to also have access to Adobe Fonts to see them.  
 
 Check if your publisher uses Adobe Fonts, and if not you'll have to use `Type > Find/Replace Font` to either [outline every instance of the font](#outlining-text) or replace it with another font entirely. 
 
