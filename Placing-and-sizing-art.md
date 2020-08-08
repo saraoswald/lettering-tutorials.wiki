@@ -72,7 +72,7 @@ This guide assumes you are not printing at the same dimensions as the original J
 1. [Determine a good scale](#determine-art-scale) to use across the whole book. You might need to test it out on a couple pages. 
 2. Run [Position.js](https://github.com/saraoswald/Manga-Scripts/blob/master/position.js). (See [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
 3. Enter the scale(s) you calculated before, check the `Scale` checkboxes, and hit `OK`.
-4. Use Position.js in combination with trial and error to adjust the position of the pages. For example, though the scaling was correct on this page, it needed to be shifted 5px up and 9px right to meet the guides. Consistent placement makes page numbering easier.
+4. Use Position.js in combination with trial and error to adjust the position of the pages. For example, though the scaling was correct on this page, it needed to be shifted 5px up and 9px right to meet the guides. Consistent placement makes [page numbering](./Page-Numbers) easier.
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-page-nudging.png" width=500>
 
 5. Go through the book spread by spread, manually adjusting pages as needed.
