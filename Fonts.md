@@ -31,7 +31,7 @@ Depending on the publisher and their license agreement, you may be able to ask y
 If you buy a font that your publisher doesn't have the license to, you will have to convert every use of that font to outlines before turning in final files. See [Exporting Fonts](#exporting-fonts) below.
 
 * [Comicraft](https://comicbookfonts.com/) is one of the most popular foundries, and most dialogue fonts you see these days are Comicraft. They often run sales that they advertise on [their social media](https://twitter.com/Comicraft), and they run a sale every New Years Day where all their fonts are $20.
-* [Blambot](https://blambot.com/) is another popular foundry. The free "Non-profit/Indie Comics" license does not apply to manga, so do not choose it for manga projects. Often runs sales advertised via [social media](https://twitter.com/blambot). 
+* [Blambot](https://blambot.com/) is another popular foundry. The free "Non-profit/Indie Comics" license does not apply to mainstream (non-indie) manga, so do not choose it for manga projects. Often runs sales advertised via [social media](https://twitter.com/blambot). 
 * [Fando Fonts](http://fandofonts.com/) has paid, pay-what-you-wish, and free fonts suitable for comic book lettering.
 
 # Choosing Fonts
