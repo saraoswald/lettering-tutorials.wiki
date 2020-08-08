@@ -62,7 +62,7 @@ Caption fonts should have a similar feel to the dialogue font, and you should st
 It's very useful to have a different style for flashbacks, so that the reader immediately knows that the dialogue is past tense. It's a good idea to pick one from the beginning, even if you only wind up using it once. Better safe than continuity error. 
 
 ## Asides
-Asides are the handwritten text that often appear on the sides of speech balloons. Handwritten-style fonts are popular, but they can be tricky to work with. Some things to consider:
+Asides are the handwritten text that often appears on the sides of speech balloons. Handwritten-style fonts are popular, but they can be tricky to work with. Some things to consider:
 * Does this font compliment the dialogue font? 
 * Does this font look good stacked vertically? Or does even changing the leading leave too much whitespace? 
 * Does this font have all the glyphs that I need (macrons, crossbar-I's)?
