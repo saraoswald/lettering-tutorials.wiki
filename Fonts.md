@@ -20,6 +20,7 @@
 [OFL (Open Font License)](https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL) is the golden standard for free fonts. As long as you're not selling the font itself, you can use it as you please.
 * [Google Fonts](https://fonts.google.com/) are a good source for OFL fonts. It's easy to filter and search for fonts, and it's easy to download them. 
 * [Font Squirrel](https://www.fontsquirrel.com/) have many OFL fonts, but make sure to check the license before downloading.
+* [Creative Market](https://creativemarket.com/free-goods) has different free fonts available every week.
 
 ## Paid Fonts
 
@@ -31,6 +32,7 @@ If you buy a font that your publisher doesn't have the license to, you will have
 
 * [Comicraft](https://comicbookfonts.com/) is one of the most popular foundries, and most dialogue fonts you see these days are Comicraft. They often run sales that they advertise on [their social media](https://twitter.com/Comicraft), and they run a sale every New Years Day where all their fonts are $20.
 * [Blambot](https://blambot.com/) is another popular foundry. The free "Non-profit/Indie Comics" license does not apply to manga, so do not choose it for manga projects. Often runs sales advertised via [social media](https://twitter.com/blambot). 
+* [Fando Fonts](http://fandofonts.com/) has paid, pay-what-you-wish, and free fonts suitable for comic book lettering.
 
 # Choosing Fonts
 There are several categories of fonts you will need in manga, and it varies from series to series. Your publisher may have rules (i.e., only use Wild Words for dialogue), so refer to your editor or style guide first. 
