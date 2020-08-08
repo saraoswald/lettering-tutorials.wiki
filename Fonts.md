@@ -115,7 +115,7 @@ Check if your publisher uses Adobe Fonts, and if not you'll have to use `Type > 
 ## Outlining Text 
 Outlining text converts the fonts to vectors, so that anyone can view them without the font file. You will no longer be able to edit the text normally after creating outlines, so it's a good idea to save an extra .indd before outlining as a backup. 
 
-This is not recommended for heavy use, and you should absolutely not be converting dialogue, captions, and asides to outlines across the book. 
+This is not recommended for heavy use, and you should absolutely not be converting dialogue, captions, and asides to outlines across the book. It's common for editorial changes to be made to the translation after lettering is complete, which is why submitting live text is so important.
 
 1. Select a text frame
 2. Select `Type > Create Outlines` (or `shift + cmd + O`)
