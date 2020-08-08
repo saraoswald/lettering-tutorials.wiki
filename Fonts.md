@@ -23,8 +23,8 @@ Depending on the publisher and their license agreement, you may be able to ask y
 
 If you buy a font that your publisher doesn't have the license to, you will have to convert every use of that font to outlines before turning in final files. See [Exporting Fonts](#exporting-fonts) below.
 
-* [Comicraft](https://comicbookfonts.com/) is one of the most popular foundries, and most dialogue fonts you see these days are Comicraft. They often run sales that they advertise on their social media, and they run a sale every New Years Day where all their fonts are $20.
-* [Blambot](https://blambot.com/) is another popular foundry. The free "Non-profit/Indie Comics" license does not apply to manga, so do not choose it for manga projects. Often runs sales advertised via social media. 
+* [Comicraft](https://comicbookfonts.com/) is one of the most popular foundries, and most dialogue fonts you see these days are Comicraft. They often run sales that they advertise on [their social media](https://twitter.com/Comicraft), and they run a sale every New Years Day where all their fonts are $20.
+* [Blambot](https://blambot.com/) is another popular foundry. The free "Non-profit/Indie Comics" license does not apply to manga, so do not choose it for manga projects. Often runs sales advertised via [social media](https://twitter.com/blambot). 
 
 # Choosing Fonts
 There are several categories of fonts you will need in manga, and it varies from series to series. Your publisher may have rules (i.e., only use Wild Words for dialogue), so refer to your editor or style guide first. 
@@ -83,9 +83,32 @@ Other miscellaneous elements you might need to choose fonts for:
 # Preparing Font Samples
 It's a good idea to prepare font samples for your editor to review even if you weren't asked for one. It's much easier to make changes **before** you've lettered 198 pages with a font that doesn't work. 
 1. Create a cover page listing the fonts (dialogue, caption, etc) you want to be reviewed
-2. Choose 1 or more pages that best illustrate how they'd all look together
+2. Choose 1 or more pages that best illustrate how they look together
      * Use Paragraph Styles on your text frames to make it easy to swap out fonts
 3. Repeat Steps 1 - 2 if you want to show off alternates
 
 # Exporting Fonts
-> coming soon 2 a repo near u
+When you're preparing final files to send to prepress, your text frames are live text, so it's very important that any font files you've used are included.
+In the Package dialog (`File > Package`), you can review any protected or missing fonts. 
+
+(Mac-specific) If you're using a font manager like FontBase, open the system font manager Font Book to make sure that you only have **one** copy of the font file installed on your computer. InDesign unfortunately won't export the font at all if there are duplicates. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/package-dialog-fonts.png" width=500>
+
+## Missing Fonts
+If a font is listed as missing, that means that InDesign can't find the font file. Use `Type > Find/Replace Font` to replace it with another font. 
+
+## Protected Fonts
+If you're using Adobe Fonts (included in Creative Cloud), you may see some listed as "Protected". InDesign will not export these fonts, and whoever opens your .indd will have to also have access to Adobe Fonts to see them.  
+
+Check if your publisher uses Adobe Fonts, and if not you'll have to use `Type > Find/Replace Font` to either [outline every instance of the font](#outlining-text) or replace it with another font entirely. 
+
+## Outlining Text 
+Outlining text converts the fonts to vectors, so that anyone can view them without the font file. You will no longer be able to edit the text normally after creating outlines, so it's a good idea to save an extra .indd before outlining as a backup. 
+
+This is not recommended for heavy use, and you should absolutely not be converting dialogue, captions, and asides to outlines. 
+
+1. Select a text frame
+2. Select `Type > Create Outlines` (or `shift + cmd + O`)
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/outlined-text.png" width=500>
