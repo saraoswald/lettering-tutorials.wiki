@@ -55,6 +55,7 @@ If your document is set up right to left, you can change the page number that th
 6. Continue to [Apply the Page Numbers Master](#apply-the-page-numbers-master).
 
 ## Apply the Page Numbers Master
+(optional) If you're working on a single chapter in your InDesign file that starts on, say, page 101, make sure to [change the starting page of your document](#select-a-starting-page). 
 1. To add page numbers, right-click on a page in the Pages Panel, and then select `Apply Master to Pages...`. In the popup, select `B-Master`, make sure the `To Pages:` field includes all the pages you want, and hit `OK`.
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-apply-master.png" width=400>
 
