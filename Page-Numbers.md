@@ -81,7 +81,13 @@ Alternatively, you can reference the Links Panel to see the image file name that
 ## Placing Page Numbers 
 1. In A-Master, place vertical and horizontal guides approximately where you'd like page numbers to be positioned.
 2. Create a new Paragraph Style with the name "Page Numbers", and set it to whatever style you'd like (you can change this later). 
-3. With the `Page Numbers` Paragraph Style selected and the Type Tool (T), draw a text box on a page where you'd like to add a page number. 
+3. With the `Page Numbers` Paragraph Style selected and the Type Tool (T), draw a text box on a page where you'd like to add a page number. If you're using a separate layer for page numbers, make sure to have it selected.
 4. Align the text box with the guides from the Master spread, and adjust those guides if needed. 
 5. Change the text box contents to the current page number. 
 6. Repeat Steps 3-6 for the remaining pages that need to be numbered.
+
+Finished pages should look something like this:
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-ltr-page-nums.png" width="700" alt="A document laid out in a left-to-right format with both printing and non-printing page numbers">
+
+Notice above how the guides make art and page number placement more uniform and streamlined. 
