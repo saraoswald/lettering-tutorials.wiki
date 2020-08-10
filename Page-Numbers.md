@@ -72,7 +72,7 @@ If you're easily confused by page numbers, I recommend running [RtL Page Nums](h
 
 For example, in a 198-page document, the InDesign page numbers here are 58-59, but the actual book pages are 141-140. (198 - 58 = 140)
 
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-fake-page-nums.png" width=600>
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-fake-page-nums.png" width=700>
 
 You can change the appearance by editing the `Hidden Page Numbers` Object Style that the script creates. 
 
