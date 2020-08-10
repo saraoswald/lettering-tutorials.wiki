@@ -9,7 +9,7 @@
      * [Determine Art Scale](#determine-art-scale)
      * [Sizing the art using a script](#sizing-the-art-using-a-script)
      * [Sizing the art manually](#sizing-the-art-manually)
-* [Resizing a Lettered Page]()
+* [Resizing a Lettered Page](#resizing-a-lettered-page)
 * [General Placement Comments](#general-placement-comments)
 
 ***
