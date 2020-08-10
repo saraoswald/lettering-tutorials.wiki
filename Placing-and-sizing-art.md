@@ -9,6 +9,7 @@
      * [Determine Art Scale](#determine-art-scale)
      * [Sizing the art using a script](#sizing-the-art-using-a-script)
      * [Sizing the art manually](#sizing-the-art-manually)
+* [Resizing a Lettered Page]()
 * [General Placement Comments](#general-placement-comments)
 
 ***
@@ -87,6 +88,15 @@ The steps below are done so that all of the odd pages are sized, and **then** al
 6. Repeat Step 5 for all the remaining odd pages. 
 7. Repeat Steps 1-6, except for all the even pages now.
 8. Go through the book spread by spread, manually adjusting pages as needed.
+
+# Resizing a Lettered Page
+Once a page has been lettered, adjusting the size and position of the art can be tricky in InDesign. All of the text on the page has to be scaled at the same time as the background image, but the base image frame should be kept the same size. 
+1. Select everything on the page, dragging your mouse with the Selection Tool (`V`, `Escape`). Hold shift and select the art inside of the base image frame. 
+     * (Optional) Use [Select All on Page](https://github.com/saraoswald/Manga-Scripts/blob/master/Select%20All%20on%20Page.js) to do this automatically
+2. Use `Object > Transform > Scale...` to change the scale of the page, and `Object > Transform > Move...` (or the Selection Tool and arrow keys) to shift the page around
+     * (Optional) Set `Scale...` to a Keyboard Shortcut for fast access
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-resize-demo.gif" width=500>
+
 
 ## General Placement Comments
 
