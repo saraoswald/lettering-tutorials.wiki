@@ -67,6 +67,12 @@ Some tips:
 # Sizing the art
 This guide assumes you are not printing at the same dimensions as the original Japanese, and that you aren't working off of the original INDD files. This process is varies across publishers and even across editors, so take this section with a grain of salt.
 
+American book sizes generally have a skinnier dimension compared to a Japanese tankobon, and some art doesn't have much leeway in the bleed to allow you to move the page around. A perfect 1:1 with the Japanese edition isn't always going to happen, but try your best and ask your editor for guidance.
+
+Consider, for example, how a book originally published as 5" x 7" will have to be scaled up to be able to meet the bleed on 5" x 7.5" trim. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-book-size-comparison.png" width=500>
+
 ## Determine Art Scale 
 1. After art files have been [placed](#Placing-the-art) correctly across the book, select a spread to use as your reference. Try to pick a spread that has a panel composition representative of most pages in the book. 
 2. Use the Selection Tool (`V`) to select the art inside of the frame (either double-click, or single-click the concentric circle icon that appears as you hover over the frame).
@@ -110,6 +116,4 @@ Once a page has been lettered, adjusting the size and position of the art can be
 
 * Do not let unfinished art show up. This can be halftone, lineart, panel borders, etc. Everything showing inside of the bleed line should be finished art. 
 
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-trim-lineart.png" width=500>
-
-* American book sizes generally have a skinnier dimension compared to a Japanese tankobon, and some art doesn't have much leeway in the bleed to allow you to move the page around. A perfect 1:1 with the Japanese edition isn't always going to happen, but try your best and ask your editor for guidance. 
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-trim-lineart.png" width=500> 
