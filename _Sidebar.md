@@ -17,3 +17,4 @@
 * [Paul Starr's Scripts](https://github.com/papatangosierra/Manga-Scripts-for-Indesign)
 * [Sara's Scripts](https://github.com/saraoswald/Manga-Scripts)
 * [Letterer Buddy](https://github.com/RisingFog/InDesign-Scripts)
+* [Blambot's Lettering Tips](https://blambot.com/pages/lettering-tips)
