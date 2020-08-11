@@ -27,7 +27,7 @@ Whatever styles are selected will be used by the Text Tool (T) as the default. F
 
 # Centering Text
 ## Set Up Centered Alignment 
-InDesign will take a lot of the guesswork out of alignment for you. Use styles to center text vertically and horizontally with:
+InDesign will take a lot of the guesswork out of alignment for you. Use [styles](#set-up-styles) to center text vertically and horizontally with:
 * **Object Style Options:** `Text Frame General Options` > `Vertical Alignment` > `Center`
 * **Paragraph Style Options:** `Indents and Spacing` > `Alignment` > `Center`
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/style-centered-object.png" height=400>
