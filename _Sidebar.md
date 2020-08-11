@@ -5,7 +5,7 @@
 
 # Typesetting
 * [Fonts](./Fonts)
-* Text Placement and Balancing
+* [Text Placement and Balancing](./Text-Placement-and-Balancing)
 
 # Sound Effects
 # Retouch
