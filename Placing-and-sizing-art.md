@@ -16,9 +16,13 @@
 
 # What are all these lines? 
 ## InDesign Bleed, Trim, and Margin
-When we set up our InDesign document, we set a bleed and margin value. Those are important in printing because pages shift as they're cut, and you can read more on bleed [here](https://en.wikipedia.org/wiki/Bleed_(printing)). 
+When we set up our InDesign document, we set a **bleed** and **margin** value. Those are important in printing because pages shift as they're cut, and you can read more on bleed [here](https://en.wikipedia.org/wiki/Bleed_(printing)). 
 
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-trim-demo.png" width=450>
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-trim-demo.png" width=500>
+
+The space inside of the margin is sometimes referred to as the **safety**, so anything "placed outside the safety" is past the margin line in InDesign.
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-safety.png" width=500>
 
 ## Additional Guides
 If you're provided a template from your publisher, or you use the Initialize Document script [below](#placing-the-art-using-a-script), you may see additional guides on the inside of each page. This is the **Text Safety**. Its purpose is to prevent text from being at the very very edge of a printed page. 
