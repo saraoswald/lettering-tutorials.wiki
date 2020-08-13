@@ -3,6 +3,7 @@
      * [Free Fonts](#free-fonts)
      * [Paid Fonts](#paid-fonts)
 * [Choosing Fonts](#choosing-fonts)
+* [Using Fonts](#using-fonts)
 * [Preparing Font Samples](#preparing-font-samples)
 * [Exporting Fonts](#exporting-fonts)
      * [Missing Fonts](#missing-fonts)
@@ -88,6 +89,13 @@ Other miscellaneous elements you might need to choose fonts for:
 * Author's notes and asides
 * Recap pages
 * Translation Notes
+
+# Using Fonts
+Instead of using your operating system to input special characters, you can view **every glyph in a font via the Glyphs Panel**. You might be surprised what you can find!
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/glyphs-panel.png" width=400>
+
+Some fonts have the ability to change which glyph is shown based on the glyphs around it. This is useful for proper use of the crossbar-I, and for all the other features a font designer might code into the font. These features are called **ligatures**, and you can turn them on from [Paragraph Style Options](./Text-Placement-and-Balancing#set-up-styles) under `Basic Character Formats` > `Ligatures`.
 
 # Preparing Font Samples
 It's a good idea to prepare font samples for your editor to review even if you weren't asked for one. It's much easier to make changes **before** you've lettered 198 pages with a font that doesn't work. 
