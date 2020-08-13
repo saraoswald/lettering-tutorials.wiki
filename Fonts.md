@@ -35,7 +35,19 @@ If you buy a font that your publisher doesn't have the license to, you will have
 * [Blambot](https://blambot.com/) is another popular foundry. The free "Non-profit/Indie Comics" license does not apply to mainstream (non-indie) manga, so do not choose it for manga projects. Often runs sales advertised via [social media](https://twitter.com/blambot). 
 * [Fando Fonts](http://fandofonts.com/) has paid, pay-what-you-wish, and free fonts suitable for comic book lettering.
 
+
+
 # Choosing Fonts
+**Do not use the default fonts installed on your computer.** Unless you know that everyone who will open the InDesign file after you is using the same operating system as you, it's not a good idea. There are some fonts (like Helvetica and Courier) that are available on both Mac and Windows and are exceptions to this rule, but:
+1) You do not own a license to these fonts
+2) It's very difficult to install Mac fonts on Windows, and vice versa
+
+Time is money, and resolving issues with fonts after you've submitted a book can be easily avoided.
+
+
+***
+
+
 There are several categories of fonts you will need in manga, and it varies from series to series. Your publisher may have rules (i.e., only use Wild Words for dialogue), so refer to your editor or style guide first. 
 * [Dialogue](#dialogue)
 * [Narration/Caption](#narration--caption)
@@ -61,6 +73,8 @@ Choosing a dialogue font is the most important font decision you can make. Manga
      * It's not recommended to reduce the width of a font beyond 85%. Choose a narrower font if possible. 
 * Does this font have a lowercase set that I could potentially use elsewhere in the book? 
 * Does this font have glyphs specifically seen in manga, like hearts and music notes?
+
+**Note:** For more info on how to find which glyphs a font has, see [Using Fonts](#using-fonts)
 
 ## Narration / Caption
 Caption fonts should have a similar feel to the dialogue font, and you should still be aware of the glyphs that a particular font has. Many comics actually use the same font for dialogue and caption, but with distinct styles:
@@ -91,11 +105,15 @@ Other miscellaneous elements you might need to choose fonts for:
 * Translation Notes
 
 # Using Fonts
-Instead of using your operating system to input special characters, you can view **every glyph in a font via the Glyphs Panel**. You might be surprised what you can find!
+You can view **every glyph in a font via the Glyphs Panel**. This is easier than remembering keyboard mappings, and you can even use this panel to check if a certain glyph is available. You might be surprised what you can find!
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/glyphs-panel.png" width=400>
 
 Some fonts have the ability to change which glyph is shown based on the glyphs around it. This is useful for proper use of the crossbar-I, and for all the other features a font designer might code into the font. These features are called **ligatures**, and you can turn them on from [Paragraph Style Options](./Text-Placement-and-Balancing#set-up-styles) under `Basic Character Formats` > `Ligatures`.
+
+If your font supports them, you can also enable certain OpenType features in the Character Panel Options, such as Contextual Alternates and Discretionary Ligatures. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/character-panel-opentype.png" width=600>
 
 # Preparing Font Samples
 It's a good idea to prepare font samples for your editor to review even if you weren't asked for one. It's much easier to make changes **before** you've lettered 198 pages with a font that doesn't work. 
