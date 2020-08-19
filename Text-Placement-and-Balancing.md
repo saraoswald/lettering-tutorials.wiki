@@ -72,7 +72,7 @@ Whatever styles are selected will be used by the Text Tool (T) as the default. F
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/styles-panels.png" width=350>
 
 ## Styling Tricks
-Besides the ability to automatically [center text](#set-up-centered-alignment), here are some useful tricks that Styles can do. 
+Besides the ability to automatically [center text](#set-up-centered-alignment), here are some extra useful tricks that Styles can do. 
 
 ### Character Styles
 * **Faux Italics** 
@@ -84,8 +84,51 @@ Besides the ability to automatically [center text](#set-up-centered-alignment), 
 ### Paragraph Styles
 * **Leading Percentage**
     * Using the `(Auto)` leading in InDesign makes it easier to scale text on the fly, as you don't have to change both the size and leading every time.
-    * The `(Auto)` leading is calculated by 
+    * The `(Auto)` leading is calculated from a given paragraph's Auto-Leading Percentage. Edit it under `Justification` > `Auto-Leading`.
+        * e.g. if your font looks great at **7pt Font Size** and **8pt Leading**, the percentage would be **114%**
+            * `8 / 7 * 100 ~= 114.2857`
 
+## Crossbar-I
+Consult your publisher's style guide for rules on when to use the crossbar-I glyph. If it's not specified, then I recommend using [Blambot's guidance](https://blambot.com/pages/lettering-tips#gallery-1). 
+
+Depending on your font and the age of the file you have, the crossbar-I glyph may show up automatically, or it may be mapped to a different key. [See the guide on using fonts for more information.](./Fonts#using-fonts) 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-crossbar-i.png" width=500>
+
+***
+# Balancing Text
+When letterers balance text, we're trying to get it to look as much like a "diamond" as possible. This is part of the Western comic book letterers' canon, and you can read more about it in [Blambot's lettering tips](https://blambot.com/pages/lettering-tips#gallery-5). 
+
+Since manga letterers don't get to choose the shape of balloons, we have to make do with what we have.
+
+Some general guidelines: 
+- Shape the text so that it matches the shape of the balloon, with the top and bottom lines being shorter than the middle ones.
+- [Break words thoughtfully](#to-break-or-not-to-break).
+- Leave at least one letter's width between the text and the balloon's border.
+- In compound balloons, leave plenty of space between the blocks of text, keeping them separate with negative space.
+- You can decrease the horizontal width of a line to get it to fit, but more than a 6% decrease will look too noticeable. 
+- **If a piece of text just absolutely won't fit in a balloon, it's okay to ask your editor for an alternate translation.** Don't sacrifice readability for the sake of squeezing a long translation into a balloon. Words look different on a script than on the page. 
+
+## To Break or Not to Break
+When you're balancing text, **readability is always paramount**. Try not to break too many words, but if you have to, here are some of the easiest targets:
+- Compound words
+    - e.g. basket/ball, some/thing, lunch/time, news/paper
+- Honorifics
+    - e.g. Natori-/san, Yamada-/kun, Mitsuki-/chan
+
+Try your very best not to break: 
+- Proper nouns (names, places, etc)
+    - if you need to break a name, ask your editor how they'd prefer it to be broken, or if possible consult the kanji (e.g. Yama/shita)
+- Non-English words
+    - e.g. *wagashi*, *yakisoba*
+
+InDesign has its own dictionary to break words, but feel free to search for the word name + "definition" to get a dictionary breakdown of a given word (e.g. `em·bar·rass·ing`)
+
+## Balancing with scripts
+
+## Balancing without scripts
+
+***
 # Centering Text
 ## Set Up Centered Alignment 
 InDesign will take a lot of the guesswork out of alignment for you. Use [styles](#set-up-styles) to center text vertically and horizontally with:
