@@ -1,4 +1,21 @@
 **Outline:**
+* [Text Placement and Balancing](#text-placement-and-balancing)
+* [Placing Frames](#placing-frames)
+* [Formatting Text](#formatting-text)
+    * [Set up Styles](#set-up-styles)
+    * [Styling Tricks](#styling-tricks)
+    * [Crossbar-I](#crossbar-i)
+* [Balancing Text]
+    * [To Break or Not to Break](#to-break-or-not-to-break)
+    * [Balancing with Scripts](#balancing-with-scripts)
+    * [Balancing without Scripts](#balancing-without-scripts)
+* [Centering Text](#centering-text)
+    * [Set Up Centered Alignment](#set-up-centered-alignment)
+    * [Different Balloon Shapes](#different-balloon-shapes)
+        * [Perfect Ovals](#perfect-ovals)
+        * [Oddly Shaped Balloons](#oddly-shaped-balloons)
+        * [Butted Balloons](#butted-balloons)
+* [Asides](#asides)
 
 # Text Placement and Balancing
 This guide will cover typesetting in InDesign only. I don't have much experience typesetting in Photoshop, and I wouldn't recommend it unless you're explicitly asked to typeset in Photoshop. 
@@ -124,9 +141,9 @@ Try your very best not to break:
 
 InDesign has its own dictionary to break words, but feel free to search for the word name + "definition" to get a dictionary breakdown of a given word (e.g. `em·bar·rass·ing`)
 
-## Balancing with scripts
+## Balancing with Scripts
 
-## Balancing without scripts
+## Balancing without Scripts
 
 ***
 # Centering Text
