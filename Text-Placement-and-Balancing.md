@@ -101,3 +101,28 @@ Some publishers ask that you align it based on the visible whitespace. In other 
 Some publishers ask that you align it to the inferred shape of the balloon. Imagine where the balloon would be, and then align it as close to that center while leaving at least a character's space between the text and the frame edge.
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-centered-demo-4.png" width=400>
+
+# Asides
+An **aside** is dialogue that's spoken outside of a balloon, usually to illustrate casual or offhand speech. They're usually drawn by hand and therefore flattened into the artwork, and you will have to retouch/redraw the art beneath it. 
+
+Here are some common positions for asides to be in: 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/Asides_JP-placement.png" width=700>
+
+As demonstrated in the first example, placement of asides in speech balloons can be tight, since Japanese can be written vertically. It can be tempting to try to place an aside exactly where the Japanese was, but remember that readability always comes first. 
+
+Like all text placement, asides are subjective and vary widely. Before placing an aside, try to "read" the text first to get an idea of the flow of the panel. As a letterer, it's your responsibility to guide a reader's eyes across the page. 
+
+Place asides so that they complement the reading order of dialogue text. Here are some examples of localized placement, with the reading order highlighted. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/Asides_placement-1.png" width=700>
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/Asides_placement-2.png" width=700>
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/Asides_placement-3.png" width=750>
+
+By no means is this an exhaustive list -- every panel is different. Here are some general guidelines:
+- Readability is paramount
+- Try to match the style of the source as much as possible
+    - Does it have a stroke? 
+    - Does it overlap the balloon's border?
