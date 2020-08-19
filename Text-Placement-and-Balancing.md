@@ -71,6 +71,21 @@ Whatever styles are selected will be used by the Text Tool (T) as the default. F
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/styles-panels.png" width=350>
 
+## Styling Tricks
+Besides the ability to automatically [center text](#set-up-centered-alignment), here are some useful tricks that Styles can do. 
+
+### Character Styles
+* **Faux Italics** 
+    * If your font doesn't have italics, you can use Skew to simulate it, and a Character Style to keep track of how much you used
+    * `Advanced Character Options` > `Skew`
+* **Special Glyphs**
+    * If you're using a different font to bring up heart and star glyphs, you can keep track of which font you used by creating a Character Style
+
+### Paragraph Styles
+* **Leading Percentage**
+    * Using the `(Auto)` leading in InDesign makes it easier to scale text on the fly, as you don't have to change both the size and leading every time.
+    * The `(Auto)` leading is calculated by 
+
 # Centering Text
 ## Set Up Centered Alignment 
 InDesign will take a lot of the guesswork out of alignment for you. Use [styles](#set-up-styles) to center text vertically and horizontally with:
@@ -121,8 +136,8 @@ Place asides so that they complement the reading order of dialogue text. Here ar
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/Asides_placement-3.png" width=750>
 
-By no means is this an exhaustive list -- every panel is different. Here are some general guidelines:
-- Readability is paramount
-- Try to match the style of the source as much as possible
-    - Does it have a stroke? 
-    - Does it overlap the balloon's border?
+Every panel is different, and this is just to illustrate the importance of good placement. **Guide the reader's eyes across the panel.**
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/Asides_placement-full.png" width=750>
+
+Asides often have hand-drawn hearts, stars, music notes, faces, etc. Unless you're very lucky, they won't be placed in a convenient spot for the English translation. Feel free to move them or replace them with a pretty font's glyph. (Tutorial coming soon...)
