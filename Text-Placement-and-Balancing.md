@@ -5,7 +5,7 @@
     * [Set up Styles](#set-up-styles)
     * [Styling Tricks](#styling-tricks)
     * [Crossbar-I](#crossbar-i)
-* [Balancing Text]
+* [Balancing Text](#balancing-text)
     * [To Break or Not to Break](#to-break-or-not-to-break)
     * [Balancing with Scripts](#balancing-with-scripts)
     * [Balancing without Scripts](#balancing-without-scripts)
@@ -141,9 +141,23 @@ Try your very best not to break:
 
 InDesign has its own dictionary to break words, but feel free to search for the word name + "definition" to get a dictionary breakdown of a given word (e.g. `em·bar·rass·ing`)
 
+## Changing Text Size
+Your base "Dialogue" [Paragraph Style](#set-up-styles) should have a basic font size assigned to it (e.g. 7 pt)
+### Sizing The Fast Way
+1. [Set the Auto-Leading on your paragraph style proportionally](#paragraph-styles). 
+2. Set the Leading to `Auto` in your paragraph style (`Paragraph Style Options > Basic Character Formats > Leading`). 
+3. Go to `Preferences > Units & Increments > Keyboard Increments`. Adjust the `Size/Leading` setting to be `0.5 pt` (or whatever you want. I think the default is 2pt, which is really big). Click `OK`. 
+4. With a text frame selected, use the keyboard shortcut `Shift + CMD + ,` to decrease the font size and `Shift + CMD + .` to increase font size. Repeat as necessary. The leading will change automatically with the text. 
+
+### Sizing The Long Way
+1. Using the Character Panel (`Window > Type & Tables > Character`), select a different font size, either by entering a new number or using the incremental arrows. 
+2. Edit the Leading setting proportionally.
+
 ## Balancing with Scripts
+1. Place text into the frame. 
 
 ## Balancing without Scripts
+1. Place text into the frame. 
 
 ***
 # Centering Text
