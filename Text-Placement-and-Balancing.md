@@ -4,6 +4,8 @@
 * [Formatting Text](#formatting-text)
     * [Set up Styles](#set-up-styles)
     * [Changing Text Size](#changing-text-size)
+        * [Sizing The Fast Way](#sizing-the-fast-way)
+        * [Sizing The Long Way](#sizing-the-long-way)
     * [Styling Tricks](#styling-tricks)
     * [Crossbar-I](#crossbar-i)
 * [Balancing Text](#balancing-text)
@@ -156,10 +158,43 @@ Try your very best not to break:
 InDesign has its own dictionary to break words, but feel free to search for the word name + "definition" to get a dictionary breakdown of a given word (e.g. `em·bar·rass·ing`)
 
 ## Balancing with Scripts
-1. Place text into the frame. 
+Balancing text can involve repetitive mouse-wagging, so, if you like using the keyboard to save your wrist from RSI, I recommend using scripts.
+It takes a little bit of setup, but it saves a ton of time long-term.
+
+### Setup Balancing Scripts:
+1. Save [Squeeze Frame.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Squeeze%20Frame.js) twice - once as `Squeeze Frame In.js` and again as `Squeeze Frame Out.js` (See [How to Save Scripts](https://github.com/saraoswald/Manga-Scripts#the-fast-and-simple-way))
+2. Open `Squeeze Frame In.js` in any text editor. On line 8, make the squeezeFactor negative. Save.
+    * i.e. `var squeezeFactor = 0.25;` should become `var squeezeFactor = -0.25;`
+3. [Set these scripts to keyboard shortcuts.](https://github.com/saraoswald/Manga-Scripts#setting-up-keyboard-shortcuts)
+    * The shortcuts I use: 
+        * `Squeeze Frame In.js` = `CMD + ←`
+        * `Squeeze Frame Out.js` = `CMD + →`
+4. Set [Add Break to Bottom.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Bottom.js) and [Add Break to Top](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Top.js) to keyboard shortcuts as in Step 4. 
+    * The shortcuts I use: 
+        * `Add Break to Bottom.js` = `alt + 0`
+        * `Add Break to Top.js` = `alt + 1`
+
+### Using Balancing Scripts
+1. Select a frame with [text already placed](#placing-frames), where the text is [centered vertically and horizontally](#centering-text).
+2. Nudge the horizontal bounds in and out with the shortcuts you created in Step 3 of the [setup above](#setup-balancing-scripts).
+3. (optional) Add breaks between the first and last words of the balloon with the shortcuts you created in Step 4 of the [setup above](#setup-balancing-scripts).
+4. (optional) Continue to add breaks manually using `Shift + Enter` on your keyboard. **Note:** using `Shift + Enter` (line break) is different from `Enter` (Paragraph Break)
+    * If you use `Shift + Enter`, you can use the script [Remove Breaks](https://github.com/saraoswald/Manga-Scripts/blob/master/Remove%20Breaks.js) to clear out all your manual breaks to start over. 
+        * I have `Remove Breaks.js` set to `CMD + Enter`
+5. Repeat Steps 2-4 as necessary.
+
+The process should look something like this, completely without a mouse: 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-balacing-script-demo.gif" width=400>
 
 ## Balancing without Scripts
-1. Place text into the frame. 
+1. Select a frame with [text already placed](#placing-frames), where the text is [centered vertically and horizontally](#centering-text).
+2. Using the Selection Tool (`Escape`, `V`) and holding `alt`, drag the horizontal bounds until the text looks close to the shape you want. 
+3. Add breaks manually inside the text frame to balance.
+4. Repeat Steps 2-3 as necessary.
+    * **Note:** While editing text, you can use `Escape` to return to the Selection Tool 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-balacing-noscript-demo.gif" width=400>
 
 ***
 # Centering Text
