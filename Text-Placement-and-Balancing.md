@@ -11,6 +11,8 @@
 * [Balancing Text](#balancing-text)
     * [To Break or Not to Break](#to-break-or-not-to-break)
     * [Balancing with Scripts](#balancing-with-scripts)
+        * [Setup Balancing Scripts](#setup-balancing-scripts)
+        * [Using Balancing Scripts](#using-balancing-scripts)
     * [Balancing without Scripts](#balancing-without-scripts)
 * [Centering Text](#centering-text)
     * [Set Up Centered Alignment](#set-up-centered-alignment)
@@ -161,7 +163,7 @@ InDesign has its own dictionary to break words, but feel free to search for the 
 Balancing text can involve repetitive mouse-wagging, so, if you like using the keyboard to save your wrist from RSI, I recommend using scripts.
 It takes a little bit of setup, but it saves a ton of time long-term.
 
-### Setup Balancing Scripts:
+### Setup Balancing Scripts
 1. Save [Squeeze Frame.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Squeeze%20Frame.js) twice - once as `Squeeze Frame In.js` and again as `Squeeze Frame Out.js` (See [How to Save Scripts](https://github.com/saraoswald/Manga-Scripts#the-fast-and-simple-way))
 2. Open `Squeeze Frame In.js` in any text editor. On line 8, make the squeezeFactor negative. Save.
     * i.e. `var squeezeFactor = 0.25;` should become `var squeezeFactor = -0.25;`
