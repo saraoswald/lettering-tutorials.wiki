@@ -1,6 +1,8 @@
 **Outline:**
 * [Text Placement and Balancing](#text-placement-and-balancing)
 * [Placing Text](#placing-text)
+    * [Placing Text with a Spreadsheet](#placing-text-with-a-spreadsheet)
+    * [Placing Text with a Script](#placing-text-with-a-script)
 * [Formatting Text](#formatting-text)
     * [Set up Styles](#set-up-styles)
     * [Styling Tricks](#styling-tricks)
@@ -89,7 +91,7 @@ I'll demonstrate using Google Sheets since it's free, but feel free to use whate
 5. Press `CMD + Tab` to switch back to InDesign. 
 6. Double-click on the text frame you made in Step 1, and press `CMD + V` to paste the text. 
 
-### Placing Text with a Script
+## Placing Text with a Script
 1. Save your script as a text file (in Word, this should be one of the options in the `Save As` dialog)
 2. Install [Letterer Buddy](https://github.com/RisingFog/InDesign-Scripts/blob/master/lettererbuddy.jsx) (See [How to Install Scripts](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
 3. Follow [the usage instructions in Letterer Buddy's documentation](https://github.com/RisingFog/InDesign-Scripts#usage)
