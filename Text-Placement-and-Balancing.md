@@ -1,6 +1,6 @@
 **Outline:**
 * [Text Placement and Balancing](#text-placement-and-balancing)
-* [Placing Frames](#placing-frames)
+* [Placing Text](#placing-text)
 * [Formatting Text](#formatting-text)
     * [Set up Styles](#set-up-styles)
     * [Styling Tricks](#styling-tricks)
@@ -40,7 +40,7 @@ Text should be placed on its own layer, separate from the art and images. This m
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/layers-panel-locked.png" width=450>
 
-# Placing Frames
+# Placing Text
 Getting the text from the script into InDesign is a very important step, and everyone has a different method for getting it done. 
 
 Every publisher has a different script format, but for the purposes of this guide I'll just be using this tab-delimited script: 
@@ -71,6 +71,23 @@ Every publisher has a different script format, but for the purposes of this guid
 	.5	Mrs. Bennet: 	It will be no use to us, if twenty such should come since you will not visit them.
 		Mr. Bennet:	Depend upon it, my dear, that when there are twenty, I will visit them all.
 
+## Placing Text with a Spreadsheet
+This method is recommended if you don't want to bother with scripts and you want to avoid using your mouse. 
+I'll demonstrate using Google Sheets since it's free, but feel free to use whatever spreadsheet software you want. This works best with tab-delimited scripts like shown above.
+
+### Setting up the Spreadsheet
+1. Create a new spreadsheet.
+2. Open your script, and copy all of its text. Paste it into your spreadsheet.
+3. Format the spreadsheet as you'd like, adding colors and conditional formatting to draw your attention. 
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-placement-spreadsheet.png" width=600>
+
+### Using the Spreadsheet
+1. In InDesign, use the Type Tool (`T`) to draw a text frame over a balloon. 
+2. Press `CMD + Tab` to switch to your spreadsheet.
+3. Use `Arrow Keys`, `Enter`, `Tab` to navigate to the next cell with text you'd like to copy. 
+4. Press `CMD + C` to copy the text inside the cell. 
+5. Press `CMD + Tab` to switch back to InDesign. 
+6. Double-click on the text frame you made in Step 1, and press `CMD + V` to paste the text. 
 
 ***
 # Formatting Text
