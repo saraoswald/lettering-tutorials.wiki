@@ -161,6 +161,12 @@ When letterers balance text, we're trying to get it to look as much like a "diam
 
 Since manga letterers don't get to choose the shape of balloons, we have to make do with what we have.
 
+Here are a couple different shapes of balloons, and the general shape you're trying to achieve with English text:
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-balanced-singles.png" width=600>
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-balanced-compound.png" width=400>
+
 Some general guidelines: 
 - Shape the text so that it matches the shape of the balloon, with the top and bottom lines being shorter than the middle ones.
 - [Break words thoughtfully](#to-break-or-not-to-break).
