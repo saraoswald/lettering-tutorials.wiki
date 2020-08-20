@@ -84,7 +84,8 @@ I'll demonstrate using Google Sheets since it's free, but feel free to use whate
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-placement-spreadsheet.png" width=600>
 
 ### Using the Spreadsheet
-1. In InDesign, use the Type Tool (`T`) to draw a text frame over a balloon. 
+1. In InDesign, use the Type Tool (`T`) to draw a text frame over a balloon.
+    * (optional) drawing all the frames on a page — or even a chapter — can help streamline your workflow
 2. Press `CMD + Tab` to switch to your spreadsheet.
 3. Use `Arrow Keys`, `Enter`, `Tab` to navigate to the next cell with text you'd like to copy. 
 4. Press `CMD + C` to copy the text inside the cell. 
