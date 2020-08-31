@@ -60,7 +60,8 @@ If your document is set up right to left, you can change the page number that th
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-apply-master.png" width=400>
 
 2. The placement might look weird, so move the text frame in the Master until it fits the art.
-     * If you can't get the page numbers to align correctly, you might need to edit your art placement. I recommend using guides for this reason, as mentioned in the article on [placing and sizing art](/Placing-and-sizing-art#sizing-the-art-using-a-script)
+     * You can nudge the page number for a single page by right-clicking on it in the Pages Panel > `Override All Master Page Items`. Then use the Selection Tool and arrow keys to move the text frame. 
+     * If all of the page numbers can't seem to align correctly, you might need to edit your art placement. I recommend using guides for this reason, as mentioned in the article on [placing and sizing art](/Placing-and-sizing-art#sizing-the-art-using-a-script)
 
 ***
 
