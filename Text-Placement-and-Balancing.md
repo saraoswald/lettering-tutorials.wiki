@@ -202,15 +202,19 @@ It takes a little bit of setup, but it saves a ton of time long-term.
     * The shortcuts I use: 
         * `Squeeze Frame In.js` = `CMD + ←`
         * `Squeeze Frame Out.js` = `CMD + →`
-4. Set [Add Break to Bottom.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Bottom.js) and [Add Break to Top](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Top.js) to keyboard shortcuts as in Step 4. 
+4. Set [Add Break to Bottom.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Bottom.js) and [Add Break to Top](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Top.js) to keyboard shortcuts as in Step 3. 
     * The shortcuts I use: 
         * `Add Break to Bottom.js` = `alt + 0`
         * `Add Break to Top.js` = `alt + 1`
+5. Set [Add Break to Second to Bottom.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Second%20to%20Bottom.js) and [Add Break to Second to Top](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Second%20to%20Top.js) to keyboard shortcuts as in Step 3. 
+    * The shortcuts I use: 
+        * `Add Break to Second to Bottom.js` = `alt + 9`
+        * `Add Break to Second to Top.js` = `alt + 2`
 
 ### Using Balancing Scripts
 1. Select a frame with [text already placed](#placing-frames), where the text is [centered vertically and horizontally](#centering-text).
 2. Nudge the horizontal bounds in and out with the shortcuts you created in Step 3 of the [setup above](#setup-balancing-scripts).
-3. (optional) Add breaks between the first and last words of the balloon with the shortcuts you created in Step 4 of the [setup above](#setup-balancing-scripts).
+3. (optional) Add breaks at the top and bottom of the balloon with the shortcuts you created in Steps 4 and 5 of the [setup above](#setup-balancing-scripts).
 4. (optional) Continue to add breaks manually using `Shift + Enter` on your keyboard. **Note:** using `Shift + Enter` (line break) is different from `Enter` (Paragraph Break)
     * If you use `Shift + Enter`, you can use the script [Remove Breaks](https://github.com/saraoswald/Manga-Scripts/blob/master/Remove%20Breaks.js) to clear out all your manual breaks to start over. 
         * I have `Remove Breaks.js` set to `CMD + Enter`
