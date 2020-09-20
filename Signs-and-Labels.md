@@ -20,7 +20,7 @@ For the most part, your editor or script will tell you whether or not to fully r
 Placing in InDesign is ideal if you want to keep labels editable, live text, but you can also [place labels in Photoshop](#placing-labels-in-photoshop).
 
 Signs and labels are pretty straightforward. Here are some tips and tools that can make placing them easier: 
-* [Pseudo-Stroke.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Pseudo-Stroke.js), which makes up for InDesign's horrible strokes ([demo here](https://twitter.com/salinsley/status/1279054362472583168))
+* [Pseudo-Stroke.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Pseudo-Stroke.js), which makes up for InDesign's horrible strokes ([demo here](https://twitter.com/salinsley/status/1279054362472583168)). I have this set to `Shift + alt + S` on my keyboard.
 * [Skew Frame.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Skew%20Frame.js), which you can assign to a keyboard shortcut to both skew and rotate at the same time ([demo here](https://twitter.com/salinsley/status/1246145258586550272))
 * Add Keyboard Shortcuts for `Object > Transform`'s Scale, Rotate, and  to make your life easier (`Edit > Keyboard Shortcuts...`)
 
