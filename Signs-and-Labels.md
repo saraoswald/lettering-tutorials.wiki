@@ -5,9 +5,7 @@
      * [Reusing Labels in InDesign](#reusing-labels-in-indesign)
 * Placing Labels in Photoshop 
      * Masking in Photoshop
-* Choosing a Font
-* Masking in InDesign
-* Masking in Photoshop
+* Choosing a Label Font
 
 ***
 # To Retouch or Not to Retouch
@@ -19,7 +17,12 @@ For the most part, your editor or script will tell you whether or not to fully r
 **Always check with your client if you're ever unsure about retouching a label**
 
 # Placing Labels in InDesign
-Signs and labels are pretty straightforward, but here are some tips and tools that can make placing them easier. 
+Placing in InDesign is ideal if you want to keep labels editable, live text, but you can also [place labels in Photoshop](#placing-labels-in-photoshop).
+
+Signs and labels are pretty straightforward. Here are some tips and tools that can make placing them easier: 
+* [Pseudo-Stroke.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Pseudo-Stroke.js), which makes up for InDesign's horrible strokes ([demo here](https://twitter.com/salinsley/status/1279054362472583168))
+* [Skew Frame.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Skew%20Frame.js), which you can assign to a keyboard shortcut to both skew and rotate at the same time ([demo here](https://twitter.com/salinsley/status/1246145258586550272)).
+* Add Keyboard Shortcuts for `Object > Transform`'s Scale, Rotate, and  to make your life easier (`Edit > Keyboard Shortcuts...`)
 
 ## Masking in InDesign 
 You can make a mask in InDesign by placing a text frame inside of another frame. 
@@ -48,3 +51,7 @@ It's really easy to do this in InDesign if you use a frame as the reference for 
 4. Use the frame as a reference to align the text with the second sign, distorting it with Shear, Rotate, dragging the handles while holding Command, etc
 
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/id-reusing-step3.gif)
+
+
+# Placing Labels in Photoshop
+tbd
