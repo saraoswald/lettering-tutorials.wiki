@@ -31,3 +31,20 @@ You can make a mask in InDesign by placing a text frame inside of another frame.
 4. Select your path from Step 2, right-click, and select `Paste Into` (`alt + cmd + V`). The path should now hide portions of the text frame 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/id-masking-step4.png" width="400">
 
+## Reusing Labels in InDesign
+When signs with multiple text frames are reused across several pages, it's nice to keep the same proportions from different perspectives. 
+([original tweet thread](https://twitter.com/salinsley/status/1286035585510133761))
+
+It's really easy to do this in InDesign if you use a frame as the reference for how to place it. Here's how:
+1. Select all the elements of a label, group them, and Cut.
+
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/id-reusing-step1.gif)
+
+2. Use the `Rectangle Frame Tool (F)` to draw a frame around the original sign. Right-click on this new frame, and select `Paste Into` (`alt + cmd + V`) to place your grouped elements.
+
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/id-reusing-step2.gif)
+
+3. Use the `Selection Tool (V, Escape)`, holding the `alt` key, to drag a new copy to the second sign. 
+4. Use the frame as a reference to align the text with the second sign, distorting it with Shear, Rotate, dragging the handles while holding Command, etc
+
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/id-reusing-step3.gif)
