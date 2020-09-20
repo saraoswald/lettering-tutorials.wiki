@@ -1,8 +1,8 @@
 **Outline:**
-* To Retouch or Not to Retouch
-* Placing Labels in InDesign
-     * Masking in InDesign
-     * Reusing Labels in InDesign
+* [To Retouch or Not to Retouch](#to-retouch-or-not-to-retouch)
+* [Placing Labels in InDesign](#placing-labels-in-indesign)
+     * [Masking in InDesign](#masking-in-indesign)
+     * [Reusing Labels in InDesign](#reusing-labels-in-indesign)
 * Placing Labels in Photoshop 
      * Masking in Photoshop
 * Choosing a Font
