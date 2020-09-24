@@ -39,10 +39,9 @@ Try your best not to place text beyond the text safety, but it's not mandatory. 
 ## Placing the art using a script
 The easiest way to place art is to use a script. Sometimes it doesn't work, but you should always try this first. 
 1. Create a new document with the correct size specifications. (See [Making a preset](./Making-a-preset))
-2. Run the [Initialize Document](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Initialize%20Document.jsx) script. (See [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
-     * Alternatively, if you don't want the extra setup actions that Initialize Document runs, you can use [Auto-Place Artwork from Folder](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Art%20Placement/Auto-Place%20Artwork%20From%20Folder.jsx), though this tutorial will assume you're using Initialize Document.
-3. Select your art folder from the selection menu. 
-4. Wait for the art to be placed. This can take a long time, but there should be a progress bar. If there's no progress bar, and you've been waiting a long time, you might need to Force Quit InDesign and [place the art manually](#placing-the-art-manually).
+2. Run [Place Art.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Place%20Art.js). (See [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
+3. Select your art files from the selection menu. 
+4. Wait for the art to be placed. You should see images appearing on the pages and links appearing in the Links Panel. If not, you might need to [place the art manually](#placing-the-art-manually).
 
 ## Placing the art manually
 1. Create a new document with the correct size specifications. (See [Making a preset](./Making-a-preset))
