@@ -36,7 +36,7 @@ If your document is set up right to left, you can change the page number that th
 
 # Right to Left Documents
 ## Setup the Master With a Script
-1. If you used [Initialize Document](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Initialize%20Document.jsx) as recommended [earlier in this guide](./Placing-and-sizing-art#placing-the-art-using-a-script), you should have a second Master that shows in the Pages Panel as `B-Master`. If not, then run [Add Guides and Page Numbers](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Add%20Guides%20and%20Page%20Numbers.jsx).
+1. Run [Add Guides and Page Numbers](https://github.com/papatangosierra/Manga-Scripts-for-Indesign/blob/master/Document%20Setup/Add%20Guides%20and%20Page%20Numbers.jsx).
      * For help installing scripts, see [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign)
 2. Using the Pages Panel, double-click on the `B-Master` spread so that it can be edited. 
 3. The `B`s show you where and how page numbers will appear, so edit their style and position as needed. 
