@@ -77,11 +77,18 @@ Here are a couple textures you might create in a Grayscale image, and how they a
 
 Certain tools are not available in Bitmap files, or they have limited capabilities. Here's a list for quick reference: 
 
-| Tool Name  | Available in Bitmap | Limited Bitmap Functionality |
+| Feature Name  | Available in Bitmap | Limited Bitmap Functionality |
 | ------------- | ------------- | ------------- |
 | Layers  | X  |   |
 | Actions  | X  |   |
 | Zoom  | X  |   |
+| Lasso  | X  |   |
+| Magic Wand  |   |   |
+| Quick Mask Mode  |   |   |
+| Brush  |   | X  |
+| Clone Stamp  |   | X  |
+| Content-Aware Fill  |   |   |
+| Patterns |   |   |
 
 I recommend converting Bitmap images into Grayscale if you will be doing a significant amount of work on them. The benefits of Grayscale images often result in cleaner and faster retouching. You have to be more careful not to add noise, but that can be avoided with a few simple steps outlined in this guide.
 
