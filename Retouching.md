@@ -137,7 +137,7 @@ Some useful things to save as Actions:
 * Setting the font family of some text
 
 ### Zoom
-This might seem overly simple, but zooming out (`Command+-`) can help you see messy patches of retouched halftone!
+This might seem overly simple, but zooming out (`Command + -`) can help you see messy patches of retouched halftone!
 
 Depending on your monitor's resolution, zooming out will force the tone to look more like the gray it's trying to mimic on paper. You'll be able to see defects in retouched halftone more specifically.
 
