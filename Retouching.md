@@ -104,8 +104,9 @@ I recommend [converting Bitmap images into Grayscale](#color-mode) if you will b
 ### Layers
 
 **Always use at least new layer to retouch on.** It’s easier to see what you’ve already retouched, and it's easier to retrace your steps. 
-
 I recommend using separate layers for replacing halftone and redrawing lines.
+
+As you're retouching, you can hide and show the current layer with `Command + ,`, and you can also change the opacity of a layer to 50% (and toggle it with [Actions](#actions))
 
 Access Layer Styles by double-clicking on a layer's name. Here are some useful styles you might need: 
 - **Stroke** (add multiple strokes with the `+` icon)
@@ -130,12 +131,18 @@ To create an Action:
 Some useful things to save as Actions: 
 * Expanding the selected area (`Select > Modify > Expand...`) for multiple pixel values
 * Converting color modes and saving as various file types
-* Setting the retouch layer's opacity to 50% and 100%
-* Hiding and showing the current layer
-* Creating new layers with specific names and settings (perhaps one for halftone and one for lineart)
-
+* Setting the current layer's opacity to 50% and 100%
+* Creating new layers with specific names and settings (perhaps one for retouching halftone and one for lineart)
+* Applying common layer styles (like a white stroke)
+* Setting the font family of some text
 
 ### Zoom
+This might seem overly simple, but zooming out (`Command+-`) can help you see messy patches of retouched halftone!
+
+Depending on your monitor's resolution, zooming out will force the tone to look more like the gray it's trying to mimic on paper. You'll be able to see defects in retouched halftone more specifically.
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/zoom-retouch.png" width=800> 
+
 ### Lasso
 ### Magic Wand
 ### Quick Mask Mode
