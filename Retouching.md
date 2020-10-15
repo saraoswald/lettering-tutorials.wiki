@@ -70,3 +70,29 @@ Here are a couple textures you might create in a Grayscale image, and how they a
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/pattern-dither.jpg" width=600> 
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/diffusion-dither.jpg" width=600> 
+
+# Tools
+
+## Photoshop
+
+Certain tools are not available in Bitmap files, or they have limited capabilities. Here's a list for quick reference: 
+| Tool Name  | Available in Grayscale | Limited Functionality in Grayscale |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+I recommend converting Bitmap images into Grayscale if you will be doing a significant amount of work on them. The benefits of Grayscale images often result in cleaner and faster retouching. You have to be more careful not to add noise, but that can be avoided with a few simple steps outlined in this guide.
+
+### Layers
+### Actions
+### Zoom
+### Lasso
+### Magic Wand
+### Quick Mask Mode
+### Brush
+### Clone Stamp
+### Content-Aware Fill
+### Patterns
+
+## InDesign
+## Clip Studio Paint
