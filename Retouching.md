@@ -31,7 +31,7 @@ You can quickly convert a bunch of images at once using Photoshop's Batch functi
 2) Go to `File > Automate > Batch...`
 3) Select the Action you created in Step 1, the source folder with all the images, and the destination folder. 
 
-You can relink images that have already been placed in InDesign using the [Relink All Images](https://github.com/saraoswald/Manga-Scripts/blob/master/Relink%20All%20Images.js) script. ((How to use scripts in InDesign)[https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign])
+You can relink images that have already been placed in InDesign using the [Relink All Images](https://github.com/saraoswald/Manga-Scripts/blob/master/Relink%20All%20Images.js) script. ( (How to use scripts in InDesign)[https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign] )
 
 If you'd like to be able to quickly switch between source and converted files in InDesign, you can bind the [Relink Image](https://github.com/saraoswald/Manga-Scripts/blob/master/Relink%20Image.js) script to a [keyboard shortcut](https://github.com/saraoswald/Manga-Scripts#setting-up-keyboard-shortcuts). 
 
