@@ -3,11 +3,11 @@
      * [Batch Conversion](#batch-conversion)
 * [Color Mode](#color-mode)
      * [Bitmap Conversion Method](#bitmap-conversion-method)
-* Process
-* Tools
-     * Photoshop
-          * Actions
-          * Zoom
+* [Process](#process)
+* [Tools](#tools)
+     * [Photoshop](#photoshop)
+          * [Actions](#actions)
+          * [Zoom](#zoom)
           * Lasso
           * Magic Wand
           * Quick Mask Mode
