@@ -135,6 +135,8 @@ Some useful things to save as Actions:
 * Creating new layers with specific names and settings (perhaps one for retouching halftone and one for lineart)
 * Applying common layer styles (like a white stroke)
 * Setting the font family of some text
+* Filling with a specific color (`Edit > Fill...`)
+* Combining any of the above actions!
 
 ### Zoom
 This might seem overly simple, but zooming out (`Command + -`) can help you see messy patches of retouched halftone!
