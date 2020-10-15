@@ -1,6 +1,6 @@
 **Outline:**
 * [File Types](#file-types)
-     * [Batch Conversion(#batch-conversion)
+     * [Batch Conversion](#batch-conversion)
 * [Color Mode](#color-mode)
      * [Bitmap Conversion Method](#bitmap-conversion-method)
 * Tools
