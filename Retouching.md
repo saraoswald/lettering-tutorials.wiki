@@ -77,10 +77,11 @@ Here are a couple textures you might create in a Grayscale image, and how they a
 
 Certain tools are not available in Bitmap files, or they have limited capabilities. Here's a list for quick reference: 
 
-| Tool Name  | Available in Grayscale | Limited Functionality in Grayscale |
+| Tool Name  | Available in Bitmap | Limited Bitmap Functionality |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| Layers  | X  |   |
+| Actions  | X  |   |
+| Zoom  | X  |   |
 
 I recommend converting Bitmap images into Grayscale if you will be doing a significant amount of work on them. The benefits of Grayscale images often result in cleaner and faster retouching. You have to be more careful not to add noise, but that can be avoided with a few simple steps outlined in this guide.
 
