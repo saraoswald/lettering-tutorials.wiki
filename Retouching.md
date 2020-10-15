@@ -60,17 +60,9 @@ When you select `Image > Mode > Bitmap...`, the `Method` section in the popup di
 * Diffusion Dither
     * converts gray values into randomly-placed "specks"
 
-Here are a couple textures you might create in a Grayscale image, and how they all look as a Bitmap from each conversion method: 
+The main way they differ is by how they handle gray values. Here's a quick diagram showing an expanded view of how gray is output in each conversion method: 
 
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/grayscale.jpg" width=600> 
-
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/50-threshold.jpg" width=600> 
-
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/halftone-screen.jpg" width=600> 
-
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/pattern-dither.jpg" width=600> 
-
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/diffusion-dither.jpg" width=600> 
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/bitmap-comparison.png) 
 
 # Process
 The retouching process can be boiled down into three essential steps: 
