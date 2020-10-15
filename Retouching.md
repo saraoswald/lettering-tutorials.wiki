@@ -1,8 +1,8 @@
 **Outline:**
-* File Types
-     * Batch Conversion
-* Color Mode 
-     * Bitmap Conversion Method
+* [File Types](#file-types)
+     * [Batch Conversion(#batch-conversion)
+* [Color Mode](#color-mode)
+     * [Bitmap Conversion Method](#bitmap-conversion-method)
 * Tools
      * Photoshop
           * Actions
@@ -52,7 +52,7 @@ When you select `Image > Mode > Bitmap...`, the `Method` section in the popup di
     * most destructive method
 * **Halftone Screen**
     * converts everything into a halftone texture
-    * great for creating your own halftone textures!
+    * can be used to create your own halftone textures, but I recommend using Clip Studio Paint to do that if possible
     * halftone dots create a uniform "grid" look
 * Pattern Dither
     * converts gray values into "specks" in a uniform grid
