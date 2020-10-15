@@ -23,11 +23,17 @@ The kind of file and amount of retouch you'll encounter vary from publisher to p
 This guide assumes at least a basic understanding of the software it covers, so if you need a Photoshop 101, search for one of the many guides online. 
 
 # File Types
-It's your responsibility to maintain the resolution and quality of the art, and submit it in the format requested by the client. 
+It's your responsibility to maintain the resolution and quality of the art, and submit it in the format requested by the client. If you're ever unsure of which image files to use or what resolution or file format they should be submitted as, reach out to your client. 
 
 ## Batch Conversion
 You can quickly convert a bunch of images at once using Photoshop's Batch functionality. 
-1) [Create an Action](https://helpx.adobe.com/photoshop/using/creating-actions.html#record_an_action) for converting the image's color mode and 
+1) [Create an Action](https://helpx.adobe.com/photoshop/using/creating-actions.html#record_an_action) for converting the image's color mode and saving as the desired file type. 
+2) Go to `File > Automate > Batch...`
+3) Select the Action you created in Step 1, the source folder with all the images, and the destination folder. 
+
+You can relink images that have already been placed in InDesign using the [Relink All Images](https://github.com/saraoswald/Manga-Scripts/blob/master/Relink%20All%20Images.js) script. ((How to use scripts in InDesign)[https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign])
+
+If you'd like to be able to quickly switch between source and converted files in InDesign, you can bind the [Relink Image](https://github.com/saraoswald/Manga-Scripts/blob/master/Relink%20Image.js) script to a [keyboard shortcut](https://github.com/saraoswald/Manga-Scripts#setting-up-keyboard-shortcuts). 
 
 # Color Mode 
 The two main color modes you'll work with are Bitmap and Grayscale, unless you're working on full color pages. 
