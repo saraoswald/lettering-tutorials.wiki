@@ -1,0 +1,66 @@
+**Outline:**
+* File Types
+     * Batch Conversion
+* Color Mode 
+     * Bitmap Conversion Method
+* Tools
+     * Photoshop
+          * Actions
+          * Zoom
+          * Lasso
+          * Magic Wand
+          * Quick Mask Mode
+          * Brush
+          * Clone Stamp
+          * Content-Aware Fill
+          * Patterns
+     * InDesign
+     * Clip Studio Paint
+
+***
+The kind of file and amount of retouch you'll encounter vary from publisher to publisher, from artist to artist, from book to book. There's no away to cover every possible scenario, so this is a guide to some of the tools and techniques available to you. 
+
+This guide assumes at least a basic understanding of the software it covers, so if you need a Photoshop 101, search for one of the many guides online. 
+
+# File Types
+It's your responsibility to maintain the resolution and quality of the art, and submit it in the format requested by the client. 
+
+## Batch Conversion
+You can quickly convert a bunch of images at once using Photoshop's Batch functionality. 
+1) [Create an Action](https://helpx.adobe.com/photoshop/using/creating-actions.html#record_an_action) for converting the image's color mode and 
+
+# Color Mode 
+The two main color modes you'll work with are Bitmap and Grayscale, unless you're working on full color pages. 
+* **Bitmap** - Only black and white values. Many features are unavailable, such as multiple layers and the stamp tool preview. 
+* **Grayscale** - Black, white, and gray values. Much more functionality. 
+
+## Bitmap Conversion Method
+If your client requires images to be submitted as Bitmaps and if you're retouching them as Grayscale, you'll need to pay attention to the conversion method.
+
+**Note:** Each tool description below has an explanation of how to avoid creating gray values. By default, Photoshop tries to make a smooth look with anti-aliasing, but we don't want that!
+
+When you select `Image > Mode > Bitmap...`, the `Method` section in the popup dialog will have a number of conversion methods. Here's a brief explanation of each:
+* **50% Threshold** 
+    * essentially erases all sub-100K values, which was catastrophic for the plain gray swatch
+    * removes **all** aliasing on textures
+    * most destructive method
+* **Halftone Screen**
+    * converts everything into a halftone texture
+    * great for creating your own halftone textures!
+    * halftone dots create a uniform "grid" look
+* Pattern Dither
+    * converts gray values into "specks" in a uniform grid
+* Diffusion Dither
+    * converts gray values into randomly-placed "specks"
+
+Here are a couple textures you might create in a Grayscale image, and how they all look as a Bitmap from each conversion method: 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/grayscale.jpg" width=600> 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/50-threshold.jpg" width=600> 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/halftone-screen.jpg" width=600> 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/pattern-dither.jpg" width=600> 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/diffusion-dither.jpg" width=600> 
