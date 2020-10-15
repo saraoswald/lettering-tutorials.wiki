@@ -28,7 +28,7 @@ It's your responsibility to maintain the resolution and quality of the art, and 
 
 ## Batch Conversion
 You can quickly convert a bunch of images at once using Photoshop's Batch functionality. 
-1) [Create an Action](https://helpx.adobe.com/photoshop/using/creating-actions.html#record_an_action) for converting the image's color mode and saving as the desired file type. 
+1) [Create an Action](#actions) for converting the image's color mode and saving as the desired file type. 
 2) Go to `File > Automate > Batch...`
 3) Select the Action you created in Step 1, the source folder with all the images, and the destination folder. 
 
@@ -105,7 +105,7 @@ I recommend [converting Bitmap images into Grayscale](#color-mode) if you will b
 
 **Always use at least new layer to retouch on.** It’s easier to see what you’ve already retouched, and it's easier to retrace your steps. 
 
-I recommend using separate layers for replacing halftone and redrawing lines. 
+I recommend using separate layers for replacing halftone and redrawing lines.
 
 Access Layer Styles by double-clicking on a layer's name. Here are some useful styles you might need: 
 - **Stroke** (add multiple strokes with the `+` icon)
@@ -119,6 +119,22 @@ Access Layer Styles by double-clicking on a layer's name. Here are some useful s
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/layer-blend-mode.png" width=600> 
 
 ### Actions
+If you're doing something repeatedly, it's a good idea to use Actions to make your life easier. You can also map them to your keyboard and tablet buttons for easy access. 
+
+To create an Action:
+1) Open the Actions Panel 
+2) Click the `+` icon at the bottom to create a new action. 
+3) Perform whatever steps you want recorded
+4) Click the stop-sign icon at the bottom of the Actions Panel to stop recording
+
+Some useful things to save as Actions: 
+* Expanding the selected area (`Select > Modify > Expand...`) for multiple pixel values
+* Converting color modes and saving as various file types
+* Setting the retouch layer's opacity to 50% and 100%
+* Hiding and showing the current layer
+* Creating new layers with specific names and settings (perhaps one for halftone and one for lineart)
+
+
 ### Zoom
 ### Lasso
 ### Magic Wand
