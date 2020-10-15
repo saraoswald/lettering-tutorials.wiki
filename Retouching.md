@@ -3,6 +3,7 @@
      * [Batch Conversion](#batch-conversion)
 * [Color Mode](#color-mode)
      * [Bitmap Conversion Method](#bitmap-conversion-method)
+* Process
 * Tools
      * Photoshop
           * Actions
@@ -71,6 +72,14 @@ Here are a couple textures you might create in a Grayscale image, and how they a
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/diffusion-dither.jpg" width=600> 
 
+# Process
+The retouching process can be boiled down into three essential steps: 
+1) **Remove** all the Japanese by selecting it and filling it in with white
+2) **Replace** all of the halftone
+3) **Redraw** any lines on top of the halftone
+
+Below you can find a number of tools to help, but following those steps in that specific order is a recipe for success. 
+
 # Tools
 
 ## Photoshop
@@ -90,9 +99,25 @@ Certain tools are not available in Bitmap files, or they have limited capabiliti
 | Content-Aware Fill | X |   |   |
 | Patterns | X |   |   |
 
-I recommend converting Bitmap images into Grayscale if you will be doing a significant amount of work on them. The benefits of Grayscale images often result in cleaner and faster retouching. You have to be more careful not to add noise, but that can be avoided with a few simple steps outlined in this guide.
+I recommend [converting Bitmap images into Grayscale](#color-mode) if you will be doing a significant amount of work on them. The benefits of Grayscale images often result in cleaner and faster retouching. You have to be more careful not to add noise, but that can be avoided with a few simple steps outlined in this guide.
 
 ### Layers
+
+**Always use at least new layer to retouch on.** It’s easier to see what you’ve already retouched, and it's easier to retrace your steps. 
+
+I recommend using separate layers for replacing halftone and redrawing lines. 
+
+Access Layer Styles by double-clicking on a layer's name. Here are some useful styles you might need: 
+- **Stroke** (add multiple strokes with the `+` icon)
+- **Pattern Overlay** (covered below in [Patterns](#patterns))
+- **Color Overlay**
+- **Drop Shadow**
+- **Outer Glow**
+
+**To avoid anti-aliasing**, set the blend mode of the layer and layer's styles to `Dissolve`. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/layer-blend-mode.png" width=600> 
+
 ### Actions
 ### Zoom
 ### Lasso
