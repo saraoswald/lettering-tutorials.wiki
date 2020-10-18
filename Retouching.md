@@ -8,11 +8,11 @@
      * [Photoshop](#photoshop)
           * [Actions](#actions)
           * [Zoom](#zoom)
-          * Lasso
-          * Magic Wand
-          * Quick Mask Mode
-          * Brush
-          * Clone Stamp
+          * [Lasso](#lasso)
+          * [Magic Wand](#magic-wand)
+          * [Quick Mask Mode](#quick-mask-mode)
+          * [Brush](#brush)
+          * [Clone Stamp](#clone-stamp)
           * Content-Aware Fill
           * Patterns
      * InDesign
