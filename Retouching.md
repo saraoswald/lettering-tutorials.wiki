@@ -3,7 +3,7 @@
      * [Batch Conversion](#batch-conversion)
 * [Color Mode](#color-mode)
      * [Bitmap Conversion Method](#bitmap-conversion-method)
-* [Process](#process)
+* [Techniques](#techniques)
 * [Tools](#tools)
      * [Photoshop](#photoshop)
           * [Actions](#actions)
@@ -64,7 +64,7 @@ The main way they differ is by how they handle gray values. Here's a quick diagr
 
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/bitmap-comparison.png) 
 
-# Process
+# Techniques
 The retouching process can be boiled down into three essential steps: 
 1) **Remove** all the Japanese by selecting it and filling it in with white
 2) **Replace** all of the halftone
@@ -107,7 +107,7 @@ Access Layer Styles by double-clicking on a layer's name. Here are some useful s
 - **Drop Shadow**
 - **Outer Glow**
 
-**To avoid anti-aliasing**, set the blend mode of the layer and layer's styles to `Dissolve`. 
+**To avoid grays**, set the blend mode of the layer and layer's styles to `Dissolve`. 
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/layer-blend-mode.png" width=600> 
 
@@ -133,15 +133,86 @@ Some useful things to save as Actions:
 ### Zoom
 This might seem overly simple, but zooming out (`Command + -`) can help you see messy patches of retouched halftone!
 
-Depending on your monitor's resolution, zooming out will force the tone to look more like the gray it's trying to mimic on paper. You'll be able to see defects in retouched halftone more specifically.
+Depending on your monitor's resolution, zooming out will force the tone to look more like the gray it's trying to mimic on paper. You'll be able to see defects in retouched halftone more clearly.
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/zoom-retouch.png" width=800> 
 
 ### Lasso
+**Shortcut**: `L`
+
+**Great for**: 
+- Quickly selecting a large areas of text that need to be removed (like aside text)
+- Redrawing straight lines (including speed lines) 
+- Mouse users
+
+**Usage Tips**: 
+- Hold `Shift` to add to your selection, or select the "Add to selection" option in the tool menu
+- Press `Shift + L` to cycle through the different Lasso types
+
+**To avoid grays** - uncheck "Anti-alias" in the tool menu at the top of the window
+
 ### Magic Wand
+**Shortcut**: `W`
+
+**Great for**:
+- Selecting whole sound effects to fill with white
+
+**Usage Tips**: 
+- Use `Select > Modify > Expand...` with 1-5px after selecting something to make sure you get all the fuzzy bits (you can set this + `Edit > Fill...` to an [Action](#actions) for easy access)
+- Hold `Shift` (or select "Add to selection" in the tool menu) to add to the selection
+- Hold `Option` to remove pixels from the selection
+
+**To avoid grays** - uncheck `Anti-alias` in the tool menu at the top of the window
+
 ### Quick Mask Mode
+**Shortcut**: `Q` (toggles the mode on and off)
+
+**Great for**:
+- Making selections via the Brush tool
+- Quickly touching up selections made with the [Magic Wand](#magic-wand)
+
 ### Brush
+**Shortcut**: `B`
+
+If you have a drawing tablet, the Brush tool is perfect for redrawing lines. You can get by with just the default Hard Round Pressure Size brush, but feel free to experiment with other brushes. 
+
+**Usage Tips**: 
+- Turn up the `Smoothing` in the tool options menu to smooth your brush strokes. This may slow down your computer as you draw, though
+- Use `[` and `]` to quickly change the brush size (your drawing tablet likely has dedicated buttons for this)
+- Press `X` to flip between foreground and background colors (and `D` to reset them back to black and white)
+- Turn down the `Opacity` and `Flow` with the `Blending Mode` set to `Dissolve` to simulate a distressed texture
+
+**To avoid grays** - set the Mode in the tool options menu to `Dissolve`
+
 ### Clone Stamp
+**Shortcut**: `S`
+
+**Great for**: 
+- Retouching halftone and toned textures
+- Redrawing speed lines
+
+**The Clone Source Panel** 
+The biggest advantage to converting Bitmap images to Grayscale is the ability to use the Clone Stamp's options.
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/clone-source-options.png" width=600> 
+
+
+The Horizontal and Vertical flip buttons are very useful, as well as the rotation angle.
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/clone-source-flipping.png" width=600> 
+
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/clone-source-rotate.png" width=600> 
+
+**Usage Tips**:
+- Decrease the opacity of the overlay to make it easier to line up the sample with where you're drawing.
+- If you're using a drawing tablet, I recommend sticking to the Hard Round brush (no pressure sensitivity) for filling, to prevent a splotchy fill. Only use pressure sensitivity if you're redrawing toned lineart
+- Try to avoid sampling from tone you've reconstructed yourself
+- Try to resample often to prevent striping
+- [Zoom out often to spot defects](#zoom)
+
+**To avoid grays** - set the Mode in the tool options menu to `Dissolve`
+
 ### Content-Aware Fill
 ### Patterns
 
