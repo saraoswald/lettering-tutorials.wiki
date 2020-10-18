@@ -72,6 +72,23 @@ The retouching process can be boiled down into three essential steps:
 
 Below you can find a number of tools to help, but following those steps in that specific order is a recipe for success. 
 
+## Radial Gradients
+**Step 1**: Identify clean tone, select the [Clone Stamp Tool](#clone-stamp) and sample from somewhere in the clean tone by holding `option`/`alt`
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/radial-gradient-step-1.png" width=400> 
+
+**Step 2**: Use the Clone Source panel to transform the source as needed (this example uses the Horizontal Flip option). Align the source tone with the destination's tone. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/radial-gradient-step-2.png" width=400> 
+
+**Step 3**: Draw the new tone, resampling as needed.
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/radial-gradient-step-3.png" width=400>
+
+And done!
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/radial-gradient-step-4.png" width=400>
+
 # Tools
 
 ## Photoshop
@@ -206,10 +223,12 @@ The Horizontal and Vertical flip buttons are very useful, as well as the rotatio
 
 **Usage Tips**:
 - Decrease the opacity of the overlay to make it easier to line up the sample with where you're drawing.
+- Use `alt/option + Shift` and the arrow keys to nudge the sample offset pixel by pixel
 - If you're using a drawing tablet, I recommend sticking to the Hard Round brush (no pressure sensitivity) for filling, to prevent a splotchy fill. Only use pressure sensitivity if you're redrawing toned lineart
 - Try to avoid sampling from tone you've reconstructed yourself
 - Try to resample often to prevent striping
 - [Zoom out often to spot defects](#zoom)
+- In the tool options menu, I recommend checking `Aligned`. This will prevent you from having to resample every time you start a new stroke. 
 
 **To avoid grays** - set the Mode in the tool options menu to `Dissolve`
 
