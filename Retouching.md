@@ -229,6 +229,7 @@ The Horizontal and Vertical flip buttons are very useful, as well as the rotatio
 - Try to resample often to prevent striping
 - [Zoom out often to spot defects](#zoom)
 - In the tool options menu, I recommend checking `Aligned`. This will prevent you from having to resample every time you start a new stroke. 
+- When retouching halftone, make sure to only rotate the source in increments of 90°. This will maintain the grid of the halftone. 
 
 **To avoid grays** - set the Mode in the tool options menu to `Dissolve`
 
