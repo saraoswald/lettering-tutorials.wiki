@@ -159,8 +159,8 @@ Depending on your font and the age of the file you have, the crossbar-I glyph ma
 Like with the crossbar-I, consult your publisher's style guide for rules on how em dashes (—) should be formatted. If it's not specified, feel free to use the default behavior of the font you're using. 
 
 Some fonts use a double-dash (--) glyph for em and en dashes, and your publisher might ask you to change them to long dashes. I recommend: 
-- Using a Character Style set to 200% Horizontal Width
 - Changing the character to a hyphen 
+- Using a [Character Style](#set-up-styles) set to 200% Horizontal Width
 
 You can do this either by [running a script on each text frame](https://github.com/saraoswald/Manga-Scripts/blob/master/Manga%20Em%20Dash.js), or by using InDesign's Find/Replace feature while finishing a book. 
 Here's an example query that you could use, substituting your specific font name: 
