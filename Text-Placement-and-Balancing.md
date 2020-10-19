@@ -155,6 +155,18 @@ Depending on your font and the age of the file you have, the crossbar-I glyph ma
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-crossbar-i.png" width=500>
 
+## Em Dash
+Like with the crossbar-I, consult your publisher's style guide for rules on how em dashes (—) should be formatted. If it's not specified, feel free to use the default behavior of the font you're using. 
+
+Some fonts use a double-dash (--) glyph for em and en dashes, and your publisher might ask you to change them to long dashes. I recommend: 
+- Using a Character Style set to 200% Horizontal Width
+- Changing the character to a hyphen 
+
+You can do this either by [running a script on each text frame](https://github.com/saraoswald/Manga-Scripts/blob/master/Manga%20Em%20Dash.js), or by using InDesign's Find/Replace feature while finishing a book. 
+Here's an example query that you could use, substituting your specific font name: 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/em-dash-query.png" width=500>
+
 ***
 # Balancing Text
 When letterers balance text, we're trying to get it to look as much like a "diamond" as possible. This is part of the Western comic book letterers' canon, and you can read more about it in [Blambot's lettering tips](https://blambot.com/pages/lettering-tips#gallery-5). 
