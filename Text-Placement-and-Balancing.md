@@ -93,9 +93,25 @@ I'll demonstrate using Google Sheets since it's free, but feel free to use whate
 6. Double-click on the text frame you made in Step 1, and press `CMD + V` to paste the text. 
 
 ## Placing Text with a Script
-1. Save your script as a text file (in Word, this should be one of the options in the `Save As` dialog)
-2. Install [Letterer Buddy](https://github.com/RisingFog/InDesign-Scripts/blob/master/lettererbuddy.jsx) (See [How to Install Scripts](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
-3. Follow [the usage instructions in Letterer Buddy's documentation](https://github.com/RisingFog/InDesign-Scripts#usage)
+1. Install [Letterer Buddy](https://github.com/saraoswald/InDesign-Scripts/blob/master/lettererbuddy.jsx) (See [How to Install Scripts](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
+    * (optional) Also install [Go to Next Line](https://github.com/saraoswald/InDesign-Scripts/blob/master/lettererbuddy%20-%20Go%20to%20Next%20Line.jsx) and [Go to Previous Line](https://github.com/saraoswald/InDesign-Scripts/blob/master/lettererbuddy%20-%20Go%20to%20Prev%20Line.jsx), and assign them to keyboard shortcuts. These will make it easier to navigate the script quickly.
+2. Save your script as a plain text file (.txt). In Word, this is one of the options in the `Save As` dialog.
+3. Run Letterer Buddy (See [How to Use Scripts](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
+4. Click on `Load Script` at the bottom of the panel, under `Actions`. Choose the .txt file you created in Step 2.
+5. Select `Settings` at the top of the panel, and set the `Paste from Column` option to whichever column the text is in.
+    * For example, if your script looked like this, the `Paste from Column` would be `3`:
+
+|  |  |  |
+| -- | -- | -- |
+| Page 1 |  |  |
+| 1.1 | Caption: | It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. |
+|  | Mrs. Bennet: | My dear Mr. Bennet, |
+|  | Mrs. Bennet: | have you heard that Netherfield Park is let at last? |
+
+6. Click on `Script` at the top of the panel to bring you back to the script. 
+7. If you already have text frames placed, simply click on a frame to insert the active line in the script. If not, you can draw a text frame, and then press `Escape` to insert the active line in the script. 
+
+A video of this process in action can be found here: [https://twitter.com/salinsley/status/1347979426387132417](https://twitter.com/salinsley/status/1347979426387132417)
 
 ***
 # Formatting Text
