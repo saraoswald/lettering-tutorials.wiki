@@ -19,3 +19,5 @@ Most of the features I cover should exist in all versions of InDesign, though th
 # Contact 
 If you have questions specific to a project you're working on, you should always go to your point of contact with your publisher first. 
 If you have questions regarding the material in this guide, feel free to bug me on Twitter: [@salinsley](https://twitter.com/salinsley)
+
+If you'd like to help support me continuing to make these tutorials, consider donating on [my Ko-fi](https://ko-fi.com/salinsley)
