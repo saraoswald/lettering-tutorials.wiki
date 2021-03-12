@@ -13,7 +13,7 @@
           * [Quick Mask Mode](#quick-mask-mode)
           * [Brush](#brush)
           * [Clone Stamp](#clone-stamp)
-          * Content-Aware Fill
+          * [Content-Aware Fill](#content-aware-fill)
           * Patterns
      * InDesign
      * Clip Studio Paint
