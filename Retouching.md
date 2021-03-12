@@ -236,6 +236,35 @@ The Horizontal and Vertical flip buttons are very useful, as well as the rotatio
 - set the Mode in the tool options menu to `Dissolve`
 
 ### Content-Aware Fill
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/contentaware-demo.png" width=600> 
+
+**Location**: `Edit > Content-Aware Fill...` (this can also be set to a keyboard shortcut in `Edit > Keyboard Shortcuts...`)
+
+The Content-Aware Fill functionality is very powerful in CC 2020+. You can select specific patches to sample from, and the computer will try its best to fill in the selection area. 
+
+It can take some getting used to, and you'll quickly learn what its algorithm is and isn't good at recreating.
+
+**Great for**: 
+- Retouching tone in areas where it's okay if the tone looks a little messy
+- Retouching large patches of flat tone from a small sample area
+
+**Terrible for**:
+- Redrawing lineart
+
+**Usage Instructions**:
+1) Create a selection of tone that needs to be retouched. (Consider using [Lasso](#lasso), [Magic Wand](#magic-wand), and [Quick Mask Mode](#quick-mask-mode)).
+2) Make sure the selection overlaps the source tone by a couple pixels at least. This will help the new tone to blend into its surroundings. You can expand the selection area easily with `Select > Modify > Expand...`. 
+3) Activate the CAF dialog with `Edit > Content-Aware Fill...`
+4) Using the [Brush Tool](#brush) (`B`), sample tone from the area surrounding the selection until the preview on the right looks nice.
+5) Click `OK` or press `Enter`
+
+**Usage Tips**: 
+- **Save your file before you open the Content-Aware dialog.** This process is computationally intensive, and it can break Photoshop. 
+
+**To avoid grays**
+- Set the `Color Adaptation` in the tool options to `None`
+
 ### Patterns
 
 ## InDesign
