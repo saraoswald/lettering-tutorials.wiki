@@ -246,11 +246,12 @@ The Content-Aware Fill functionality is very powerful in CC 2020+. You can selec
 It can take some getting used to, and you'll quickly learn what its algorithm is and isn't good at recreating.
 
 **Great for**: 
-- Retouching tone in areas where it's okay if the tone looks a little messy
+- Retouching art in areas where it's okay if the tone looks a little messy (like the area underneath a sound effect or text)
 - Retouching large patches of flat tone from a small sample area
 
 **Terrible for**:
 - Redrawing lineart
+- Large areas of tone that need to be picture-perfect
 
 **Usage Instructions**:
 1) Create a selection of tone that needs to be retouched. (Consider using [Lasso](#lasso), [Magic Wand](#magic-wand), and [Quick Mask Mode](#quick-mask-mode)).
