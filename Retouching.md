@@ -72,6 +72,31 @@ The retouching process can be boiled down into three essential steps:
 
 Below you can find a number of tools to help, but following those steps in that specific order is a recipe for success. 
 
+## Speedlines
+**Step 1**: Use the [Magic Wand](#magic-wand) to select the sound effect, and `Select > Modify > Expand...` to expand the selection until all of the black parts of the sound effect are selected.
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/speedlines-step-1.png" width=400> 
+
+**Step 2**: On a new Layer (`Shift + CMD + N`), fill the selection with white (`CMD + Delete` fills with background color, and `Option + Delete` fills with foreground), and then deselect with `CMD + D`.
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/speedlines-step-2.png" width=400> 
+
+**Step 3**: Style and place the sound effect's translation, trying to cover up as much of the original sound effect as possible. Here I have the retouch layer from Step 2 set to 50% Opacity so I can see the original:
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/speedlines-step-3.png" width=400> 
+
+**Step 4**: On a new Layer, draw in the speedlines. **You do not have to retouch underneath the sound effect**, and placing the sound effect first like we do in this guide is an excellent way to save time.
+
+Here I'm using the [Polygonal Lasso Tool](#lasso) to create a selection. Next, fill with black the same way you did in Step 2. Repeat on all 
+    - The Pen tool and paths can do something similar to make selections, if you're more comfortable with that tool
+    - **Windows Only** - You can also use [Lazy Nezumi](https://lazynezumi.com/) along with the Brush tool to draw straight lines. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/speedlines-step-4.png" width=400> 
+
+**Step 5**: Zoom out, make sure there aren't any patches that need to be retouched, and you're done!
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/speedlines-step-5.png" width=400> 
+
 ## Radial Gradients
 **Step 1**: Identify clean tone, select the [Clone Stamp Tool](#clone-stamp) and sample from somewhere in the clean tone by holding `option`/`alt`
 
