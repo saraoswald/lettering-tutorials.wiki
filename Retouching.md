@@ -75,6 +75,9 @@ The retouching process can be boiled down into three essential steps:
 Below you can find a number of tools to help, but following those steps in that specific order is a recipe for success. 
 
 ## Speedlines
+
+The image used in this guide can be downloaded [here](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/Speedlines%20Practice.tif). (Copyright's mine, feel free to use however you want)
+
 **Step 1**: Use the [Magic Wand](#magic-wand) to select the sound effect, and `Select > Modify > Expand...` to expand the selection until all of the black parts of the sound effect are selected.
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/speedlines-step-1.png" width=400> 
