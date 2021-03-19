@@ -4,6 +4,8 @@
 * [Color Mode](#color-mode)
      * [Bitmap Conversion Method](#bitmap-conversion-method)
 * [Techniques](#techniques)
+     * [Speedlines](#speedlines)
+     * [Radial Gradients](#radial-gradients)
 * [Tools](#tools)
      * [Photoshop](#photoshop)
           * [Actions](#actions)
