@@ -93,6 +93,8 @@ Here I'm using the [Polygonal Lasso Tool](#lasso) to create a selection. Next, f
     - The Pen tool and paths can do something similar to make selections, if you're more comfortable with that tool
     - **Windows Only** - You can also use [Lazy Nezumi](https://lazynezumi.com/) along with the Brush tool to draw straight lines. 
 
+A video of this process can be found [here](https://twitter.com/salinsley/status/1372924696061214729).
+
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/speedlines-step-4.png" width=400> 
 
 **Step 5**: Zoom out, make sure there aren't any patches that need to be retouched, and you're done!
