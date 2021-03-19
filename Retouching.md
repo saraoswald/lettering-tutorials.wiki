@@ -165,6 +165,8 @@ Depending on your monitor's resolution, zooming out will force the tone to look 
 **Usage Tips**: 
 - Hold `Shift` to add to your selection, or select the "Add to selection" option in the tool menu
 - Press `Shift + L` to cycle through the different Lasso types
+- Press `Esc` to remove all the points you've placed
+- Press `CMD + Delete` to undo the last point you placed
 
 **To avoid grays** - uncheck "Anti-alias" in the tool menu at the top of the window
 
