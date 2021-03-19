@@ -90,8 +90,8 @@ Below you can find a number of tools to help, but following those steps in that 
 **Step 4**: On a new Layer, draw in the speedlines. **You do not have to retouch underneath the sound effect**, and placing the sound effect first like we do in this guide is an excellent way to save time.
 
 Here I'm using the [Polygonal Lasso Tool](#lasso) to create a selection. Next, fill with black the same way you did in Step 2. Repeat on all 
-    - The Pen tool and paths can do something similar to make selections, if you're more comfortable with that tool
-    - **Windows Only** - You can also use [Lazy Nezumi](https://lazynezumi.com/) along with the Brush tool to draw straight lines. 
+     * The Pen tool and paths can do something similar to make selections, if you're more comfortable with that tool
+     * **Windows Only** - You can also use [Lazy Nezumi](https://lazynezumi.com/) along with the Brush tool to draw straight lines. 
 
 A video of this process can be found [here](https://twitter.com/salinsley/status/1372924696061214729).
 
