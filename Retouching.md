@@ -100,7 +100,7 @@ A video of this process can be found [here](https://twitter.com/salinsley/status
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/speedlines-step-4.png" width=400> 
 
-**Step 5**: Zoom out, make sure there aren't any patches that need to be retouched, and you're done!
+**Step 5**: Zoom out, make sure there aren't any patches that need to be retouched, and BAM you're done!
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/speedlines-step-5.png" width=400> 
 
