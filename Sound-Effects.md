@@ -36,7 +36,7 @@ Disadvantages:
 * Doesn't blend into the art at all
 * Less fun to letter
 
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/sfx-simple.png" width=400> 
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-simple.png" width=400> 
 
 ## Simple SFX Placement
 
