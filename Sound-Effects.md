@@ -24,6 +24,20 @@ Some comics also opt to put all of the sound effect translations in a glossary i
 
 # Simple Subtitle
 
+Simple subtitles use a single style of font for every single sound effect, placed just to the side of the original. 
+
+Advantages:
+* Much faster to letter, as the style doesn't change regardless of the art
+* Very minimal obstruction and alteration of the art
+* Doesn't take the reader out of the story the way a SFX glossary would
+
+Disadvantages:
+* Size and font cannot change with the art, so large SFX might have a comically small subtitle
+* Doesn't blend into the art at all
+* Less fun to letter
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/sfx-simple.png" width=400> 
+
 ## Simple SFX Placement
 
 ## Simple SFX Styling
