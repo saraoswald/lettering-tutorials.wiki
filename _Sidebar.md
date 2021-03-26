@@ -8,7 +8,7 @@
 * [Text Placement and Balancing](./Text-Placement-and-Balancing)
 * [Signs and Labels](./Signs-and-Labels)
 
-# Sound Effects
+# [Sound Effects](./Sound-Effects
 # [Retouch](./Retouching)
 
 
