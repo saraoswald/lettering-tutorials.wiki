@@ -26,6 +26,8 @@ Some comics also opt to put all of the sound effect translations in a glossary i
 
 Simple subtitles use a single style of font for every single sound effect, placed just to the side of the original. 
 
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-simple.png" width=400> 
+
 Advantages:
 * Much faster to letter, as the style doesn't change regardless of the art
 * Very minimal obstruction and alteration of the art
@@ -36,16 +38,40 @@ Disadvantages:
 * Doesn't blend into the art at all
 * Less fun to letter
 
-<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-simple.png" width=400> 
-
 ## Simple SFX Placement
 
 ## Simple SFX Styling
 
 # Styled Subtitle
+
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-styled.png" width=400> 
+
+Advantages:
+* Changes dynamically with the art, so can blend in pretty well
+* No retouching of the art is required
+* Lots of room for creativity from letterers
+
+Disadvantages:
+* It can be difficult to find fonts that match SFX styling, and drawing SFX by hand is time-consuming
+* Fitting translations into the available whitespace makes it hard to read SFX if they're _overly_ styled
+* Takes more time compared to [simple subtitles](#simple-subtitle)
+
 ## Styled SFX Placement
 ## Styled SFX Styling
 
+
 # Full Replacement
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-full-replacement.png" width=400> 
+
+Advantages:
+* Most seamless reading experience 
+* Lots of available space to fit translations, so it should never be difficult for someone to read
+
+Disadvantages:
+* **Very** time intensive
+* Very dependent on the letterer's ability to retouch the art convincingly
+
 ## Full Replacement SFX Placement
 ## Full Replacement SFX Styling
