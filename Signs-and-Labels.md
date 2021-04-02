@@ -1,13 +1,35 @@
 **Outline:**
+* [Choosing a Label Font](#choosing-a-label-font)
 * [To Retouch or Not to Retouch](#to-retouch-or-not-to-retouch)
 * [Placing Labels in InDesign](#placing-labels-in-indesign)
      * [Masking in InDesign](#masking-in-indesign)
      * [Reusing Labels in InDesign](#reusing-labels-in-indesign)
 * Placing Labels in Photoshop 
      * Masking in Photoshop
-* Choosing a Label Font
 
 ***
+
+# Choosing a Label Font
+Part of localizing signs and labels in English is using fonts that look natural in context. For reference, here's a list of fonts that are commonly used in the English-speaking world.
+
+| Usage                                 | Font Name      | FFCU |
+|---------------------------------------|----------------|------|
+| Phone - Android                       | [Roboto](https://fonts.google.com/specimen/Roboto)         | Y    |
+| Phone - iOS                           | San Francisco  | N    |
+| Computer - Mac OS X                   | Helvetica Neue | N    |
+| Computer - Windows                    | Segoe UI       | N    |
+| Computer - Ubuntu                     | [Ubuntu](https://fonts.google.com/specimen/Ubuntu)         | Y    |
+| Command Line - Unix                   | [Ubuntu Mono](https://fonts.google.com/specimen/Ubuntu+Mono)    | Y    |
+| Command Line - Windows                | Lucida Console | N    |
+| Google Search                         | Arial          | *    |
+| Google Products (YouTube, Gmail, etc) | [Roboto](https://fonts.google.com/specimen/Roboto)         | Y    |
+| Blog Titles - Sans Serif              | [Oswald](https://fonts.google.com/specimen/Oswald)         | Y    |
+| Blog Titles - Serif                   | [Playfair](https://fonts.google.com/specimen/Playfair+Display)       | Y    |
+
+*Note: While Arial isn't technically FFCU, it is available on both Mac and Windows, so you're probably fine to use it.
+
+For websites like Twitter and Facebook, most of the time they default to the operating system's font, and Helvetica Neue and Arial are the fallback fonts. 
+
 # To Retouch or Not to Retouch
 For the most part, your editor or script will tell you whether or not to fully retouch a label. Here are some cases where you might consider placing a label as a subtitle or margin note instead: 
 * The label will be very difficult to recreate with your skillset or deadline
