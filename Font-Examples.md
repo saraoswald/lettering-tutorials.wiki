@@ -20,7 +20,7 @@ Probably the most prolific font used in localized manga.
 * **Price:** $395
 * **Foundry:** Comicraft
 * **Link:** [https://www.comicbookfonts.com/Comicrazy-p/bl001.htm](https://www.comicbookfonts.com/Comicrazy-p/bl001.htm)
-* **Notable Uses:** Demon Slayer, Junji Ito’s Cat Diary, The Way of the Househusband, A Silent Voice, Seven Deadly Sins, Vampire Knight, Komi Can’t Communicate
+* **Notable Uses:** Demon Slayer, Junji Ito’s Cat Diary, The Way of the Househusband, Seven Deadly Sins, Vampire Knight
 
 <img width=700 src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/fonts/sample-comicrazy.png" alt="Comicrazy as seen in Demon Slayer, Junji Ito's Cat Diary, and The Way of the Househusband"/>
 
