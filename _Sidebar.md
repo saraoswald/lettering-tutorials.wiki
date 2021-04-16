@@ -5,6 +5,7 @@
 
 # Typesetting
 * [Fonts](./Fonts)
+* [Font Examples](./Font-Examples)
 * [Text Placement and Balancing](./Text-Placement-and-Balancing)
 * [Signs and Labels](./Signs-and-Labels)
 
