@@ -19,6 +19,7 @@
           * Patterns
      * InDesign
      * Clip Studio Paint
+* [Batch Automation](#batch-automation-in-photoshop)
 
 ***
 The kind of file and amount of retouch you'll encounter vary from publisher to publisher, from artist to artist, from book to book. There's no away to cover every possible scenario, so this is a guide to some of the tools and techniques available to you. 
@@ -304,3 +305,22 @@ It can take some getting used to, and you'll quickly learn what its algorithm is
 
 ## InDesign
 ## Clip Studio Paint
+
+# Batch Automation in Photoshop
+If you're doing the same task on every art file, it can be helpful to make Photoshop do the work for you. You create an Action, and tell Photoshop perform it on a whole bunch of files at once. 
+
+**This feature can be found in PS 2020 under `File > Automate > Batch...`**
+
+1) Open one of the files, and create an [Action](#actions) performing the steps that need to be automated. Close the file.
+     - **Quick tip**: Don't include saving the file in your action. Leave that for the Batch dialog in the next steps
+2) Open the Batch dialog under `File > Automate > Batch...`
+3) Under the `Play` section, select the Action that you made in Step 1
+4) Under `Source`, select `Folder` from the dropdown. Click `Choose...`, and select the folder of image files you'd like to convert. 
+     - I recommend turning on "Suppress File Open Options Dialogs"
+5) **Optional** - Under `Errors`, select "Log Errors to File" from the dropdown. Click `Save As...` to tell PS where to save the error log file.
+6) Under `Destination`, select `Choose...`, and select the folder where you'd like the converted images to be saved. 
+7) In the `File Naming` section, you can build the final file names. Here is an example of how to keep the same file name, but change the extension to ".tif":
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/batch-dialog.png" width=600> 
+
+8) Click `OK`, and watch Photoshop do all the hard work for you. 
