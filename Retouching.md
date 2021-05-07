@@ -3,6 +3,8 @@
      * [Batch Conversion](#batch-conversion)
 * [Color Mode](#color-mode)
      * [Bitmap Conversion Method](#bitmap-conversion-method)
+* [Tones](#tones)
+     * [Tone Types](#tone-types)
 * [Techniques](#techniques)
      * [Speedlines](#speedlines)
      * [Radial Gradients](#radial-gradients)
@@ -67,6 +69,58 @@ The main way they differ is by how they handle gray values. Here's a quick diagr
 
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/bitmap-comparison.png) 
 
+
+# Tones
+Tones (also known as "halftones" or "screentones") are a way to reproduce shades of a color with only one ink. Here is an example of how a gray gradient (left) is represented as tones (right):
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/tones-grays-comparison.png" width=400>
+
+## Tone Types
+Tones can look very different depending on the artist, the publisher, and when the comic was made. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/tone-types.png" width=600>
+
+### Physical Tones
+Traditionally, artists used physical sheets of tone to shade their line art. Some artists still use it today, though it's fallen out of popularity with the rise of digital art. 
+
+**Advantages**:
+* Imperfection is pretty
+* Nostalgic
+
+**Potential Issues**:
+
+* **Slipping** - As physical tones are glued onto the page, sometimes they slip. This means that, if you start retouching tone on one side of a block of text, it might not meet up perfectly when you get to the other side
+* **Warping** - This is exaggerated in the example above, but physical tones are not always completely flat. This makes using Photoshop patterns to retouch areas of tone much more difficult
+* **Shadows** - When the tones are digitized, sometimes the scanner picks up the overlap between the tones and paper. This overlap shows up as a shadow in the image file, which needs to also be removed when retouching an area.
+
+### Digital Tones
+Usually applied in Clip Studio Paint, digital tones have all the advantages of physical tones with none of the issues. 
+
+**Advantages**:
+* Very easy to replicate in CSP or Photoshop
+* All of the tones are perfectly uniform
+* Very compatible with CSP's tone creation and removal features
+
+**Potential Issues**:
+* Artists have access to thousands of custom patterns online. They can be really complex, and you likely won't be told where to find them
+
+### Resized Digital Tones
+One technique publishers use to avoid [moiré](https://en.wikipedia.org/wiki/Moir%C3%A9_pattern) in printed books is to resize the image, and allow the color conversion algorithm generate random fuzz around halftone dots. 
+
+Notice how the original digital tone is completely uniform, while the resized tone varies a little bit with each dot.
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/tone-resized.png" width="400">
+
+
+**Advantages**:
+* Almost all the advantages of [digital tones](#digital-tones)
+* Less moiré in print
+
+**Potential Issues**:
+* When using patterns in Photoshop, you might need to sample larger areas to make the tone look natural 
+* Results may vary when using CSP's tone creation and removal 
+
+
 # Techniques
 The retouching process can be boiled down into three essential steps: 
 1) **Remove** all the Japanese by selecting it and filling it in with white
@@ -121,6 +175,9 @@ A video of this process can be found [here](https://twitter.com/salinsley/status
 And done!
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/radial-gradient-step-4.png" width=400>
+
+
+***
 
 # Tools
 
