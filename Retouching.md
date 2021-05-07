@@ -149,7 +149,9 @@ The image used in this guide can be downloaded [here](https://raw.githubusercont
 
 Here I'm using the [Polygonal Lasso Tool](#lasso) to create a selection. Next, fill with black the same way you did in Step 2. Repeat on all 
 * The Pen tool and paths can do something similar to make selections, if you're more comfortable with that tool
-* **Windows Only** - You can also use [Lazy Nezumi](https://lazynezumi.com/) along with the Brush tool to draw straight lines. 
+* **Optional** - If you're redrawing speedlines often, there are paid apps that allow you to create dynamic rulers to draw against:
+     * For Windows: [Lazy Nezumi](https://lazynezumi.com/) 
+     * For Mac OS: [Hej Stylus!](https://hejstylus.com/)
 
 A video of this process can be found [here](https://twitter.com/salinsley/status/1372924696061214729).
 
