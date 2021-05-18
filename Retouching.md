@@ -19,8 +19,6 @@
           * [Clone Stamp](#clone-stamp)
           * [Content-Aware Fill](#content-aware-fill)
           * [Patterns](#patterns)
-     * InDesign
-     * Clip Studio Paint
 * [Batch Automation](#batch-automation-in-photoshop)
 
 ***
@@ -419,10 +417,6 @@ Here's what that looks like in the horizontal direction:
 And here's what that looks like in the vertical direction:
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/tone-sample-2.png" width=400> 
-
-
-## InDesign
-## Clip Studio Paint
 
 # Batch Automation in Photoshop
 If you're doing the same task on every art file, it can be helpful to make Photoshop do the work for you. You create an Action, and tell Photoshop perform it on a whole bunch of files at once. 
