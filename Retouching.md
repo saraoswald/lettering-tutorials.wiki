@@ -18,7 +18,7 @@
           * [Brush](#brush)
           * [Clone Stamp](#clone-stamp)
           * [Content-Aware Fill](#content-aware-fill)
-          * Patterns
+          * [Patterns](#patterns)
      * InDesign
      * Clip Studio Paint
 * [Batch Automation](#batch-automation-in-photoshop)
@@ -128,6 +128,7 @@ The retouching process can be boiled down into three essential steps:
 3) **Redraw** any lines on top of the halftone
 
 Below you can find a number of tools to help, but following those steps in that specific order is a recipe for success. 
+
 
 ## Speedlines
 
@@ -360,7 +361,65 @@ It can take some getting used to, and you'll quickly learn what its algorithm is
 **To avoid grays**
 - Set the `Color Adaptation` in the tool options to `None`
 
+
 ### Patterns
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/tone-demo-1.png" width=600> 
+
+**Great for**: 
+- Filling sound effects with tone
+- Creating large areas of clean tone to retouch with
+- Reusing assets across a book, or even a series if you're lucky
+
+**Terrible for**:
+- Gradient tones
+- [Physical tones](#physical-tones)
+
+**To create a Pattern:**
+1. Select the `Rectangular Marquee Tool (M)`, and sample an area of tone (see [below](#sampling-tone))
+2. Go to `Edit > Define Pattern...`, and give it a name if you want. Hit `OK`. 
+
+**To use a Pattern:**
+1. Create a new layer, and use the `Rectangular Marquee Tool (M)` to select a large area. Fill with white (`Edit > Fill...` or `CMD + Delete`).
+2. (optional) Set the Layer Opacity to 50%.
+3. Double-click on the layer in the Layers panel to bring up the `Layer Options` dialog. Click on `Pattern Overlay` to activate the pattern overlay and bring up its options. 
+4. Under `Pattern Overlay > Pattern > Pattern`, click on the dropdown to select the tone pattern you'd like to use. Make sure that `Opacity` and `Scale` are set to `100`, and that `Angle` is set to `0`. 
+5. (optional) With the Layer Options dialog still open, use your mouse/stylus to drag the layer around the canvas until it matches the art. If you set the opacity to 50% in Step 2, it should make it easier to line the dots up perfectly. 
+6. Click `OK`. If the tone looks weird, you might need to resample the tone and start over. If you lowered the opacity in Step 2, make sure to return it to 100%.
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/tone-layer-style-dialog.png" width=600> 
+
+
+**Usage Tips**: 
+- If the tones are [resized](#resized-digital-tones), the tone will look more natural the larger your sample area is
+- If your pattern is off by a pixel or two and you can't seem to get it to match up, you can rasterize and resize it like this: 
+    - With the tone layer at 100% opacity, rasterize the pattern by right-clicking on the layer in the Layers panel and selecting "Rasterize Layer Style"
+    - Set the tone layer to 50% opacity, and use Free Transform (`Edit > Free Transform` or `CMD + T`) to resize the tone area until it matches up with the source. 
+    - Set the opacity back to 100% 
+
+### Sampling Tone
+The secret to creating seamless tone every time is to make sure the sample area is repeatable both horizontally and vertically. Here are two 
+
+**Note:** your sampled area doesn't need to be a perfect square, or a square at all. These demos are oversimplified to show how samples work conceptually. 
+
+**Imagine the Tone Repeating**
+Imagine taking your sampled tone area and repeating it over and over to the right, and then again to the bottom. It should look like the tone you're trying to reproduce.
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/tone-sample-repeat.png" width=400> 
+
+
+**Look at the Sample's Edges**
+
+Look at the first row of pixels in your sample. They should exactly match the first row of pixels just outside the sample area. 
+
+Here's what that looks like in the horizontal direction:
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/tone-sample-1.png" width=400> 
+
+And here's what that looks like in the vertical direction:
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/tone-sample-2.png" width=400> 
+
 
 ## InDesign
 ## Clip Studio Paint
