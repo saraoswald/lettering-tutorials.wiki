@@ -226,15 +226,23 @@ It takes a little bit of setup, but it saves a ton of time long-term.
 1. Save [Squeeze Frame.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Squeeze%20Frame.js) twice - once as `Squeeze Frame In.js` and again as `Squeeze Frame Out.js` (See [How to Save Scripts](https://github.com/saraoswald/Manga-Scripts#the-fast-and-simple-way))
 2. Open `Squeeze Frame In.js` in any text editor. On line 8, make the squeezeFactor negative. Save.
     * i.e. `var squeezeFactor = 0.25;` should become `var squeezeFactor = -0.25;`
-3. [Set these scripts to keyboard shortcuts.](https://github.com/saraoswald/Manga-Scripts#setting-up-keyboard-shortcuts)
-    * The shortcuts I use: 
-        * `Squeeze Frame In.js` = `CMD + ←`
-        * `Squeeze Frame Out.js` = `CMD + →`
-4. Set [Add Break to Bottom.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Bottom.js) and [Add Break to Top.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Top.js) to keyboard shortcuts as in Step 3. 
+
+1. Save these four scripts (see [How to Save Scripts](https://github.com/saraoswald/Manga-Scripts#the-fast-and-simple-way) for directions on where to save them):
+    * [Squeeze Frame - Horizontal - In.js](/Squeeze%20Frame%20-%20Horizontal%20-%20In.js)
+    * [Squeeze Frame - Horizontal - Out.js](/Squeeze%20Frame%20-%20Horizontal%20-%20Out.js)
+    * [Squeeze Frame - Vertical - In.js](/Squeeze%20Frame%20-%20Vertical%20-%20In.js)
+    * [Squeeze Frame - Vertical - Out.js](/Squeeze%20Frame%20-%20Vertical%20-%20Out.js)
+2. [Set the scripts from Step 1 to keyboard shortcuts.](https://github.com/saraoswald/Manga-Scripts#setting-up-keyboard-shortcuts)
+    * The shortcuts I use, for example: 
+        * `Squeeze Frame - Horizontal - In.js` = `Opt + A`
+        * `Squeeze Frame - Horizontal - Out.js` = `Opt + D`
+        * `Squeeze Frame - Vertical - In.js` = `Opt + S`
+        * `Squeeze Frame - Vertical - Out.js` = `Opt + W`
+3. Set [Add Break to Bottom.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Bottom.js) and [Add Break to Top.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Top.js) to keyboard shortcuts as in Step 2. 
     * The shortcuts I use: 
         * `Add Break to Bottom.js` = `alt + 0`
         * `Add Break to Top.js` = `alt + 1`
-5. Set [Add Break to Second to Bottom.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Second%20to%20Bottom.js) and [Add Break to Second to Top.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Second%20to%20Top.js) to keyboard shortcuts as in Step 3. 
+4. Set [Add Break to Second to Bottom.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Second%20to%20Bottom.js) and [Add Break to Second to Top.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Add%20Break%20to%20Second%20to%20Top.js) to keyboard shortcuts as in Step 2. 
     * The shortcuts I use: 
         * `Add Break to Second to Bottom.js` = `alt + 9`
         * `Add Break to Second to Top.js` = `alt + 2`
