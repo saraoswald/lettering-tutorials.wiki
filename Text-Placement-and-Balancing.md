@@ -223,10 +223,6 @@ Balancing text can involve repetitive mouse-wagging, so, if you like using the k
 It takes a little bit of setup, but it saves a ton of time long-term.
 
 ### Setup Balancing Scripts
-1. Save [Squeeze Frame.js](https://github.com/saraoswald/Manga-Scripts/blob/master/Squeeze%20Frame.js) twice - once as `Squeeze Frame In.js` and again as `Squeeze Frame Out.js` (See [How to Save Scripts](https://github.com/saraoswald/Manga-Scripts#the-fast-and-simple-way))
-2. Open `Squeeze Frame In.js` in any text editor. On line 8, make the squeezeFactor negative. Save.
-    * i.e. `var squeezeFactor = 0.25;` should become `var squeezeFactor = -0.25;`
-
 1. Save these four scripts (see [How to Save Scripts](https://github.com/saraoswald/Manga-Scripts#the-fast-and-simple-way) for directions on where to save them):
     * [Squeeze Frame - Horizontal - In.js](/Squeeze%20Frame%20-%20Horizontal%20-%20In.js)
     * [Squeeze Frame - Horizontal - Out.js](/Squeeze%20Frame%20-%20Horizontal%20-%20Out.js)
