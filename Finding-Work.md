@@ -3,8 +3,8 @@
      * [As a Beginner](#finding-work-as-a-beginner)
           * [Research](#research)
           * [Portfolio](#portfolio)
-          * [Social Media](#research)
-          * [Agencies](#research)
+          * [Social Media](#social-media)
+          * [Agencies](#agencies)
           * [Do's and Don't's](#dos-and-donts)
      * [As an Experienced Letterer](#finding-work-as-an-experienced-letterer)
 
