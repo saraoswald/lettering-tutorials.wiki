@@ -20,6 +20,8 @@ It will be much easier if you follow these few rules:
 3. Be patient when you have no work, and be kind to yourself when you have too much. 
 4. **Be nice.**
 
+Keep in mind that some clients hire freelancers specifically just to retouch art, so if you don't want to fiddle with fonts, that might be a good option for you. 
+
 ## Finding Work as a Beginner
 
 ### Research
@@ -69,7 +71,8 @@ The industry is constantly changing, so check out the copyright page of manga yo
 
 
 ## Finding Work as an Experienced Letterer
-Whether you have dozens of titles under your belt or only a few, at some point you might find yourself in need of more work. Here is some advice on how to accomplish that. 
+Whether you have dozens of titles under your belt or only a few, at some point you might find yourself in need of more work. Here's an ordered list of tactics:
 
 1. **Email your contacts to let them know that you have additional availability,** and be as specific as you'd like. There might be a rush project next week that you'd be perfect for, or you might just put yourself on that person's radar for when they assign work for the upcoming months. 
 2. Find publishers you'd like to work with, and contact them for work. [Refer to the beginner's section of this guide for more info](#social-media). 
+3. Ask people in your network for a referral and advice. Someone might be willing to advocate for the quality of your work, or they might have tailored advice on how to get work with specific clients. 
