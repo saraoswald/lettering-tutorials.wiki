@@ -1,6 +1,11 @@
 **Outline:**
 * [Finding Work](#finding-work)
      * [As a Beginner](#finding-work-as-a-beginner)
+          * [Research](#research)
+          * [Portfolio](#portfolio)
+          * [Social Media](#research)
+          * [Agencies](#research)
+          * [Do's and Don't's](#dos-and-donts)
      * [As an Experienced Letterer](#finding-work-as-an-experienced-letterer)
 
 ***
@@ -20,6 +25,15 @@ It will be much easier if you follow these few rules:
 ### Research
 **Read manga**, even if it's just the free preview pages. Find letterers whose style you admire, and look up what else they've worked on. Find publishers who are publishing the kinds of things you want to work on. Find the differences between each publisher's house style.
 
+### Lettering Test
+Most publishers and agencies have a lettering test that they will send you to determine whether or not you would be a good fit. It will contain art files (or an InDesign file with the art already placed, a script, and a style guide. The style guide or instructions should explain exactly what they're looking for, but here are some of the skills that they may be testing you on:
+* [Placing art](https://github.com/saraoswald/lettering-tutorials/wiki/Placing-and-sizing-art)
+* [Placing and formatting text](https://github.com/saraoswald/lettering-tutorials/wiki/Text-Placement-and-Balancing)
+* [Retouching](https://github.com/saraoswald/lettering-tutorials/wiki/Retouching)
+* Packaging and exporting final files 
+
+If you have any questions or the instructions in the test are unclear, don't be afraid to ask for clarification. The test is also gauging your communication skills, and it's very possible they accidentally left some things out. 
+
 ### Portfolio
 You can find resources on how to build a portfolio elsewhere on the internet, so instead here are some good points to try to show in yours:
 * publishing
@@ -28,8 +42,10 @@ You can find resources on how to build a portfolio elsewhere on the internet, so
 * drawing
 * anything involving InDesign, Photoshop, and CSP
 
+You do not need to show manga pages in your portfolio, so if have prior work scanlations, do not use them. This is a really sensitive topic in the industry, and you want to put your best foot forward. Show your capability in the skills listed above by other means. You will likely have to take a [lettering test](#lettering-test), anyway. 
+
 ### Social Media
-Follow the publishers you'd like to work with on Twitter, Facebook, etc. The smaller publishers semi-frequently post lettering openings, and letterers often retweet them. 
+Make a professional account and follow the publishers you'd like to work with on Twitter, Facebook, etc. The smaller publishers semi-frequently post lettering openings, and letterers often retweet them. 
 
 Visit publishers’ websites, and look for instructions for prospective letterers. Most of them have an email address you can contact. Do note that it can take months to get a response, and even more months to get an assignment, because of how publishing works. 
 
@@ -43,8 +59,17 @@ The industry is constantly changing, so check out the copyright page of manga yo
 ### Do's and Don't's
 **Do make friends!** Comics is a rough industry, and everyone who works in it genuinely loves comic books. There are lots of really cool people. 
 
+**Do not feel like you need prior experience in manga to get work.** New folks get in all the time, and you do not need to have experience in lettering manga by any means. Refer to the section on [lettering tests](#lettering-test) for more info. 
+
 **Do not beg for work from people who work at publishers on their personal social media accounts.** They're probably not in charge of hiring, and this is extremely unprofessional. 
 
 **Do not compare an illegal version you worked on to the official version as a way to show your skill.** Telling a potential client that their work is bad in an unsolicited manner is extremely unprofessional. 
 
 **Do not feel like you have to accept a sub-livable wage to break into the industry.** It drives down wages for everyone, and manga lettering is an expensive job to work. 
+
+
+## Finding Work as an Experienced Letterer
+Whether you have dozens of titles under your belt or only a few, at some point you might find yourself in need of more work. Here is some advice on how to accomplish that. 
+
+1. **Email your contacts to let them know that you have additional availability,** and be as specific as you'd like. There might be a rush project next week that you'd be perfect for, or you might just put yourself on that person's radar for when they assign work for the upcoming months. 
+2. Find publishers you'd like to work with, and contact them for work. [Refer to the beginner's section of this guide for more info](#social-media). 
