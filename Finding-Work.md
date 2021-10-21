@@ -37,11 +37,11 @@ Most publishers and agencies have a lettering test that they will send you to de
 If you have any questions or the instructions in the test are unclear, don't be afraid to ask for clarification. The test is also gauging your communication skills, and it's very possible they accidentally left some things out. 
 
 ### Portfolio
-You can find resources on how to build a portfolio elsewhere on the internet, so instead here are some good points to try to show in yours:
+You can find resources on how to build a portfolio elsewhere on the internet, so instead here are some areas of expertise that it would be good to highlight in your portfolio:
 * publishing
 * comics
 * graphic design
-* drawing
+* drawing/illustration
 * anything involving InDesign, Photoshop, and CSP
 
 You do not need to show manga pages in your portfolio, so if have prior work scanlations, do not use them. This is a really sensitive topic in the industry, and you want to put your best foot forward. Show your capability in the skills listed above by other means. You will likely have to take a [lettering test](#lettering-test), anyway. 
