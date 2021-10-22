@@ -28,13 +28,13 @@ Keep in mind that some clients hire freelancers specifically just to retouch art
 **Read manga**, even if it's just the free preview pages. Find letterers whose style you admire, and look up what else they've worked on. Find publishers who are publishing the kinds of things you want to work on. Find the differences between each publisher's house style.
 
 ### Lettering Test
-Most publishers and agencies have a lettering test that they will send you to determine whether or not you would be a good fit. It will contain art files (or an InDesign file with the art already placed, a script, and a style guide. The style guide or instructions should explain exactly what they're looking for, but here are some of the skills that they may be testing you on:
+Most publishers and agencies have a lettering test that they will send you to determine whether or not you would be a good fit. It will contain art files (or an InDesign file with the art already placed), a script, and a style guide. The style guide or instructions should explain exactly what they're looking for, but here are some of the skills that they may be testing you on:
 * [Placing art](https://github.com/saraoswald/lettering-tutorials/wiki/Placing-and-sizing-art)
 * [Placing and formatting text](https://github.com/saraoswald/lettering-tutorials/wiki/Text-Placement-and-Balancing)
 * [Retouching](https://github.com/saraoswald/lettering-tutorials/wiki/Retouching)
 * Packaging and exporting final files 
 
-If you have any questions or the instructions in the test are unclear, don't be afraid to ask for clarification. The test is also gauging your communication skills, and it's very possible they accidentally left some things out. 
+If you have any questions or the instructions are unclear, don't be afraid to ask for clarification. The test is also gauging your communication skills, and it's very possible they accidentally left some things out. 
 
 ### Portfolio
 You can find resources on how to build a portfolio elsewhere on the internet, so instead here are some areas of expertise that it would be good to highlight in your portfolio:
@@ -44,12 +44,12 @@ You can find resources on how to build a portfolio elsewhere on the internet, so
 * drawing/illustration
 * anything involving InDesign, Photoshop, and CSP
 
-You do not need to show manga pages in your portfolio, so if have prior work scanlations, do not use them. This is a really sensitive topic in the industry, and you want to put your best foot forward. Show your capability in the skills listed above by other means. You will likely have to take a [lettering test](#lettering-test), anyway. 
+You do not need to show manga pages in your portfolio, so if you have prior work in scanlations, do not use them. This is a really sensitive topic in the industry, and you want to put your best foot forward. Show your capability in the skills listed above by other means. You will likely have to take a [lettering test](#lettering-test), anyway.
 
 ### Social Media
-Make a professional account and follow the publishers you'd like to work with on Twitter, Facebook, etc. The smaller publishers semi-frequently post lettering openings, and letterers often retweet them. 
+Make a professional account and follow the publishers you'd like to work with on Twitter, Facebook, etc. Some smaller publishers semi-frequently post lettering openings, and letterers often retweet them. 
 
-Visit publishers’ websites, and look for instructions for prospective letterers. Most of them have an email address you can contact. Do note that it can take months to get a response, and even more months to get an assignment, because of how publishing works. 
+Visit publishers’ websites, and look for instructions for prospective letterers. Most of them have an email address you can contact. Do note that it can take months to get a response, and even more months to get an assignment, because of the cyclical nature and long lead time with publishing. 
 
 ### Agencies
 Publishers frequently look to agencies to hire letterers and translators. As with any industry, working through an agency means you will be paid less in return for work. Agencies can help you build a body of work, as well as providing you with a constant stream of work, so they can be ideal for new letterers. 
