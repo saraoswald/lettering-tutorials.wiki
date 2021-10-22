@@ -27,6 +27,8 @@ Keep in mind that some clients hire freelancers specifically just to retouch art
 ### Research
 **Read manga**, even if it's just the free preview pages. Find letterers whose style you admire, and look up what else they've worked on. Find publishers who are publishing the kinds of things you want to work on. Find the differences between each publisher's house style.
 
+With some exceptions, whichever publishers are announcing the most licenses and releasing the most books will be easier to find work with. 
+
 ### Lettering Test
 Most publishers and agencies have a lettering test that they will send you to determine whether or not you would be a good fit. It will contain art files (or an InDesign file with the art already placed), a script, and a style guide. The style guide or instructions should explain exactly what they're looking for, but here are some of the skills that they may be testing you on:
 * [Placing art](https://github.com/saraoswald/lettering-tutorials/wiki/Placing-and-sizing-art)
@@ -74,5 +76,5 @@ The industry is constantly changing, so check out the copyright page of manga yo
 Whether you have dozens of titles under your belt or only a few, at some point you might find yourself in need of more work. Here's an ordered list of tactics:
 
 1. **Email your contacts to let them know that you have additional availability,** and be as specific as you'd like. There might be a rush project next week that you'd be perfect for, or you might just put yourself on that person's radar for when they assign work for the upcoming months. 
-2. Find publishers you'd like to work with, and contact them for work. [Refer to the beginner's section of this guide for more info](#social-media). 
+2. Find publishers you'd like to work with, and contact them for work. [Refer to the beginner's section of this guide for more info](#social-media). Note that publishers that are releasing a ton of books and announcing even more will be good candidates to try to find work with. 
 3. Ask people in your network for a referral and advice. Someone might be willing to advocate for the quality of your work, or they might have tailored advice on how to get work with specific clients. 
