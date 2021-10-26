@@ -48,6 +48,16 @@ You can find resources on how to build a portfolio elsewhere on the internet, so
 
 You do not need to show manga pages in your portfolio, so if you have prior work in scanlations, do not use them. This is a really sensitive topic in the industry, and you want to put your best foot forward. Show your capability in the skills listed above by other means. You will likely have to take a [lettering test](#lettering-test), anyway.
 
+
+# Practice Files
+
+I occasionally run [lettering challenges on Twitter](https://twitter.com/salinsley/status/1348283865476034561). I made these images, and anyone is free to use them for practicing. Also feel free to put them in your [portfolio](#portfolio) if you'd like. 
+* [Retouch Challenge 1](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouch-challenges/Retouch%20Challenge%201.tif?raw=true)
+* [Retouch Challenge 2](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouch-challenges/Retouch%20Challenge%202.tif?raw=true)
+
+I also run [lettering challenges](https://twitter.com/salinsley/status/1249799386730827776?s=20), and you can find the files here: 
+* [Letter-Off 2020](https://app.box.com/s/nef2eww41hqjkwqwp73bdk2xtvqq3wxz)
+
 ### Social Media
 Make a professional account and follow the publishers you'd like to work with on Twitter, Facebook, etc. Some smaller publishers semi-frequently post lettering openings, and letterers often retweet them. 
 
