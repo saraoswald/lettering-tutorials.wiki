@@ -1,4 +1,5 @@
 **Outline:**
+* [Practice Files](#practice-files)
 * [File Types](#file-types)
      * [Batch Conversion](#batch-conversion)
 * [Color Mode](#color-mode)
@@ -20,6 +21,12 @@
           * [Content-Aware Fill](#content-aware-fill)
           * [Patterns](#patterns)
 * [Batch Automation](#batch-automation-in-photoshop)
+
+# Practice Files
+
+I occasionally run [lettering challenges on Twitter](https://twitter.com/salinsley/status/1348283865476034561). I made these images, and anyone is free to use them for practicing. Also feel free to put them in your [portfolio](https://github.com/saraoswald/lettering-tutorials/wiki/finding-work#portfolio) if you'd like. 
+* [Retouch Challenge 1](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouch-challenges/Retouch%20Challenge%201.tif?raw=true)
+* [Retouch Challenge 2](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouch-challenges/Retouch%20Challenge%202.tif?raw=true)
 
 ***
 The kind of file and amount of retouch you'll encounter vary from publisher to publisher, from artist to artist, from book to book. There's no away to cover every possible scenario, so this is a guide to some of the tools and techniques available to you. 
