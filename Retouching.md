@@ -28,6 +28,11 @@ I occasionally run [lettering challenges on Twitter](https://twitter.com/salinsl
 * [Retouch Challenge 1](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouch-challenges/Retouch%20Challenge%201.tif?raw=true)
 * [Retouch Challenge 2](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouch-challenges/Retouch%20Challenge%202.tif?raw=true)
 
+All practice files found below in this guide: 
+* [Speedlines Practice](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/Speedlines%20Practice.tif)
+* [Gradient Practice 1](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouching/Gradient%20Practice%201.tif?raw=true)
+* [Gradient Practice 2](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouching/Gradient%20Practice%202.tif?raw=true)
+
 ***
 The kind of file and amount of retouch you'll encounter vary from publisher to publisher, from artist to artist, from book to book. There's no away to cover every possible scenario, so this is a guide to some of the tools and techniques available to you. 
 
@@ -252,6 +257,8 @@ Depending on your monitor's resolution, zooming out will force the tone to look 
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/zoom-retouch.png" width=800> 
 
+You can find the raw, unretouched image from above to practice with [here](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouching/Gradient%20Practice%201.tif?raw=true). 
+
 ### Lasso
 **Shortcut**: `L`
 
@@ -344,6 +351,8 @@ The Horizontal and Vertical flip buttons are very useful, as well as the rotatio
 The Content-Aware Fill functionality is very powerful in CC 2020+. You can select specific patches to sample from, and the computer will try its best to fill in the selection area. 
 
 It can take some getting used to, and you'll quickly learn what its algorithm is and isn't good at recreating.
+
+You can find the raw, unretouched image from above to practice with [here](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouching/Gradient%20Practice%202.tif?raw=true). 
 
 **Great for**: 
 - Retouching art in areas where it's okay if the tone looks a little messy (like the area underneath a sound effect or text)
