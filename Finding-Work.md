@@ -2,7 +2,9 @@
 * [Finding Work](#finding-work)
      * [As a Beginner](#finding-work-as-a-beginner)
           * [Research](#research)
+          * [Lettering Test](#lettering-test)
           * [Portfolio](#portfolio)
+          * [Practice Files](#practice-files)
           * [Social Media](#social-media)
           * [Agencies](#agencies)
           * [Do's and Don't's](#dos-and-donts)
@@ -50,7 +52,6 @@ You do not need to show manga pages in your portfolio, so if you have prior work
 
 
 # Practice Files
-
 I occasionally run [lettering challenges on Twitter](https://twitter.com/salinsley/status/1348283865476034561). I made these images, and anyone is free to use them for practicing. Also feel free to put them in your [portfolio](#portfolio) if you'd like. 
 * [Retouch Challenge 1](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouch-challenges/Retouch%20Challenge%201.tif?raw=true)
 * [Retouch Challenge 2](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouch-challenges/Retouch%20Challenge%202.tif?raw=true)
