@@ -100,11 +100,20 @@ The steps below are done so that all of the odd pages are sized, and **then** al
 
 # Resizing a Lettered Page
 Once a page has been lettered, adjusting the size and position of the art can be tricky in InDesign. All of the text on the page has to be scaled at the same time as the background image, but the base image frame should be kept the same size. 
+
+## Resizing a Lettered Page Manually
 1. Select everything on the page, dragging your mouse with the Selection Tool (`V`, `Escape`). Hold shift and select the art inside of the base image frame. 
      * (Optional) Use [Select All on Page](https://github.com/saraoswald/Manga-Scripts/blob/master/Select%20All%20on%20Page.js) to do this automatically
 2. Use `Object > Transform > Scale...` to change the scale of the page, and `Object > Transform > Move...` (or the Selection Tool and arrow keys) to shift the page around
      * (Optional) Set `Scale...` to a Keyboard Shortcut for fast access
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-resize-demo.gif" width=500>
+
+## Resizing a Lettered Page with Scripts
+This method is essentially the same process as above, but the computer does everything for you. 
+1. Run [Scale Pages.js](https://raw.githubusercontent.com/saraoswald/Manga-Scripts/master/Scale%20Pages.js) (See [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign))
+2. Lock any layers that you do not want to be adjusted with this script. 
+3. In the popup, provide a factor by which to scale page items and a range of pages. This script ignores page binding settings, so page 1 to the script is Page 1 to InDesign. 
+4. Click `OK`. 
 
 
 ## General Placement Comments
