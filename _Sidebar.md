@@ -21,3 +21,4 @@
 * [Sara's Scripts](https://github.com/saraoswald/Manga-Scripts)
 * [Letterer Buddy](https://github.com/RisingFog/InDesign-Scripts)
 * [Blambot's Lettering Tips](https://blambot.com/pages/lettering-tips)
+* [Kyla's Manga Font Directory](https://mangafonts.carrd.co/)
