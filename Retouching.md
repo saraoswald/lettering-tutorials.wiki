@@ -301,6 +301,8 @@ You can find the raw, unretouched image from above to practice with [here](https
 If you have a drawing tablet, the Brush tool is perfect for redrawing lines. You can get by with just the default Hard Round Pressure Size brush, but feel free to experiment with other brushes. 
 
 **Usage Tips**: 
+- Hold `Shift` while drawing to straighten your line perpendicular to the canvas
+- Hold `Shift` and click/draw two separate points to automatically draw a line between those two points
 - Turn up the `Smoothing` in the tool options menu to smooth your brush strokes. This may slow down your computer as you draw, though
 - Use `[` and `]` to quickly change the brush size (your drawing tablet likely has dedicated buttons for this)
 - Press `X` to flip between foreground and background colors (and `D` to reset them back to black and white)
