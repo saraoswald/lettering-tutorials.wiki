@@ -12,6 +12,7 @@
 # [Sound Effects](./Sound-Effects)
 # [Retouch](./Retouching)
 # [Finding Work](./finding-work)
+# [Preparing Final Files](./Preparing-Final-Files)
 
 
 ***
