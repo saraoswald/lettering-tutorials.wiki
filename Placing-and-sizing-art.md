@@ -9,6 +9,10 @@
      * [Determine Art Scale](#determine-art-scale)
      * [Sizing the art using a script](#sizing-the-art-using-a-script)
      * [Sizing the art manually](#sizing-the-art-manually)
+* [Resizing a Book's Trim](##resizing-a-books-trim)
+     * [Set the Liquid Page Rule in InDesign](#set-the-liquid-page-rule-in-indesign)
+     * [Set the Liquid Page Rule with Scripts](#set-the-liquid-page-rule-with-scripts)
+     * [Change the Document Size](#change-the-document-size)
 * [Resizing a Lettered Page](#resizing-a-lettered-page)
 * [General Placement Comments](#general-placement-comments)
 
@@ -101,6 +105,8 @@ The steps below are done so that all of the odd pages are sized, and **then** al
 
 # Resizing a Book's Trim
 Occasionally, you may be asked to resize a book that was lettered at the incorrect trim size. For example, the book may have been lettered as 5x7.5", but the final trim size *actually* needed to be 7x10". You can do this pretty quickly in InDesign. 
+
+If the book you're resizing hasn't already been lettered, you can skip to [Change the Document Size](#change-the-document-size).
 
 **NOTE:** You should save a backup version of your document before you start any of these steps. 
 
