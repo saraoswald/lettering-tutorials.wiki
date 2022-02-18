@@ -98,6 +98,60 @@ The steps below are done so that all of the odd pages are sized, and **then** al
 7. Repeat Steps 1-6, except for all the even pages now.
 8. Go through the book spread by spread, manually adjusting pages as needed.
 
+
+# Resizing a Book's Trim
+Occasionally, you may be asked to resize a book that was lettered at the incorrect trim size. For example, the book may have been lettered as 5x7.5", but the final trim size *actually* needed to be 7x10". You can do this pretty quickly in InDesign. 
+
+**NOTE:** You should save a backup version of your document before you start any of these steps. 
+
+## Set the Liquid Page Rule in InDesign
+1. Open the file in InDesign, and navigate to the base Master/Parent spread (`A-Master` is the default name in English InDesign)
+2. Select the Page Tool from the toolbar. The keyboard shortcut is <kbd>shift</kbd> + <kbd>P</kbd>
+3. Select both the left and right pages of the Master spread.
+4. In the top menu bar for the Page Tool, change the `Liquid Page Rule` to be `Scale`:
+
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/layout/layout-liquid-page-rule.png)
+
+5. Repeat Steps 2 - 4 for any remaining Master Spreads that are not based on the first Master. 
+
+## Set the Liquid Page Rule with Scripts
+If you have a complicated InDesign file, you can manually set the liquid page rule for every page with this script. 
+
+1. Open the file in InDesign. 
+2. Run this script (See [How to use scripts in InDesign](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign). You may need to save this as a file like `Set Liquid Page Rule to Scale.js`):
+```JavaScript
+app.activeDocument.pages.everyItem().layoutRule = LayoutRuleOptions.SCALE;
+```
+
+## Change the Document Size
+After you've changed the liquid page rule to be "Scale" for every page in your document (see [above](#set-the-liquid-page-rule-in-indesign)), you can now resize the document
+1. Open the Document Setup by navigating to `File > Document Setup...`
+2. Change the Page Size, Margins, and Bleed settings as necessary. You might want to uncheck `Preview` while you do this so that your computer doesn't slow down.
+3. Press OK.
+4. Make sure that the resize operation performed as expected. 
+
+### Troubleshooting Document Resizing
+**The document settings are the right size, but the art is off. How do I scale the art up/down by a couple percentage points?** 
+> Head to the section on [Resizing a Lettered Page with Scripts](#resizing-a-lettered-page-with-scripts) for instructions on how to use [Scale Pages.js](https://raw.githubusercontent.com/saraoswald/Manga-Scripts/master/Scale%20Pages.js)
+
+
+**Only pages with the base Master applied scaled correctly, and all the other Masters' pages didn't scale. How do I make them all scale regardless of what Master is applied?**
+> You need to start over from the beginning, and make sure you [set the liquid page rule with a script](#Set-the-Liquid-Page-Rule-with-Scripts) this time. This will make sure that *every* page has the liquid page rule set to `Scale`. 
+
+
+**Is there a way to unlock all the items in the document so that they're scaled with the page?**
+
+> Yes, you can run this script to unlock every page item in the document: 
+```JavaScript
+app.activeDocument.pages.everyItem().pageItems.everyItem().locked = false;
+```
+> You can also combine this with the liquid page rule script from above, like so:
+```JavaScript
+app.activeDocument.pages.everyItem().pageItems.everyItem().locked = false;
+app.activeDocument.pages.everyItem().layoutRule = LayoutRuleOptions.SCALE;
+```
+
+
 # Resizing a Lettered Page
 Once a page has been lettered, adjusting the size and position of the art can be tricky in InDesign. All of the text on the page has to be scaled at the same time as the background image, but the base image frame should be kept the same size. 
 
@@ -114,6 +168,7 @@ This method is essentially the same process as above, but the computer does ever
 2. Lock any layers that you do not want to be adjusted with this script. 
 3. In the popup, provide a factor by which to scale page items and a range of pages. This script ignores page binding settings, so page 1 to the script is Page 1 to InDesign. 
 4. Click `OK`. 
+
 
 
 ## General Placement Comments
