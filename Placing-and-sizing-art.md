@@ -9,7 +9,7 @@
      * [Determine Art Scale](#determine-art-scale)
      * [Sizing the art using a script](#sizing-the-art-using-a-script)
      * [Sizing the art manually](#sizing-the-art-manually)
-* [Resizing a Book's Trim](##resizing-a-books-trim)
+* [Resizing a Book's Trim](#resizing-a-books-trim)
      * [Set the Liquid Page Rule in InDesign](#set-the-liquid-page-rule-in-indesign)
      * [Set the Liquid Page Rule with Scripts](#set-the-liquid-page-rule-with-scripts)
      * [Change the Document Size](#change-the-document-size)
