@@ -69,7 +69,6 @@ When working in print, always check with your client to see which pages should b
 Here are some of the image types that you'll come across:
 * [Monochrome](#preparing-monochrome-files) (.tif, .psd)
 * [Grayscale](#preparing-grayscale-files) (.tif, .psd)
-* [Color](#preparing-color-files) (.tiff, .psd)
 * [Illustrator](#preparing-illustrator-files) (.eps, .ai)
 
 ## Preparing Monochrome Files
