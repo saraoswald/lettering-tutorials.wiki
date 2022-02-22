@@ -83,6 +83,15 @@ Retouching the art will be much easier on Grayscale files (see the guide on [ret
 This may vary from client to client, but all monochrome art should be submitted as flattened bitmap files. You can find instructions on how to batch convert files [here](https://github.com/saraoswald/lettering-tutorials/wiki/Retouching#batch-conversion). 
 
 ## Preparing Grayscale Files
+Some art files will intentionally have gray values, either because it was [previously color artwork](#color-to-grayscale), or because it's [an interstitial page with graphic design elements](#illustrator-to-grayscale). 
+
+If an art file doesn't have any gray values, then it should be submitted as a flattened, Bitmap file. See the [preparing monochrome files](#preparing-monochrome-files) for more information. 
+
+### Color to Grayscale
+
+
+### Illustrator to Grayscale 
+
 
 ## Preparing Color Files
 
