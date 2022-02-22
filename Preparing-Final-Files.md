@@ -2,6 +2,10 @@
 * [Exporting a PDF](#exporting-a-pdf)
 * [Reversing a PDF](#reversing-a-pdf)
 * [Preparing Image Files](#preparing-image-files)
+    * Preparing Monochrome Files
+    * Preparing Grayscale Files
+    * Preparing Color Files
+    * Preparing Illustrator Files
 
 ***
 
@@ -55,3 +59,31 @@ Note: Adobe Reader (the free version of Acrobat) doesn't allow users to use scri
 *** 
 
 # Preparing Image Files
+Depending on the project, you'll come across a variety of types of image files. It's important to prepare them correctly for both quality and posterity. 
+
+**NOTE**: InDesign will only package files that are linked to the InDesign file (see the full list in the `Links` window). These files should be the final, press-ready images. If you have any additional, layered files, you will have to manually add them to the final package folder. 
+
+Some of these topics would be considered prepress work, so if you're ever uncomfortable doing these things without more pay or training, then let your client know. 
+
+Here are some of the image types that you'll come across:
+* [Monochrome](#preparing-monochrome-files) (.tif, .psd)
+* [Grayscale](#preparing-grayscale-files) (.tif, .psd)
+* [Color](#preparing-color-files) (.tiff, .psd)
+* [Illustrator](#preparing-illustrator-files) (.eps, .ai)
+
+## Preparing Monochrome Files
+The majority of images in a chapter of manga will be monochrome, which means the art only has black and white pixels. They can look a number of ways depending on the project and publisher: 
+* Flattened Bitmap files (.tif)
+* Layered Grayscale files (.tif, .psd)
+* Embedded into an Illustrator file (.eps, .ai)
+    * See the [section on handling Illustrator files](#preparing-illustrator-files) for instructions on how to unembed art
+
+Retouching the art will be much easier on Grayscale files (see the guide on [retouching](https://github.com/saraoswald/lettering-tutorials/wiki/Retouching#file-types) for more information). **Keep a backup of the layered files**, and be sure to submit them in a separate folder. 
+
+This may vary from client to client, but all monochrome art should be submitted as flattened bitmap files. You can find instructions on how to batch convert files [here](https://github.com/saraoswald/lettering-tutorials/wiki/Retouching#batch-conversion). 
+
+## Preparing Grayscale Files
+
+## Preparing Color Files
+
+# Preparing Illustrator Files
