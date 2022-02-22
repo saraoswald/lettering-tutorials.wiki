@@ -61,9 +61,11 @@ Note: Adobe Reader (the free version of Acrobat) doesn't allow users to use scri
 # Preparing Image Files
 Depending on the project, you'll come across a variety of types of image files. It's important to prepare them correctly for both quality and posterity. 
 
-**NOTE**: InDesign will only package files that are linked to the InDesign file (see the full list in the `Links` window). These files should be the final, press-ready images. If you have any additional, layered files, you will have to manually add them to the final package folder. 
+**NOTE**: InDesign will only package files that are linked to the InDesign file (see the full list in the `Links` panel). These files should be the final, press-ready images. If you have any additional, layered files, you will have to manually add them to the final package folder. 
 
 Some of these topics would be considered prepress work, so if you're ever uncomfortable doing these things without more pay or training, then let your client know. 
+
+When working in print, always check with your client to see which pages should be monochrome, grayscale, and color. It can vary from project to project.
 
 Here are some of the image types that you'll come across:
 * [Monochrome](#preparing-monochrome-files) (.tif, .psd)
@@ -88,10 +90,18 @@ Some art files will intentionally have gray values, either because it was [previ
 If an art file doesn't have any gray values, then it should be submitted as a flattened, Bitmap file. See the [preparing monochrome files](#preparing-monochrome-files) for more information. 
 
 ### Color to Grayscale
-
+If you have a .tif or .psd file that has color plates, and the page is being printed in black and white, you'll need to convert it to be Grayscale like this:
+1. Open the art file in Photoshop
+2. Check for spot colors by opening the `Channels` panel. If you see spot color (i.e., anything other than CMYK, Cyan, Magenta, Yellow, and Black), select that channel and choose `Merge Spot Channel` from the panel menu. 
+3. Convert the image to Grayscale by selecting `Image > Mode > Grayscale`. Click `OK`'. 
 
 ### Illustrator to Grayscale 
+If you have an Illustrator file that you need to convert to Grayscale, you can either: 
+* **Convert all the colors in the file to be Grayscale** by selecting everything in the file and then navigating to `Edit > Edit Colors > Convert to Grayscale...`
+* **Export the file as a Grayscale image** by selecting File > Export > Export As...`, providing a file name and destination, selecting `TIFF (tif)` as the format, and clicking `Export`. In the next dialogue, make sure that `Color Mode` is set to `Grayscale` and the `Resolution` is set to 300 ppi or higher, selecting `LZW Compression`, and clicking `OK`.
+<img src="https://github.com/saraoswald/lettering-tutorials/blob/master/resources/preparing-final-files/exporting-ai-to-grayscale.png" width="500"> 
 
+In some cases, it might be useful to link to the image files directly in the InDesign file. The links can be found in the `Links` panel in Illustrator. From there, you can select an image to find its location on your harddrive. If the image is embedded, you can select `Unembed...` from the panel menu, and then you can select a new place to save the file. 
 
 ## Preparing Color Files
 
