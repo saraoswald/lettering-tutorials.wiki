@@ -2,9 +2,9 @@
 * [Exporting a PDF](#exporting-a-pdf)
 * [Reversing a PDF](#reversing-a-pdf)
 * [Preparing Image Files](#preparing-image-files)
-    * Preparing Monochrome Files
-    * Preparing Grayscale Files
-    * Preparing Illustrator Files
+    * [Preparing Monochrome File](#preparing-monochrome-files)
+    * [Preparing Grayscale Files](#preparing-grayscale-files)
+    * [Preparing Illustrator Files](#preparing-illustrator-files)
 
 ***
 
