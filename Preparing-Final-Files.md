@@ -98,10 +98,10 @@ If you have a .tif or .psd file that has color plates, and the page is being pri
 ### Illustrator to Grayscale 
 If you have an Illustrator file that you need to convert to Grayscale, you can either: 
 * **Convert all the colors in the file to be Grayscale** by selecting everything in the file and then navigating to `Edit > Edit Colors > Convert to Grayscale...`
-* **Export the file as a Grayscale image** by selecting File > Export > Export As...`, providing a file name and destination, selecting `TIFF (tif)` as the format, and clicking `Export`. In the next dialogue, make sure that `Color Mode` is set to `Grayscale` and the `Resolution` is set to 300 ppi or higher, selecting `LZW Compression`, and clicking `OK`.
+* **Export the file as a Grayscale image** by selecting `File > Export > Export As...`, providing a file name and destination, selecting `TIFF (tif)` as the format, and clicking `Export`. In the next dialogue, make sure that `Color Mode` is set to `Grayscale` and the `Resolution` is set to 300 ppi or higher, selecting `LZW Compression`, and clicking `OK`.
 <img src="https://github.com/saraoswald/lettering-tutorials/blob/master/resources/preparing-final-files/exporting-ai-to-grayscale.png" width="500"> 
 
-In some cases, it might be useful to link to the image files directly in the InDesign file. The links can be found in the `Links` panel in Illustrator. From there, you can select an image to find its location on your harddrive. If the image is embedded, you can select `Unembed...` from the panel menu, and then you can select a new place to save the file. 
+In some cases, it might be useful to link to the image files directly in the InDesign file. The links can be found in the `Links` panel in Illustrator. From there, you can select an image to find its location on your hard drive. If the image is embedded, you can select `Unembed...` from the panel menu, and then you can select a new place to save the file. 
 
 ## Preparing Color Files
 
