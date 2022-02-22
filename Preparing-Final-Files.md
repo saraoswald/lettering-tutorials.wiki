@@ -4,7 +4,6 @@
 * [Preparing Image Files](#preparing-image-files)
     * Preparing Monochrome Files
     * Preparing Grayscale Files
-    * Preparing Color Files
     * Preparing Illustrator Files
 
 ***
@@ -103,6 +102,7 @@ If you have an Illustrator file that you need to convert to Grayscale, you can e
 
 In some cases, it might be useful to link to the image files directly in the InDesign file. The links can be found in the `Links` panel in Illustrator. From there, you can select an image to find its location on your hard drive. If the image is embedded, you can select `Unembed...` from the panel menu, and then you can select a new place to save the file. 
 
-## Preparing Color Files
+## Preparing Illustrator Files
+If you're given Illustrator files (.ai or .eps), make sure to include any linked images and assets in your final submission. It might make sense to export any Illustrator files to TIFF files by selecting `File > Export > Export As...` providing a file name and destination, selecting `TIFF (tif)` as the format, and clicking `Export`. 
 
-# Preparing Illustrator Files
+If you're working on files intended for print and need to remove color plates, see the section on [converting illustrator files to Grayscale](#illustrator-to-grayscale) for guidance. 
