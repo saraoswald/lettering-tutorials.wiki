@@ -36,7 +36,7 @@ Most publishers and agencies have a lettering test that they will send you to de
 * [Placing art](https://github.com/saraoswald/lettering-tutorials/wiki/Placing-and-sizing-art)
 * [Placing and formatting text](https://github.com/saraoswald/lettering-tutorials/wiki/Text-Placement-and-Balancing)
 * [Retouching](https://github.com/saraoswald/lettering-tutorials/wiki/Retouching)
-* Packaging and exporting final files 
+* [Packaging and exporting final files](https://github.com/saraoswald/lettering-tutorials/wiki/Preparing-Final-Files)
 
 If you have any questions or the instructions are unclear, don't be afraid to ask for clarification. The test is also gauging your communication skills, and it's very possible they accidentally left some things out. 
 
