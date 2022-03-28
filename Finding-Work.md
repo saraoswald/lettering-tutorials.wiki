@@ -98,7 +98,7 @@ Whether you have dozens of titles under your belt or only a few, at some point y
 3. Ask people in your network for a referral and advice. Someone might be willing to advocate for the quality of your work, or they might have tailored advice on how to get work with specific clients. 
 
 # Expenses Breakdown
-Lettering work has many expenses that the freelancer is expected to cover, and you should consider all of these expenses when calculating your page rate. Here are some common expenses and their estimated costs. Please keep in mind that all prices are in USD as of 2022 and may vary by region. 
+Lettering work has many expenses that the freelancer is expected to cover, and you should consider all of these when calculating your page rate. Here are some common expenses and their estimated costs. Please keep in mind that all prices are in USD as of 2022 and may vary by region. 
 
 | Item  | Cost (Est.) |
 | ------------- | ------------- |
