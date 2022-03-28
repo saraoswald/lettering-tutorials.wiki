@@ -9,6 +9,7 @@
           * [Agencies](#agencies)
           * [Do's and Don't's](#dos-and-donts)
      * [As an Experienced Letterer](#finding-work-as-an-experienced-letterer)
+* [Expenses Breakdown](#expenses-breakdown)
 
 ***
 
@@ -95,3 +96,28 @@ Whether you have dozens of titles under your belt or only a few, at some point y
 1. **Email your contacts to let them know that you have additional availability,** and be as specific as you'd like. There might be a rush project next week that you'd be perfect for, or you might just put yourself on that person's radar for when they assign work for the upcoming months. 
 2. Find publishers you'd like to work with, and contact them for work. [Refer to the beginner's section of this guide for more info](#social-media). Note that publishers that are releasing a ton of books and announcing even more will be good candidates to try to find work with. 
 3. Ask people in your network for a referral and advice. Someone might be willing to advocate for the quality of your work, or they might have tailored advice on how to get work with specific clients. 
+
+# Expenses Breakdown
+Lettering work has many expenses that the freelancer is expected to cover, and you should consider all of these expenses when calculating your page rate. Here are some common expenses and their estimated costs. Please keep in mind that all prices are in USD as of 2022 and may vary by region. 
+
+| Item  | Cost (Est.) |
+| ------------- | ------------- |
+| High Speed Internet | $50 - $100 per month |
+| Computer with a Powerful GPU  | $700 - $2500  |
+| High Resolution Display  | $300 - 500  |
+| Adobe Creative Cloud | [$52 - $80](https://www.adobe.com/creativecloud/plans.html) per month |
+| Drawing Tablet | $50 - $2000 |
+| Fonts | $20 - $200 per year |
+
+Expect to spend $2,300 - $5,000 in your first year on equipment. You may be able to save money if you are a student, or you already have a decent computer and monitor. However, you will have to replace or repair equipment eventually, and you should be saving towards that. 
+
+Some additional expenses to consider as a freelancer are:
+* An ergonomic desk, keyboard, and mouse
+* Tax preparation and accounting
+* 30% of all income put aside for taxes*
+* Health insurance and medical care
+* Retirement savings
+* [Inflation](https://www.bls.gov/data/inflation_calculator.htm)
+* Research material (comics, etc)
+
+(* this is just an estimate and you should consult a tax professional for advice)
