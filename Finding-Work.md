@@ -119,5 +119,6 @@ Some additional expenses to consider as a freelancer are:
 * Retirement savings
 * [Inflation](https://www.bls.gov/data/inflation_calculator.htm)
 * Research material (comics, etc)
+* Additional software, like Microsoft Office and Lazy Nezumi 
 
 (* this is just an estimate and you should consult a tax professional for advice)
