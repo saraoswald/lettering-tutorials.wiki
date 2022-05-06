@@ -19,7 +19,7 @@
 
 ## Free Fonts 
 [OFL (Open Font License)](https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL) is the golden standard for free fonts. As long as you're not selling the font itself, you can use it as you please.
-* [I make donation-based fonts](https://gumroad.com/salinsley) that are inspired by manga lettering. I often make fonts, like [Spicy Noodles](https://salinsley.gumroad.com/l/spicynoods) and [Bestagon](https://salinsley.gumroad.com/l/bestagon) that were specifically designed to match certain Japanese fonts. 
+* [I make donation-based fonts](https://ko-fi.com/salinsley) that are inspired by manga lettering. I often make fonts, like [Spicy Noodles](https://ko-fi.com/s/a8c5cb974b) and [Bestagon](https://ko-fi.com/s/1f5429656f) that were specifically designed to match certain Japanese fonts. 
 * [Google Fonts](https://fonts.google.com/) are a good source for OFL fonts. It's easy to filter and search for fonts, and it's easy to download them. 
 * [Font Squirrel](https://www.fontsquirrel.com/) have many OFL fonts, but make sure to check the license before downloading.
 * [Creative Market](https://creativemarket.com/free-goods) has different free fonts available every week.
