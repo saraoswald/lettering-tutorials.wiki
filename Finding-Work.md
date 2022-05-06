@@ -79,8 +79,8 @@ Here are some manga publishers' websites and twitter accounts, as of May 2022:
 * Seven Seas*: [website](https://gomanga.com/) / [twitter](https://twitter.com/gomanga)
 * J-Novel Club*: [website](https://j-novel.club/jobs) / [twitter](https://twitter.com/jnovelclub)
 * Irodori: [website](https://aqua.irodoricomics.com/) / [twitter](https://twitter.com/irodori_aqua)
-* Tapas*: [website](https://jobs.lever.co/tapasmedia/)
-* Webtoon*: [website](http://webtoon.hrmdirect.com/employment/job-openings.php)
+* Tapas*: [career website](https://jobs.lever.co/tapasmedia/) / [twitter](https://twitter.com/tapas_app)
+* Webtoon*: [career website](http://webtoon.hrmdirect.com/employment/job-openings.php) / [twitter](https://twitter.com/webtoonofficial)
 
 (* actively posts freelance openings on their social media / website)
 
