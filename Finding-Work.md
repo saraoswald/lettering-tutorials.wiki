@@ -72,17 +72,17 @@ Make a professional account and follow the publishers you'd like to work with on
 Visit publishers’ websites, and look for instructions for prospective letterers. Most of them have an email address you can contact. Do note that it can take months to get a response, and even more months to get an assignment, because of the cyclical nature and long lead time with publishing. 
 
 Here are some manga publishers' websites and twitter accounts, as of May 2022: 
-Viz: [website](viz.com/) / [twitter](https://twitter.com/VIZMedia) 
-Kodansha: [website](https://kodansha.us/) / [twitter](https://twitter.com/KodanshaManga)
-Square Enix: [website](square-enix-books.com) / [twitter](https://twitter.com/SquareEnixBooks)
-Yen Press*: [website](https://yenpress.com/) / [twitter](https://twitter.com/yenpress/)
-Seven Seas*: [website](https://gomanga.com/) / [twitter](https://twitter.com/gomanga)
-J-Novel Club*: [website](https://j-novel.club/jobs) / [twitter](https://twitter.com/jnovelclub)
-Irodori: [website](https://aqua.irodoricomics.com/) / [twitter](https://twitter.com/irodori_aqua)
-Tapas*: [website](https://jobs.lever.co/tapasmedia/)
-Webtoon*: [website](http://webtoon.hrmdirect.com/employment/job-openings.php)
+* Viz: [website](https://viz.com/) / [twitter](https://twitter.com/VIZMedia) 
+* Kodansha: [website](https://kodansha.us/) / [twitter](https://twitter.com/KodanshaManga)
+* Square Enix: [website](square-enix-books.com) / [twitter](https://twitter.com/SquareEnixBooks)
+* Yen Press*: [website](https://yenpress.com/) / [twitter](https://twitter.com/yenpress/)
+* Seven Seas*: [website](https://gomanga.com/) / [twitter](https://twitter.com/gomanga)
+* J-Novel Club*: [website](https://j-novel.club/jobs) / [twitter](https://twitter.com/jnovelclub)
+* Irodori: [website](https://aqua.irodoricomics.com/) / [twitter](https://twitter.com/irodori_aqua)
+* Tapas*: [website](https://jobs.lever.co/tapasmedia/)
+* Webtoon*: [website](http://webtoon.hrmdirect.com/employment/job-openings.php)
 
-* actively posts freelance openings on their social media / website
+(* actively posts freelance openings on their social media / website)
 
 ### Agencies
 Publishers frequently look to agencies to hire letterers and translators. As with any industry, working through an agency means you will be paid less in return for work. Agencies can help you build a body of work, as well as providing you with a constant stream of work, so they can be ideal for new letterers. 
