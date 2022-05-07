@@ -81,6 +81,7 @@ Here are some manga publishers' websites and twitter accounts, as of May 2022:
 * Irodori: [website](https://aqua.irodoricomics.com/) / [twitter](https://twitter.com/irodori_aqua)
 * Tapas*: [career website](https://jobs.lever.co/tapasmedia/) / [twitter](https://twitter.com/tapas_app)
 * Webtoon*: [career website](http://webtoon.hrmdirect.com/employment/job-openings.php) / [twitter](https://twitter.com/webtoonofficial)
+* Rotten Blossom: [website](https://www.rottenblossoms.net/) / [twitter](https://twitter.com/rotten_blossoms)
 
 (* actively posts freelance openings on their social media / website)
 
