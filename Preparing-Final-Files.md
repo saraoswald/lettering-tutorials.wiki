@@ -7,6 +7,8 @@
     * [Preparing Illustrator Files](#preparing-illustrator-files)
 * [Preparing an InDesign Package](#preparing-an-indesign-package)
     * [Check the Package for Errors](#check-the-package-for-errors)
+    * [Select Packaging Options](#select-packaging-options)
+    * [Extra Packaging Duties](#extra-packaging-duties)
 
 ***
 
@@ -149,6 +151,8 @@ The second dialogue will give you a number of options for you to consider.
 When you're satisfied with your export options, select `Package`.
 
 <img src="https://github.com/saraoswald/lettering-tutorials/raw/master/resources/preparing-final-files/packaging-dialogue-2.png" width="600" alt="The second Package dialogue window, with options to select the folder's name and export options"> 
+
+## Extra Packaging Duties
 
 Make sure to review the package once it's exported. Here are some things you may want to do before uploading
 * Double-check that all the font files are included in the `Document fonts` folder. See [the guide on exporting fonts](https://github.com/saraoswald/lettering-tutorials/wiki/Fonts#exporting-fonts) for more information
