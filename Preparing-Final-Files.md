@@ -5,6 +5,8 @@
     * [Preparing Monochrome File](#preparing-monochrome-files)
     * [Preparing Grayscale Files](#preparing-grayscale-files)
     * [Preparing Illustrator Files](#preparing-illustrator-files)
+* [Preparing an InDesign Package](#preparing-an-indesign-package)
+    * [Check the Package for Errors](#check-the-package-for-errors)
 
 ***
 
@@ -105,3 +107,51 @@ In some cases, it might be useful to link to the image files directly in the InD
 If you're given Illustrator files (.ai or .eps), make sure to include any linked images and assets in your final submission. It might make sense to export any Illustrator files to TIFF files by selecting `File > Export > Export As...` providing a file name and destination, selecting `TIFF (tif)` as the format, and clicking `Export`. 
 
 If you're working on files intended for print and need to remove color plates, see the section on [converting illustrator files to Grayscale](#illustrator-to-grayscale) for guidance. 
+
+
+# Preparing an InDesign Package
+
+When you're ready to submit your work in InDesign to your client, you'll need to package it all into a folder. InDesign has a function built specifically for this purpose, and you can find it in `File > Package...`
+
+This process will create a copy of your InDesign project that will work seamlessly on other people's computers. 
+
+## Check the Package for Errors 
+
+The first dialogue you'll get when Packaging will give you a summary of what all is contained in your InDesign file. Click through all of the tabs to make sure there are no missing links or font files. 
+
+For more information on preparing font files and resolving issues, see [the guide on exporting fonts](https://github.com/saraoswald/lettering-tutorials/wiki/Fonts#exporting-fonts).
+
+<img src="https://github.com/saraoswald/lettering-tutorials/raw/master/resources/preparing-final-files/packaging-dialogue-1.png" width="500" alt="The first Package dialogue window for a project with no errors"> 
+
+Once you're satisfied with the state of the package, select `Package...`
+
+## Select Packaging Options
+
+The second dialogue will give you a number of options for you to consider. 
+
+* The final package folder's name and location
+* **Copy Fonts** 
+     * This option should be checked in most cases. It will copy all of the files for fonts that were used in the InDesign document, into a separate folder in the package. Refer to [the guide on font licenses](https://github.com/saraoswald/lettering-tutorials/wiki/Fonts#font-licenses) for concerns about font licensing restrictions. 
+* **Copy Linked Graphics**
+     * This option should be checked. It copies all of the linked image files into a folder in the package.
+* **Update Graphic Links In Package**
+     * This option should be checked if `Copy Linked Graphics` was checked. It updates the links' locations in the exported InDesign document.
+* Use Document Hyphenation Exceptions Only 
+     * This option will prevent text from being reflown when the document is opened on a different computer. It is recommended, but not mandatory.
+* Include Fonts and Links From Hidden and Non-Printing Content
+     * This option isn't recommended unless it's necessary. 
+* **Include IDML**
+     * This option should be checked. An IDML is a backwards-compatible version of your InDesign file, so that it can be opened in other versions of InDesign. 
+* **Include PDF(Print)**
+     * Check with your client on whether or not they prefer you to include a PDF in your package. It may not be necessary.
+     * TIP: You can select one of your [saved PDF presets](#exporting-a-pdf) here
+
+When you're satisfied with your export options, select `Package`.
+
+<img src="https://github.com/saraoswald/lettering-tutorials/raw/master/resources/preparing-final-files/packaging-dialogue-2.png" width="600" alt="The second Package dialogue window, with options to select the folder's name and export options"> 
+
+Make sure to review the package once it's exported. Here are some things you may want to do before uploading
+* Double-check that all the font files are included in the `Document fonts` folder. See [the guide on exporting fonts](https://github.com/saraoswald/lettering-tutorials/wiki/Fonts#exporting-fonts) for more information
+* Double-check that all the linked assets are included in the `Links` folder
+* Including layered image files that aren't linked in the InDesign file. See [Preparing Image Files](#preparing-image-files) for more information.
+* Compress the whole folder into a .zip to prevent corruption
