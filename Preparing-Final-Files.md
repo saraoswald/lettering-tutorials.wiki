@@ -9,6 +9,9 @@
     * [Check the Package for Errors](#check-the-package-for-errors)
     * [Select Packaging Options](#select-packaging-options)
     * [Extra Packaging Duties](#extra-packaging-duties)
+* [Using FTP](#using-ftp)
+    * [Set Up an FTP Connection](#set-up-an-ftp-connection)
+    * [Upload Files via FTP](#upload-files-via-ftp)
 
 ***
 
@@ -159,3 +162,47 @@ Make sure to review the package once it's exported. Here are some things you may
 * Double-check that all the linked assets are included in the `Links` folder
 * Including layered image files that aren't linked in the InDesign file. See [Preparing Image Files](#preparing-image-files) for more information.
 * Compress the whole folder into a .zip to prevent corruption
+
+# Using FTP
+Some clients use an FTP server to manage files with their freelancers. If you're familiar with cloud-based services like Google Drive and Dropbox, using an FTP server is the predecessor to their functionality.
+
+## Set Up an FTP Connection
+
+The first thing you need to do is install software to connect with FTP. In the same way that Chrome and Firefox connect to servers with **HTTP**, this software will connect to servers with **FTP**. 
+
+The most common FTP softwares are below. Feel free to use either one, but Cyberduck has a more intuitive UI:
+* [Cyberduck](https://cyberduck.io/)
+* [FileZilla](https://filezilla-project.org/)
+
+You should be given login instructions, which, at the very least, should include a URL, username, and password. For the sake of this example, we'll be using: 
+
+* **Protocol:** FTP-SSL
+* **Port:** 21
+* **Server:** ftp.example.com
+* **Username:** example
+* **Password:** example
+
+If any of these pieces of information are missing, check with your client for help!
+
+To set up the connection in Cyberduck, follow these steps: 
+1. With Cyberduck, select the `Open Connection` button in the top left corner. Alternatively, press `command` + `O`
+2. Select the Protocol from the first dropdown. We're using FTP-SSL, so we should select `FTP-SSL (Explicit AUTH TLS)`
+3. Paste in the Port, Server, Username, and Password into the other fields. 
+4. Press `Connect`
+    * optionally, select `Add to Keychain` to save this information for later
+
+<img src="https://github.com/saraoswald/lettering-tutorials/raw/master/resources/preparing-final-files/ftp-connection-setup.png" width="600" alt="The Open Connection screen in Cyberduck"> 
+
+**If you encounter any weird errors, always defer to your client for help.**
+
+## Download Files via FTP
+1. Open your FTP client (most likely Cyberduck or FileZilla).
+2. [With the FTP connection open](#set-up-an-ftp-connection), navigate to the folder where the files are located. If you're using Cyberduck, this should be similar to how you navigate on your own computer.
+    * If you don't know what folder the files are under, **stop and ask your client**.
+2. Drag and drop the files onto your own computer. Optionally, you can right-click on the folder's name, and select `Download To...`
+
+## Upload Files via FTP
+1. With your [files already zipped and ready to upload](#preparing-an-indesign-package), open Cyberduck. 
+2. [With the FTP connection open](#set-up-an-ftp-connection), navigate to the folder where you need to upload the files. If you're using Cyberduck, this should be similar to how you navigate on your own computer.
+    * If you don't know which folder to upload to, **stop and ask your client**.
+2. Drag and drop your files into the correct folder. Optionally, you can right-click on the folder's name, and select `Upload...`
