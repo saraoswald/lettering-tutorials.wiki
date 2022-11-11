@@ -72,7 +72,7 @@ Make a professional account and follow the publishers you'd like to work with on
 Visit publishers’ websites, and look for instructions for prospective letterers. Most of them have an email address you can contact. Do note that it can take months to get a response, and even more months to get an assignment, because of the cyclical nature and long lead time with publishing. 
 
 Here are some manga publishers' websites and twitter accounts, as of May 2022: 
-* Viz: [website](https://viz.com/) / [twitter](https://twitter.com/VIZMedia) 
+* Viz: [submission website](https://viz.com/freelancers) / [twitter](https://twitter.com/VIZMedia) 
 * Kodansha: [website](https://kodansha.us/) / [twitter](https://twitter.com/KodanshaManga)
 * Square Enix: [website](https://square-enix-books.com) / [twitter](https://twitter.com/SquareEnixBooks)
 * Yen Press*: [career website](https://yenpress.com/about/) / [twitter](https://twitter.com/yenpress/)
