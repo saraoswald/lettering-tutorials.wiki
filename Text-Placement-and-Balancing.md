@@ -10,6 +10,10 @@
         * [Sizing The Fast Way](#sizing-the-fast-way)
         * [Sizing The Long Way](#sizing-the-long-way)
     * [Crossbar-I](#crossbar-i)
+    * [Em Dash](#em-dash)
+* [Replacing Text](#replacing-text)
+    * [Basic Replacing](#basic-replacing)
+    * [Advanced Replacing](#advanced-replacing)
 * [Balancing Text](#balancing-text)
     * [To Break or Not to Break](#to-break-or-not-to-break)
     * [Balancing with Scripts](#balancing-with-scripts)
@@ -182,6 +186,49 @@ You can do this either by [running a script on each text frame](https://github.c
 Here's an example query that you could use, substituting your specific font name: 
 
 <img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/em-dash-query.png" width=500>
+
+***
+# Replacing Text
+There are a number of reasons why we would want to replace text programmatically as letterers. The script could be unedited and full of mistakes, there might be a common replacement you need to do (e.g., `<3` -> `♡`), a particular font may need a pipe symbol (`|`) to get crossbar-I's, etc. This guide will give you some guidance and show you some best practices. 
+
+## Basic Replacing
+
+The Find/Replace window in InDesign is incredibly powerful, and we'll go over some of its most useful features. You can open this dialog by pressing `CMD + F` or navigating to `Edit > Find/Replace` in the top menu bar. 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-replace-id.png" height=500>
+
+You can do basic text replacement in the `Find what:` and `Change to:` fields. Both of these fields have a handy menu for inserting special characters. For example, if you wanted to change all instances of two hyphens to be an em dash, you can use the `@` menu to select the em dash character, instead of remembering what the combination is on your keyboard. Selecting `Hyphens and Dashes > Em Dash` will insert the special character that InDesign recognizes as an em dash (`^_`):
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-replace-id-emdash.png" height=500>
+
+In addition to searching for basic text, you can also search by text styles. If you click inside the `Find Format:` or `Change Format:` fields, you will have access to a dialog where you can specify Fonts, Tracking, Character Styles, Paragraph Styles, Font Weights, Colors, etc. 
+
+Here is an example of how you can replace one font with another, perhaps because you got feedback in revisions to replace it:
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-replace-id-format.png" height=500>
+
+If you navigate to the `Color` tab in the Find/Replace dialog, you'll be able to replace colors as well. You could use this to consolidate colors, or to replace Registration Black with true Black: 
+
+<img src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/typesetting/text-replace-id-color.png" height=500>
+
+## Advanced Replacing
+If you're comfortable with regular expressions, you'll be able to do more comprehensive text replacement in InDesign. If not, check out the examples below and consider poking around with writing one yourself. 
+
+Here are some common patterns I've used in the past. Copy the `Find what:` value into the `Find what:` field in the Find/Replace dialog, and likewise for the `Change to:` value.
+| Description | Find what: | Change to: |
+| ----------- | ---------- | ---------- |
+| Replace two hyphens with an em-dash | -- | ^_ |
+| Straight double quote to typographer's quote* | ^" | " |
+| Straight single quote to typographer's quote* | ^' | ' |
+| Convert an ellipsis into three periods on three lines | (?<!.)(~e\|\.\.\.)(?!.) | .\n.\n. |
+| Add a line break after an honorific | (-)((san)\|(sama)\|(kun)\|(chan)\|(senpai)\|(sempai)) | $1~b$2 |
+| Make capital I's at the beginning of a word lowercase | I(?=[\l\u-]) | i |
+| Convert uppercase I's in the middle of a word to lowercase | (\l?)(I)(\l) | $1i$3 | 
+| Remove extra whitespace at the end of a text frame* | \s+$ | |
+
+(*) This is a default query included with InDesign, but I'm pasting it here both for perpetuity and because they're great. 
+
+If you don't know what one of these would be used for, don't ask. If you do know, you're a real one. 
 
 ***
 # Balancing Text
