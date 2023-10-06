@@ -47,6 +47,8 @@ The easiest way to place art is to use a script. Sometimes it doesn't work, but 
 3. Select your art files from the selection menu. 
 4. Wait for the art to be placed. You should see images appearing on the pages and links appearing in the Links Panel. If not, you might need to [place the art manually](#placing-the-art-manually).
 
+NOTE: IF you notice that all of the pages have a black border around them, that's coming from your document settings. To fix this, open the `Object Styles` window, right-click on `Basic Graphics Frame`, select `Edit "[Basic Graphics Frame]"`. Under `Basic Attributes`, select `Stroke`, and then select `[None]` to remove the stroke. Select OK, and the border should be gone from your frames. 
+
 ## Placing the art manually
 1. Create a new document with the correct size specifications. (See [Making a preset](./Making-a-preset))
 2. From the Pages Panel (`Window > Pages`), double-click on the spread for A-Master to bring you to the master spread.
