@@ -10,6 +10,8 @@
 * [Signs and Labels](./Signs-and-Labels)
 
 # [Sound Effects](./Sound-Effects)
+* [Brushes](./Brushes)
+
 # [Retouch](./Retouching)
 # [Finding Work](./finding-work)
 # [Preparing Final Files](./Preparing-Final-Files)
