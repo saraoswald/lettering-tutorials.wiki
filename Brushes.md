@@ -46,8 +46,10 @@ To install CSP Brushes (*):
 (*) These instructions are for free brushes. Clip Studio has different store currencies you can use to "buy" assets. You'll need to search for an up-to-date guide on those if you need help. 
 
 ## Free CSP Brushes
-- https://assets.clip-studio.com/en-us/detail?id=1974196
-- https://assets.clip-studio.com/en-us/detail?id=1804884
+- [Special SE Character Pen set (特殊SE文字ペンセット)](https://assets.clip-studio.com/en-us/detail?id=1974196)
+        <img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_se-brush-pack.png"> 
+- [sound effect Pen Material collection (描き文字ペン素材集)](https://assets.clip-studio.com/en-us/detail?id=1804884)
+        <img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_sound-effect-brush-pack.png"> 
 - https://assets.clip-studio.com/en-us/detail?id=1755706
 - https://assets.clip-studio.com/en-us/detail?id=1767257
 - https://assets.clip-studio.com/en-us/detail?id=1740419
