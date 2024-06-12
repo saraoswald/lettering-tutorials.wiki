@@ -1,5 +1,6 @@
 **Outline:**
 * [Photoshop Brushes](#photoshop-brushes)
+    * [Kyle Webster's Brushes](#kyle-websters-brushes)
     * [My Photoshop Brushes](#my-photoshop-brushes)
 * [CSP Brushes](#csp-brushes)
 
@@ -7,6 +8,14 @@
 You can find some general tips about using Photoshop brushes under [Retouching](./Retouching).
 
 I recommend familiarizing yourself with the "Brush Settings" panel in Photoshop. You'll be able to adjust the brush to exactly what you need for a given panel. 
+
+## Kyle Webster's Brushes
+
+(Updated June 2024)
+
+Illustrator Kyle Webster used to release excellent free Photoshop brushes, but they were acquired by Adobe. You can access them as a Creative Cloud subscriber over here: https://www.adobe.com/products/photoshop/brushes.html
+
+He also has some more free brushes on his shop here: https://kyletwebster.gumroad.com/
 
 ## My Photoshop Brushes
 
