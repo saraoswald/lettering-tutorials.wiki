@@ -3,6 +3,7 @@
     * [Kyle Webster's Brushes](#kyle-websters-brushes)
     * [My Photoshop Brushes](#my-photoshop-brushes)
 * [CSP Brushes](#csp-brushes)
+* [Illustrator Brushes](#illustrator-brushes)
 
 # Photoshop Brushes
 You can find some general tips about using Photoshop brushes under [Retouching](./Retouching).
@@ -26,3 +27,9 @@ I maintain a free pack of brushes [in my shop](https://ko-fi.com/s/862d7a6ce6) t
 ![A preview of my "Round Chunky Cube", "Roundy Speckly Cube", "Roundy Triangle", and "Roundy Chunky Triangle" brushes.](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/ps_brushes_mine_2.png) 
 
 # CSP Brushes
+
+coming soon 😄 
+
+# Illustrator Brushes
+
+In addition to fonts and guides, Blambot also releases brushes for Illustrator. This might not be as useful for manga lettering, but they're excellent and worth mentioning: [https://blambot.com/collections/all-brushes](https://blambot.com/collections/all-brushes)
