@@ -3,6 +3,7 @@
     * [Kyle Webster's Brushes](#kyle-websters-brushes)
     * [My Photoshop Brushes](#my-photoshop-brushes)
 * [CSP Brushes](#csp-brushes)
+    * [Default CSP Brushes](#default-csp-brushes)
     * [Free CSP Brushes](#free-csp-brushes)
     * [Paid CSP Brushes](#paid-csp-brushes)
 * [Illustrator Brushes](#illustrator-brushes)
@@ -30,6 +31,8 @@ I maintain a free pack of brushes [in my shop](https://ko-fi.com/s/862d7a6ce6) t
 
 # CSP Brushes
 
+One thing to note about CSP brushes is that some brushes are designed for specific colors spaces, and will have wildly different effects depending on the color space. The description should give you guidance, but keep in mind that most of the Clip Studio website is machine translated, so it might not be very reliable. 
+
 To install CSP Brushes (*): 
 1. Login to your CSP account
 2. Click `Download` on the brush pack's page
@@ -44,6 +47,11 @@ To install CSP Brushes (*):
 10. Select the pen you just dropped, and get to drawing. 
 
 (*) These instructions are for free brushes. Clip Studio has different store currencies you can use to "buy" assets. You'll need to search for an up-to-date guide on those if you need help. 
+
+## Default CSP Brushes
+Artists often just use default brushes and mess with the brush settings, so it's worthwhile to familiarize yourself with the defaults. 
+
+<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp-brushes-default.png"> 
 
 ## Free CSP Brushes
 - [Special SE Character Pen set (特殊SE文字ペンセット)](https://assets.clip-studio.com/en-us/detail?id=1974196)
