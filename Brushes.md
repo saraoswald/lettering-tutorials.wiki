@@ -3,6 +3,8 @@
     * [Kyle Webster's Brushes](#kyle-websters-brushes)
     * [My Photoshop Brushes](#my-photoshop-brushes)
 * [CSP Brushes](#csp-brushes)
+    * [Free CSP Brushes](#free-csp-brushes)
+    * [Paid CSP Brushes](#paid-csp-brushes)
 * [Illustrator Brushes](#illustrator-brushes)
 
 # Photoshop Brushes
@@ -28,7 +30,38 @@ I maintain a free pack of brushes [in my shop](https://ko-fi.com/s/862d7a6ce6) t
 
 # CSP Brushes
 
-coming soon 😄 
+To install CSP Brushes (*): 
+1. Login to your CSP account
+2. Click `Download` on the brush pack's page
+3. Allow the link to open in Clip Studio if your browser shows a warning
+4. In Clip Studio, click the `Data Transfers` button in the top right corner (looks like two horizontal overlapping arrows) to monitor the download
+5. Once the download is finished, return to Clip Studio Paint. 
+6. Open the `Materials` panel by navigating to `Window > Material > Material: All materials`
+7. In the `Materials` panel, select `Downloaded Materials` to filter out the non-downloaded assets 
+    <img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_materials_panel.png"> 
+8. Open the Pen tool (`P`)
+9. Drag and drop brushes from the `Materials` panel into the `Pen` tool's panel. 
+10. Select the pen you just dropped, and get to drawing. 
+
+(*) These instructions are for free brushes. Clip Studio has different store currencies you can use to "buy" assets. You'll need to search for an up-to-date guide on those if you need help. 
+
+## Free CSP Brushes
+- https://assets.clip-studio.com/en-us/detail?id=1974196
+- https://assets.clip-studio.com/en-us/detail?id=1804884
+- https://assets.clip-studio.com/en-us/detail?id=1755706
+- https://assets.clip-studio.com/en-us/detail?id=1767257
+- https://assets.clip-studio.com/en-us/detail?id=1740419
+- https://assets.clip-studio.com/en-us/detail?id=1778264
+- https://assets.clip-studio.com/en-us/detail?id=1731801
+- https://assets.clip-studio.com/en-us/detail?id=1678787
+- https://assets.clip-studio.com/en-us/detail?id=1685949
+- https://assets.clip-studio.com/en-us/detail?id=1686820
+- https://assets.clip-studio.com/en-us/detail?id=1669572
+
+## Paid CSP Brushes
+- https://assets.clip-studio.com/en-us/detail?id=1725187
+- https://assets.clip-studio.com/en-us/detail?id=1725189
+- https://assets.clip-studio.com/en-us/detail?id=1724830
 
 # Illustrator Brushes
 
