@@ -47,9 +47,9 @@ To install CSP Brushes (*):
 
 ## Free CSP Brushes
 - [Special SE Character Pen set (特殊SE文字ペンセット)](https://assets.clip-studio.com/en-us/detail?id=1974196)
-        <img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_se-brush-pack.png"> 
+        [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_se-brush-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1974196)
 - [sound effect Pen Material collection (描き文字ペン素材集)](https://assets.clip-studio.com/en-us/detail?id=1804884)
-        <img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_sound-effect-brush-pack.png"> 
+        [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_sound-effect-brush-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1804884)
 - https://assets.clip-studio.com/en-us/detail?id=1755706
 - https://assets.clip-studio.com/en-us/detail?id=1767257
 - https://assets.clip-studio.com/en-us/detail?id=1740419
