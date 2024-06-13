@@ -27,7 +27,7 @@ I maintain a free pack of brushes [in my shop](https://ko-fi.com/s/862d7a6ce6) t
 
 ![A preview of my "Hard Elliptical", "Calligraphy Signs", "Chunky Oval", "Round n Rough", "Chisel Brush Smooth", and "Chisel Brush Rough" brushes.](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/ps_brushes_mine_1.png) 
 ![A preview of my "Angled Oval", "Angled Oval Fixed", "Pointy Oval", "Sharp Box", and "Roundy Cube" brushes.](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/ps_brushes_mine_2.png) 
-![A preview of my "Round Chunky Cube", "Roundy Speckly Cube", "Roundy Triangle", and "Roundy Chunky Triangle" brushes.](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/ps_brushes_mine_2.png) 
+![A preview of my "Round Chunky Cube", "Roundy Speckly Cube", "Roundy Triangle", and "Roundy Chunky Triangle" brushes.](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/ps_brushes_mine_3.png) 
 
 # CSP Brushes
 
