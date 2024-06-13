@@ -55,14 +55,23 @@ Artists often just use default brushes and mess with the brush settings, so it's
 
 ## Free CSP Brushes
 - [Special SE Character Pen set (特殊SE文字ペンセット)](https://assets.clip-studio.com/en-us/detail?id=1974196)
-        [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_se-brush-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1974196)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_se-brush-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1974196)
+
 - [sound effect Pen Material collection (描き文字ペン素材集)](https://assets.clip-studio.com/en-us/detail?id=1804884)
-        [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_sound-effect-brush-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1804884)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_sound-effect-brush-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1804884)
+
 - [Border sound effect Pen set (ふち描き文字ペンセット)](https://assets.clip-studio.com/en-us/detail?id=1755706)
-        [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_border-sfx-pack_1.png">](https://assets.clip-studio.com/en-us/detail?id=1755706)
-        [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_border-sfx-pack_2.png">](https://assets.clip-studio.com/en-us/detail?id=1755706)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_border-sfx-pack_1.png">](https://assets.clip-studio.com/en-us/detail?id=1755706)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_border-sfx-pack_2.png">](https://assets.clip-studio.com/en-us/detail?id=1755706)
+
 - [Writing Character Set (書き文字セット) ](https://assets.clip-studio.com/en-us/detail?id=1767257)
-        [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_writing-character-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1767257)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_writing-character-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1767257)
+
 - https://assets.clip-studio.com/en-us/detail?id=1767257
 - https://assets.clip-studio.com/en-us/detail?id=1740419
 - https://assets.clip-studio.com/en-us/detail?id=1778264
