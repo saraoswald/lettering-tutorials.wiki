@@ -62,7 +62,7 @@ Artists often just use default brushes and mess with the brush settings, so it's
         [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_border-sfx-pack_1.png">](https://assets.clip-studio.com/en-us/detail?id=1755706)
         [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_border-sfx-pack_2.png">](https://assets.clip-studio.com/en-us/detail?id=1755706)
 - [Writing Character Set (書き文字セット) ](https://assets.clip-studio.com/en-us/detail?id=1767257)
-        [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_writing-character-pack">](https://assets.clip-studio.com/en-us/detail?id=1767257)
+        [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_writing-character-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1767257)
 - https://assets.clip-studio.com/en-us/detail?id=1767257
 - https://assets.clip-studio.com/en-us/detail?id=1740419
 - https://assets.clip-studio.com/en-us/detail?id=1778264
