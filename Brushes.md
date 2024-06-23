@@ -102,6 +102,10 @@ Artists often just use default brushes and mess with the brush settings, so it's
 
      [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_big-sfx-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1669572)
 
+- [Brush Pen 01 (筆ペン01)](https://assets.clip-studio.com/en-us/detail?id=1404701)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_brush-pen-01.png">](https://assets.clip-studio.com/en-us/detail?id=1404701)
+
 ## Paid CSP Brushes
 - https://assets.clip-studio.com/en-us/detail?id=1725187
 - https://assets.clip-studio.com/en-us/detail?id=1725189
