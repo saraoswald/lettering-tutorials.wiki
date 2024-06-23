@@ -84,10 +84,23 @@ Artists often just use default brushes and mess with the brush settings, so it's
 
      [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_kyutto-and-letters-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1731801)
 
-- https://assets.clip-studio.com/en-us/detail?id=1678787
-- https://assets.clip-studio.com/en-us/detail?id=1685949
-- https://assets.clip-studio.com/en-us/detail?id=1686820
-- https://assets.clip-studio.com/en-us/detail?id=1669572
+- [Ink-Oily pen set (for monochrome) (インク切れ油性ペンセット(モノクロ用）)](https://assets.clip-studio.com/en-us/detail?id=1678787)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_ink-oily-pen-set.png">](https://assets.clip-studio.com/en-us/detail?id=1678787)
+
+- [Various sets of rough pens (ラフなペンいろいろセット)](https://assets.clip-studio.com/en-us/detail?id=1685949)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_various-rough-pens-1.png">](https://assets.clip-studio.com/en-us/detail?id=1685949)
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_various-rough-pens-2.png">](https://assets.clip-studio.com/en-us/detail?id=1685949)
+
+- [Various sets of character pens (文字ペンいろいろセット)](https://assets.clip-studio.com/en-us/detail?id=1686820)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_various-character-pens-1.png">](https://assets.clip-studio.com/en-us/detail?id=1686820)
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_various-character-pens-2.png">](https://assets.clip-studio.com/en-us/detail?id=1686820)
+
+- [A big sound effect (太めの描き文字)](https://assets.clip-studio.com/en-us/detail?id=1669572)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_big-sfx-pack.png">](https://assets.clip-studio.com/en-us/detail?id=1669572)
 
 ## Paid CSP Brushes
 - https://assets.clip-studio.com/en-us/detail?id=1725187
