@@ -10,6 +10,7 @@
 * [Signs and Labels](./Signs-and-Labels)
 
 # [Sound Effects](./Sound-Effects)
+* [Hand Lettering](./Hand-Lettering)
 * [Brushes](./Brushes)
 
 # [Retouch](./Retouching)
