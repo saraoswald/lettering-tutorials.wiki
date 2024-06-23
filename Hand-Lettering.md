@@ -10,7 +10,7 @@ For this example, I'm going to show how I'd subtitle this sound effect with the 
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-1.png)
 
 1. Create a reference layer, with the opacity set to 50%. Choose a brush you're comfortable using. For this example, I'm using [my "Hard Elliptical" brush](./Brushes#my-photoshop-brushes). 
-2. Draw your biggest letter. For this SFX, I want the second "A" to be read the loudest, so I want it to be the biggest: 
+2. Draw your biggest letter. For this SFX, I want the second letter "A" to be read the loudest, so I want it to be the biggest: 
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-2.png)
 3. Draw the rest of your letters. Don't be too precious about it. 
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-3.png)
