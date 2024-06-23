@@ -9,14 +9,14 @@ When I hand-letter SFX for manga, I basically use the same technique every time,
 For this example, I'm going to show how I'd subtitle this sound effect with the translation "GAAAH" in Photoshop:
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-1.png)
 
-1. Create a reference layer, with the opacity set to 50%. Choose a brush you're comfortable using. For this example, I'm using [my "Hard Elliptical" brush](https://github.com/saraoswald/lettering-tutorials/wiki/Brushes#my-photoshop-brushes). 
+1. Create a reference layer, with the opacity set to 50%. Choose a brush you're comfortable using. For this example, I'm using [my "Hard Elliptical" brush](../Brushes#my-photoshop-brushes). 
 2. Draw your biggest letter. For this SFX, I want the second "A" to be read the loudest, so I want it to be the biggest: 
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-2.png)
 3. Draw the rest of your letters. Don't be too precious about it. 
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-3.png)
 4. Adjust your reference layer with Free Transform (`Edit > Free Transform` or `CMD + T`) until you're 100% happy with the placement. **It's much easier to adjust the placement in this stage than when you're drawing your final lines,** so repeat steps 1 - 4 as many times as needed.
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-4.png)
-5. On a new layer, play around with brushes until you find the brush that matches the source SFX the best. I like to just draw a couple lines next to the source, mimicking the shape of the artist's lines.
+5. On a new layer, play around with [brushes](../Brushes) until you find the brush that matches the source SFX the best. I like to just draw a couple lines next to the source, mimicking the shape of the artist's lines.
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-5.png)
 6. Clear out your layer from step 5 or create a new one. Draw your final SFX over the reference. You can see I chose to change the shape of the A's at the last minute, because it matched the source better:
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-6.png)
