@@ -27,7 +27,7 @@ Some notes about this technique:
 - Use fonts for your reference layer! Using fonts for reference is totally acceptable, and it's a great alternative if you're new to hand-lettering.
 - You can re-use your reference layer as many times as you want. For example, if you have 5 "CHATTER"s on one page, you can re-use the reference layer you made, and just draw your final SFX over it. They'll all look similar but unique. 
 - Try to keep your brush size the same size as (or slightly smaller than) the brush used in the source SFX, even if the total size of your SFX is smaller. This isn't a hard rule, but it can make your SFX blend in better when zoomed out. 
-- If you're fully replacing the SFX, just make sure to whitewash the source before drawing your reference layer. See more of this technique [here](../Retouching#speedlines). 
+- If you're fully replacing the SFX, just make sure to whitewash the source before drawing your reference layer. See more of this technique [here](./Retouching#speedlines). 
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-8.png)
 
 
