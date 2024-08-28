@@ -19,8 +19,8 @@ Most of the features I cover should exist in all versions of InDesign, though th
 # Frequently Asked Questions
 * [What fonts do you recommend for manga lettering?](./Fonts#choosing-fonts)
 * [How do you center text vertically in InDesign?](./Text-Placement-and-Balancing#centering-text)
-* [How do I find lettering work in the manga industry?](./finding-work)
-* [What do I need to show in my portfolio? Is it okay if I show some of my scans work?](./finding-work#portfolio)
+* [How do I find lettering work in the manga industry?](./Finding-Work)
+* [What do I need to show in my portfolio? Is it okay if I show some of my scans work?](./Finding-Work#portfolio)
 * [How do I resize a page that's already lettered?](./Placing-and-sizing-art#resizing-a-lettered-page)
 * [Are there any resources that I can practice lettering with?](./Retouching#practice-files)
 * [How can I retouch this panel?](./Retouching#techniques)
