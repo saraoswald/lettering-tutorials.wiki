@@ -3,7 +3,7 @@ This page is intended to give new letterers a frame of reference for what dialog
 
 Please note that different releases of series may use different fonts than listed in these examples. Prices are listed as of April 2021.
 
-These are all paid fonts, and if you download them for free on the internet, you're committing a serious crime. Please see the guide on [font licenses](https://github.com/saraoswald/lettering-tutorials/wiki/Fonts#font-licenses) for more information. 
+These are all paid fonts, and if you download them for free on the internet, you're committing a serious crime. Please see the guide on [font licenses](./Fonts#font-licenses) for more information. 
 
 ## Wild Words
 Probably the most prolific font used in localized manga. 
