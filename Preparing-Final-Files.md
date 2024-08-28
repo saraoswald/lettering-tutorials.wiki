@@ -85,9 +85,9 @@ The majority of images in a chapter of manga will be monochrome, which means the
 * Embedded into an Illustrator file (.eps, .ai)
     * See the [section on handling Illustrator files](#preparing-illustrator-files) for instructions on how to unembed art
 
-Retouching the art will be much easier on Grayscale files (see the guide on [retouching](https://github.com/saraoswald/lettering-tutorials/wiki/Retouching#file-types) for more information). **Keep a backup of the layered files**, and be sure to submit them in a separate folder. 
+Retouching the art will be much easier on Grayscale files (see the guide on [retouching](./Retouching#file-types) for more information). **Keep a backup of the layered files**, and be sure to submit them in a separate folder. 
 
-This may vary from client to client, but all monochrome art should be submitted as flattened bitmap files. You can find instructions on how to batch convert files [here](https://github.com/saraoswald/lettering-tutorials/wiki/Retouching#batch-conversion). 
+This may vary from client to client, but all monochrome art should be submitted as flattened bitmap files. You can find instructions on how to batch convert files [here](./Retouching#batch-conversion). 
 
 ## Preparing Grayscale Files
 Some art files will intentionally have gray values, either because it was [previously color artwork](#color-to-grayscale), or because it's [an interstitial page with graphic design elements](#illustrator-to-grayscale). 
@@ -124,7 +124,7 @@ This process will create a copy of your InDesign project that will work seamless
 
 The first dialogue you'll get when Packaging will give you a summary of what all is contained in your InDesign file. Click through all of the tabs to make sure there are no missing links or font files. 
 
-For more information on preparing font files and resolving issues, see [the guide on exporting fonts](https://github.com/saraoswald/lettering-tutorials/wiki/Fonts#exporting-fonts).
+For more information on preparing font files and resolving issues, see [the guide on exporting fonts](./Fonts#exporting-fonts).
 
 <img src="https://github.com/saraoswald/lettering-tutorials/raw/master/resources/preparing-final-files/packaging-dialogue-1.png" width="500" alt="The first Package dialogue window for a project with no errors"> 
 
@@ -136,7 +136,7 @@ The second dialogue will give you a number of options for you to consider.
 
 * The final package folder's name and location
 * **Copy Fonts** 
-     * This option should be checked in most cases. It will copy all of the files for fonts that were used in the InDesign document, into a separate folder in the package. Refer to [the guide on font licenses](https://github.com/saraoswald/lettering-tutorials/wiki/Fonts#font-licenses) for concerns about font licensing restrictions. 
+     * This option should be checked in most cases. It will copy all of the files for fonts that were used in the InDesign document, into a separate folder in the package. Refer to [the guide on font licenses](./Fonts#font-licenses) for concerns about font licensing restrictions. 
 * **Copy Linked Graphics**
      * This option should be checked. It copies all of the linked image files into a folder in the package.
 * **Update Graphic Links In Package**
@@ -158,7 +158,7 @@ When you're satisfied with your export options, select `Package`.
 ## Extra Packaging Duties
 
 Make sure to review the package once it's exported. Here are some things you may want to do before uploading
-* Double-check that all the font files are included in the `Document fonts` folder. See [the guide on exporting fonts](https://github.com/saraoswald/lettering-tutorials/wiki/Fonts#exporting-fonts) for more information
+* Double-check that all the font files are included in the `Document fonts` folder. See [the guide on exporting fonts](./Fonts#exporting-fonts) for more information
 * Double-check that all the linked assets are included in the `Links` folder
 * Including layered image files that aren't linked in the InDesign file. See [Preparing Image Files](#preparing-image-files) for more information.
 * Compress the whole folder into a .zip to prevent corruption
