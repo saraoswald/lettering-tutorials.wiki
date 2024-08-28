@@ -34,10 +34,10 @@ With some exceptions, whichever publishers are announcing the most licenses and 
 
 ### Lettering Test
 Most publishers and agencies have a lettering test that they will send you to determine whether or not you would be a good fit. It will contain art files (or an InDesign file with the art already placed), a script, and a style guide. The style guide or instructions should explain exactly what they're looking for, but here are some of the skills that they may be testing you on:
-* [Placing art](https://github.com/saraoswald/lettering-tutorials/wiki/Placing-and-sizing-art)
-* [Placing and formatting text](https://github.com/saraoswald/lettering-tutorials/wiki/Text-Placement-and-Balancing)
-* [Retouching](https://github.com/saraoswald/lettering-tutorials/wiki/Retouching)
-* [Packaging and exporting final files](https://github.com/saraoswald/lettering-tutorials/wiki/Preparing-Final-Files)
+* [Placing art](./Placing-and-sizing-art)
+* [Placing and formatting text](./Text-Placement-and-Balancing)
+* [Retouching](./Retouching)
+* [Packaging and exporting final files](./Preparing-Final-Files)
 
 If you have any questions or the instructions are unclear, don't be afraid to ask for clarification. The test is also gauging your communication skills, and it's very possible they accidentally left some things out. 
 
@@ -57,7 +57,7 @@ I occasionally run [lettering challenges on Twitter](https://twitter.com/salinsl
 * [Retouch Challenge 1](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouch-challenges/Retouch%20Challenge%201.tif?raw=true)
 * [Retouch Challenge 2](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouch-challenges/Retouch%20Challenge%202.tif?raw=true)
 
-Additionally, here are some of the raw files used in my [Retouching guide](https://github.com/saraoswald/lettering-tutorials/wiki/Retouching) that you can practice with: 
+Additionally, here are some of the raw files used in my [Retouching guide](./Retouching) that you can practice with: 
 * [Speedlines Practice](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/retouching/Speedlines%20Practice.tif)
 * [Gradient Practice 1](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouching/Gradient%20Practice%201.tif?raw=true)
 * [Gradient Practice 2](https://github.com/saraoswald/lettering-tutorials/blob/master/resources/retouching/Gradient%20Practice%202.tif?raw=true)
