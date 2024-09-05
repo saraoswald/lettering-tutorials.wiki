@@ -110,6 +110,7 @@ Artists often just use default brushes and mess with the brush settings, so it's
 - https://assets.clip-studio.com/en-us/detail?id=1725187
 - https://assets.clip-studio.com/en-us/detail?id=1725189
 - https://assets.clip-studio.com/en-us/detail?id=1724830
+- https://assets.clip-studio.com/en-us/detail?id=1694258
 
 # Illustrator Brushes
 
