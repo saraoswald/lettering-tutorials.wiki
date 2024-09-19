@@ -111,6 +111,9 @@ Artists often just use default brushes and mess with the brush settings, so it's
 - https://assets.clip-studio.com/en-us/detail?id=1725189
 - https://assets.clip-studio.com/en-us/detail?id=1724830
 - https://assets.clip-studio.com/en-us/detail?id=1694258
+- [Letter Pen Tamatebako (文字ペン玉手箱)](https://assets.clip-studio.com/en-us/detail?id=1913636)
+
+     [<img width="500" src="https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/csp_brushes_tamatebako.png">](https://assets.clip-studio.com/en-us/detail?id=1913636)
 
 # Illustrator Brushes
 
