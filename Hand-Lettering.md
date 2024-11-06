@@ -1,5 +1,6 @@
 **Outline:**
 * [Hand Lettering Technique](#hand-lettering-technique)
+    * [Sharp SFX](#sharp-sfx)
 * [Letterforms](#letterforms)
 
 
@@ -30,6 +31,24 @@ Some notes about this technique:
 - If you're fully replacing the SFX, just make sure to whitewash the source before drawing your reference layer. See more of this technique [here](./Retouching#speedlines). 
 ![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-technique-8.png)
 
+## Sharp SFX
+One tricky SFX shape that shows up a lot in manga are spikey/sharp sound effects. They actually come up so often that [I made a font](https://ko-fi.com/s/018ce5c2b4) for them. If you decide to letter this kind of sound effect by hand, here's how I do it. 
+
+1) Using whatever pen you feel most comfortable drawing with, draw the basic letter forms of the sound effect. Transform this layer until it fits the available space on the page. 
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-sharp-1.png)
+2) Apply 50% opacity to the layer from Step 1. Create a new layer. Using the same brush from before, draw triangles along the edges of the letters
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-sharp-2.png)
+3) You want all of the triangles to have about the same width. This will appear as the width of your final sound effect. 
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-sharp-3.png)
+4) Hide or delete the layer from step 1. Apply 50% opacity to the layer from Step 2-3. Create a new layer. This will be the final copy, so choose the brush that best matches the sound effect you're localizing. 
+5) Draw the final lines of the sound effect, using the lines of the triangles as a guide. 
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-sharp-4.png)
+6) Continue until you've traced the entire sound effect, focusing on consistent line weight and tapering. 
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-sharp-5.png)
+7) Hide or delete the layer from steps 2-3. This is your final sound effect, so adjust it as needed. 
+![](https://raw.githubusercontent.com/saraoswald/lettering-tutorials/master/resources/sfx/sfx-hand-lettering-sharp-6.png)
+
+This is a lot of work, but it results in the most consistent shapes. Using two draft layers ensures that on your final layer, you're *only* focusing on the quality of the lines. The geometry and placement of the letter has already been figured out, so all that's left is brush strokes. 
 
 # Letterforms
 The way that you draw letters has an impact on how they sound in the reader's head. Please consider how different this BARK sounds based on the ways the letters are drawn with the same brush: 
