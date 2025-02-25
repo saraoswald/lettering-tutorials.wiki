@@ -75,7 +75,7 @@ Here are some manga publishers' websites and twitter accounts, as of May 2022:
 * Viz: [submission website](https://viz.com/freelancers) / [twitter](https://twitter.com/VIZMedia) 
 * Kodansha: [website](https://kodansha.us/) / [twitter](https://twitter.com/KodanshaManga)
 * Square Enix: [website](https://square-enix-books.com) / [twitter](https://twitter.com/SquareEnixBooks)
-* Yen Press*: [career website](https://yenpress.com/about/) / [twitter](https://twitter.com/yenpress/)
+* Yen Press*: [FAQ website](https://yenpress.com/faq) / [twitter](https://twitter.com/yenpress/)
 * Seven Seas*: [career website](https://sevenseasentertainment.com/about/jobs/) / [twitter](https://twitter.com/gomanga)
 * J-Novel Club*: [career website](https://j-novel.club/jobs) / [twitter](https://twitter.com/jnovelclub)
 * Irodori: [website](https://aqua.irodoricomics.com/) / [twitter](https://twitter.com/irodori_aqua)
