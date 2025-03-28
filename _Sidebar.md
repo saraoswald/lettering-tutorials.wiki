@@ -20,6 +20,7 @@
 
 ***
 ## Resources
+* [Gonzalo's Manga Lettering Course](https://www.udemy.com/course/manga-lettering-with-adobe-suite-beginner-to-professional/)
 * [How to Install InDesign Scripts](https://github.com/saraoswald/Manga-Scripts#how-to-use-scripts-in-indesign)
 * [Paul Starr's Scripts](https://github.com/papatangosierra/Manga-Scripts-for-Indesign)
 * [Sara's Scripts](https://github.com/saraoswald/Manga-Scripts)
