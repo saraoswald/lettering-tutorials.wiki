@@ -28,3 +28,4 @@
 * [Blambot's Lettering Tips](https://blambot.com/pages/lettering-tips)
 * [Kyla's Manga Font Directory](https://mangafonts.carrd.co/)
 * [Finn's CSP Asset Directory](https://docs.google.com/spreadsheets/d/1mqIqqSoddaZYu3NhCfIXJ9PzPbCLBOe1Y6mD_7s3we4/edit#gid=1509377772)
+* [Madeleine's Scripts](https://github.com/meerkatotter/manga-indesign-scripts/blob/main/README.md)
